@@ -1,0 +1,22 @@
+{
+  "source": "User-supplied emblem, 12 December 2026",
+  "sha256": "1477d554b223e1860736d54963e31fb963ea176ac6ad3fa8ef7532a421dbeebc",
+  "originalWidth": 1254,
+  "originalHeight": 1254,
+  "processing": "Original preserved. Web variants resized and encoded only; design and embedded lettering unchanged.",
+  "wordmark": "WWW TRADE",
+  "placements": [
+    "header",
+    "footer",
+    "favicon",
+    "apple-touch-icon",
+    "Open Graph",
+    "Twitter card"
+  ],
+  "headerEmblemCssPixels": {
+    "desktop": 240,
+    "compactDesktop": 220,
+    "mobile": 200
+  },
+  "wordmarkUpdate": "User chose WWW TRADE with three W letters on 12 December 2026; large emblem retained."
+}

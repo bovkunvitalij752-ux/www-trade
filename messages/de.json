@@ -1,0 +1,395 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über das Projekt",
+    "research": "Forschung",
+    "heritage": "Regionales Erbe",
+    "team": "Team",
+    "documentation": "Dokumentation",
+    "status": "Projektstatus",
+    "contacts": "Kontakt",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen"
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "menu": "Menü öffnen",
+    "close": "Menü schließen",
+    "language": "Sprache wählen",
+    "navigation": "Hauptnavigation",
+    "explore": "Projekt entdecken",
+    "learn": "Mehr erfahren",
+    "allResearch": "Forschungsschwerpunkte entdecken",
+    "viewDocs": "Dokumentation ansehen",
+    "viewStatus": "Projektstatus ansehen",
+    "back": "Zur Startseite",
+    "details": "Weiterlesen",
+    "all": "Alle Dokumente",
+    "published": "Veröffentlicht",
+    "review": "In Prüfung",
+    "unpublished": "Nicht veröffentlicht",
+    "filter": "Nach Status filtern",
+    "empty": "Keine Dokumente mit diesem Status.",
+    "download": "Dokument öffnen",
+    "notAvailable": "Bestätigte Informationen ausstehend",
+    "current": "Aktuelle Phase",
+    "planned": "Nächster Prüfpunkt",
+    "imageCredits": "Bildquellen und Lizenzen",
+    "source": "Quelle",
+    "license": "Lizenz",
+    "imageChanges": "Bilder wurden verkleinert und für die Darstellung zugeschnitten. Wikimedia-Bearbeitungen behalten ihre ursprünglichen Lizenzen.",
+    "notFound": "Seite nicht gefunden",
+    "notFoundText": "Diese Seite ist nicht verfügbar. Entdecken Sie das Projekt über die Startseite.",
+    "rights": "Alle Rechte vorbehalten.",
+    "prototype": "Informationswebsite · Projekt in Entwicklung",
+    "photoDemo": "Illustratives Foto",
+    "photoMountain": "Südkirgisistan · Blick zum Pik Lenin",
+    "photoLab": "Beispiellabor · Keine Einrichtung von WWW TRADE",
+    "photoSnake": "Vipera berus · Beispielart, kein Projektexemplar",
+    "mountainAlt": "Grünes Gebirgstal und schneebedeckte Gipfel in Südkirgisistan",
+    "labAlt": "Ein Forscher an einem Mikroskop in einem beispielhaft gezeigten Labor",
+    "snakeAlt": "Nahaufnahme einer Kreuzotter in naturnaher Umgebung",
+    "footerText": "Natürliches Erbe. Eine durchdachte wissenschaftliche Zukunft.",
+    "countryTag": "KIRGISISCHE REPUBLIK",
+    "technologyNote": "Diese Website wurde mit modernen Technologien der künstlichen Intelligenz entwickelt"
+  },
+  "hero": {
+    "eyebrow": "IN DER NATUR VERWURZELT. VON WISSENSCHAFT GELEITET.",
+    "title": "Kirgisistans natürliches Erbe.",
+    "accent": "Neue wissenschaftliche Möglichkeiten.",
+    "description": "Herpetologische Forschungsinitiative — Region Osch, Kirgisische Republik.",
+    "location": "Region Osch, Kirgisische Republik",
+    "scroll": "Unsere Initiative entdecken"
+  },
+  "about": {
+    "eyebrow": "01 / DIE INITIATIVE",
+    "title": "Wo natürliches Erbe auf wissenschaftliche Neugier trifft.",
+    "intro": "WWW TRADE entwickelt eine herpetologische Initiative im Bezirk Aravan in der Region Osch der Kirgisischen Republik.",
+    "body": "Das Konzept verbindet das Interesse an Reptilien, Biodiversität und verantwortungsvoller wissenschaftlicher Forschung. Ein vorgeschlagenes Serpentarium ist Teil der Initiative, die derzeit geprüft wird.",
+    "extra": "Das Projekt befindet sich in Entwicklung und fachlicher Prüfung. Wissenschaftlicher Umfang, organisatorischer Rahmen und zukünftige Aktivitäten müssen noch bestätigt werden.",
+    "historyTitle": "Eine regionale Perspektive",
+    "history": "Die Landschaften und das kulturelle Erbe Südkirgisistans bilden den Kontext der Initiative. Historische Angaben zum Projekt oder einer Vorgängereinrichtung werden erst nach Quellenprüfung ergänzt.",
+    "principles": [
+      {
+        "title": "Wissenschaftliche Integrität",
+        "text": "Forschungsinteressen von bestätigten Erkenntnissen unterscheiden."
+      },
+      {
+        "title": "Respekt vor der Natur",
+        "text": "Biodiversität und einen verantwortungsvollen Umgang mit der Natur in den Mittelpunkt stellen."
+      },
+      {
+        "title": "Klare Kommunikation",
+        "text": "Unternehmensinformationen erst nach Bestätigung veröffentlichen."
+      }
+    ]
+  },
+  "research": {
+    "eyebrow": "02 / WISSENSCHAFTLICHER FOKUS",
+    "title": "Ein vernetzter Blick auf die Lebenswissenschaften.",
+    "intro": "Fünf sich ergänzende Fachgebiete prägen die vorgeschlagene Forschungsrichtung.",
+    "body": "Dies sind Interessengebiete und keine Aussagen über betriebsbereite Labore, abgeschlossene Studien oder genehmigte Programme. Konkrete Forschungspläne benötigen entsprechende Fachkenntnis und Prüfung.",
+    "fields": [
+      {
+        "title": "Herpetologie",
+        "text": "Reptilien und Amphibien, ihre Ökologie und ihre Beziehung zu natürlichen Lebensräumen verstehen.",
+        "imageAlt": "Herpetologisches Konzept: Schlange in einem Glashabitat mit kirgisischem Ornament und Bergen"
+      },
+      {
+        "title": "Pharmakologische Forschung",
+        "text": "Wissenschaftliche Literatur zu natürlichen biologischen Verbindungen und ihrer möglichen Bedeutung für die Medizin der Zukunft untersuchen.",
+        "imageAlt": "Pharmakologisches Konzept: Pflanzen, Laborglas und Molekülskulptur in einem kirgisisch inspirierten Forschungsraum"
+      },
+      {
+        "title": "Toxikologie",
+        "text": "Biologische Wirkungen, Risikobewertung und die verantwortungsvolle Interpretation von Daten wissenschaftlich betrachten.",
+        "imageAlt": "Toxikologisches Konzept: Eine Fachkraft mit Handschuh hält eine Schlange nahe einem Laborgefäß; daneben eine Probe und eine abstrakte molekulare Darstellung der Gegengiftforschung"
+      },
+      {
+        "title": "Biodiversität",
+        "text": "Natürliche Vielfalt dokumentieren und den Schutz regionaler Ökosysteme berücksichtigen.",
+        "imageAlt": "Biodiversitätskonzept: Alpenblumen, Gebirgsbach und verziertes Feldbeobachtungsetui"
+      },
+      {
+        "title": "Öffentliche Gesundheit",
+        "text": "Wissenschaftliches Verständnis mit Aufklärung, Prävention und Gesundheitsbewusstsein verbinden.",
+        "imageAlt": "Forschende in weißen Kitteln neben einem flachen Monitor mit einer Schlange, einem Gebirgskamm und Pflanzen in einem kirgisisch gestalteten Raum"
+      }
+    ],
+    "noteTitle": "Eine Initiative nimmt Gestalt an",
+    "note": "Forschungsinteressen belegen weder klinische Wirksamkeit noch Produktverfügbarkeit oder die Zulassung regulierter Tätigkeiten."
+  },
+  "heritage": {
+    "eyebrow": "03 / UNSERE REGIONALEN WURZELN",
+    "title": "Eine außergewöhnliche Landschaft. Eine bleibende Verantwortung.",
+    "intro": "Die Region Osch bildet den geografischen Rahmen der Initiative WWW TRADE. Das vorgesehene Projektgebiet liegt im Bezirk Aravan.",
+    "body": "Kirgisistans Gebirgslandschaften regen zu einem achtsamen Umgang mit dem natürlichen Erbe an: beobachten, lernen und die Lebensräume schützen, die Biodiversität ermöglichen.",
+    "extra": "Das Panorama zeigt Südkirgisistan nahe dem Pik Lenin. Es veranschaulicht die Landschaft der weiteren Region und kennzeichnet nicht den geplanten Projektstandort.",
+    "place": "Bezirk Aravan",
+    "country": "Kirgisische Republik",
+    "region": "Region Osch",
+    "label": "PROJEKTGEOGRAFIE"
+  },
+  "team": {
+    "eyebrow": "MENSCHEN UND FACHKOMPETENZ",
+    "title": "Fachkompetenz beginnt mit belegten Qualifikationen.",
+    "intro": "Dieser Bereich ist bestätigten Informationen über Projektbeteiligte vorbehalten.",
+    "body": "Namen, Aufgaben, Qualifikationen und Porträts werden nach Prüfung und mit Zustimmung der Beteiligten veröffentlicht.",
+    "emptyTitle": "Teaminformationen werden vorbereitet",
+    "empty": "Bisher wurden keine persönlichen Profile oder institutionellen Partnerschaften zur Veröffentlichung bestätigt.",
+    "principle": "Nachvollziehbare Fachkompetenz gehört zu verantwortungsvoller wissenschaftlicher Kommunikation."
+  },
+  "documentation": {
+    "eyebrow": "UNTERNEHMENSINFORMATIONEN",
+    "title": "Transparenz, Dokument für Dokument.",
+    "intro": "Ein Veröffentlichungsbereich für geprüfte Unternehmensunterlagen und Projektmaterialien.",
+    "body": "Wählen Sie eine Behörde, um veröffentlichte Dokumente und deren Angaben einzusehen.",
+    "columns": {
+      "name": "Dokumentkategorie",
+      "status": "Veröffentlichungsstatus"
+    },
+    "items": {
+      "corporate": "Angaben zur Unternehmensregistrierung",
+      "research": "Projekt- und Forschungsübersicht",
+      "permits": "Lizenzen und Genehmigungen, soweit zutreffend"
+    },
+    "explanation": "Veröffentlicht bedeutet, dass eine geprüfte Datei verfügbar ist. In Prüfung bedeutet, dass ein tatsächliches Dokument geprüft wird. Nicht veröffentlicht bedeutet, dass keine freigegebene öffentliche Datei vorliegt.",
+    "noFiles": "Derzeit stehen keine Dateien zum Herunterladen bereit."
+  },
+  "status": {
+    "eyebrow": "PROJEKTSTATUS",
+    "title": "Ein bedachter Weg nach vorn.",
+    "intro": "Die Initiative befindet sich in Entwicklung und fachlicher Prüfung.",
+    "body": "Das Konzept und die vorgeschlagenen Tätigkeitsbereiche werden geprüft. Diese Website bestätigt weder den Betrieb einer Einrichtung noch die Erteilung behördlicher Genehmigungen.",
+    "steps": [
+      {
+        "title": "Entwicklung und fachliche Prüfung",
+        "text": "Aktuelle Phase gemäß der bereitgestellten Projektbeschreibung."
+      },
+      {
+        "title": "Bestätigung der Projektunterlagen",
+        "text": "Künftige Veröffentlichungen setzen geprüfte Informationen und Dokumente voraus."
+      },
+      {
+        "title": "Veröffentlichung bestätigter Neuigkeiten",
+        "text": "Weitere Phasen und Zeitpläne werden nach Bestätigung bekannt gegeben."
+      }
+    ],
+    "notice": "Es werden keine Produktionszahlen, Laborergebnisse, staatlichen Unterstützungen oder Starttermine behauptet."
+  },
+  "contacts": {
+    "eyebrow": "UNTERNEHMENSKONTAKT",
+    "title": "Eine Grundlage für den künftigen Dialog.",
+    "intro": "Für die Initiative WWW TRADE bereitgestellte Unternehmensangaben.",
+    "body": "Bestätigte Kontaktwege werden hier veröffentlicht, sobald sie vorliegen. Dieser Prototyp nimmt keine Nachrichten entgegen und erhebt keine Anfragedaten.",
+    "legal": "Juristischer Name",
+    "country": "Land",
+    "region": "Projektregion",
+    "address": "Postanschrift",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "pending": "Nicht veröffentlicht — Bestätigung ausstehend",
+    "entityNote": "Der juristische Name wurde aus der Projektbeschreibung übernommen; Registrierungsunterlagen sind noch nicht veröffentlicht."
+  },
+  "privacy": {
+    "eyebrow": "RECHTLICHE INFORMATIONEN",
+    "title": "Datenschutzhinweise",
+    "intro": "Datenschutzinformationen für diesen lokalen Website-Prototyp.",
+    "sections": [
+      {
+        "title": "Geltungsbereich",
+        "text": "Diese Hinweise beschreiben den aktuellen Prototyp von WWW TRADE. Unternehmensangaben finden Sie unter Kontakt. Vor der öffentlichen Bereitstellung muss ein bestätigter Datenschutzkontakt ergänzt werden."
+      },
+      {
+        "title": "Verarbeitete Informationen",
+        "text": "Es gibt keine Anfrageformulare, Konten, Zahlungen oder Analyseintegrationen. Die Anwendung erhebt nicht gezielt Anfrage- oder Profildaten. Der Server kann technische Standardinformationen zu Anfragen verarbeiten, um Seiten bereitzustellen."
+      },
+      {
+        "title": "Spracheinstellung",
+        "text": "Das Cookie WWW_TRADE_LOCALE speichert Ihre Sprache bis zu einem Jahr. Es dient der Sprachnavigation, nicht der Werbung. Sie können es in den Browsereinstellungen entfernen."
+      },
+      {
+        "title": "Bilder und externe Links",
+        "text": "Fotos, Illustrationen, Schriften und Kartengrenzen werden lokal bereitgestellt. Sobald die Karte in die Nähe des sichtbaren Bereichs kommt, werden Satellitenkacheln von NASA GIBS geladen. Dieser Server erhält übliche HTTP-Anfragedaten einschließlich der IP-Adresse. Der Gerätestandort wird nicht abgefragt. Externe Quellen- und Lizenzlinks führen zu Websites Dritter mit eigenen Datenschutzregeln."
+      },
+      {
+        "title": "Vor dem öffentlichen Start",
+        "text": "Dieser Entwurf muss anhand des tatsächlichen Hostings, der Verarbeitungszwecke, Aufbewahrungsfristen und geltenden Verpflichtungen geprüft werden. Neue Formulare oder Analysen erfordern aktualisierte Hinweise."
+      }
+    ]
+  },
+  "terms": {
+    "eyebrow": "RECHTLICHE INFORMATIONEN",
+    "title": "Nutzungsbedingungen",
+    "intro": "Bedingungen für die Nutzung dieses Informationsprototyps.",
+    "sections": [
+      {
+        "title": "Informationszweck",
+        "text": "Die Website stellt ein Projekt in Entwicklung und fachlicher Prüfung vor. Die Inhalte sind allgemeine Informationen, keine medizinische Beratung, kein Anlageangebot und kein Verkaufsangebot für biologische Materialien."
+      },
+      {
+        "title": "Darstellung des Projekts",
+        "text": "Nur bestätigte Angaben sind als Aussagen über das Unternehmen zu verstehen. Illustrative Fotos zeigen keine Unternehmenseinrichtungen, Beschäftigten, Forschungsergebnisse oder Projektexemplare."
+      },
+      {
+        "title": "Dokumente und Genehmigungen",
+        "text": "Eine leere Dokumentkategorie oder ein Veröffentlichungsstatus belegt keine Lizenz, Genehmigung oder Zertifizierung. Staatliche Zulassung oder Unterstützung wird nicht angedeutet."
+      },
+      {
+        "title": "Geistiges Eigentum",
+        "text": "Fotos Dritter unterliegen den in den Bildnachweisen angegebenen Lizenzen. Marke und eigene Website-Materialien dürfen nur mit entsprechender Erlaubnis weiterverwendet werden."
+      },
+      {
+        "title": "Änderungen und Anfragen",
+        "text": "Inhalte können sich im Zuge der Überprüfung ändern. Bestätigte Kontaktdaten und eine rechtlich geprüfte Endfassung dieser Bedingungen müssen vor dem öffentlichen Start veröffentlicht werden."
+      }
+    ]
+  },
+  "geography": {
+    "viewLabel": "Kartenausschnitt",
+    "overview": "Gesamte Region Osch",
+    "detail": "Bezirk Aravan im Detail",
+    "description": "Satellitenkarte der Region Osch mit rot umrandetem Bezirk Aravan.",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "north": "N",
+    "oshCity": "Osch",
+    "loading": "Satellitenkarte wird geladen…",
+    "unavailable": "Satellitenbilder sind vorübergehend nicht verfügbar.",
+    "note": "Die rote Umrandung zeigt die Verwaltungsgrenzen des Bezirks Aravan, den geografischen Kontext der Initiative.",
+    "sources": "Kartenquellen und Daten",
+    "archive": "Satellitenmosaik: NASA GIBS / Landsat WELD, Archiv von 2000.",
+    "boundaries": "Grenzen: Ministerium für Notsituationen der Kirgisischen Republik, veröffentlicht von OCHA HDX; Daten von 2018, Datensatzprüfung 2024.",
+    "download": "Grenzen als GeoJSON herunterladen"
+  },
+  "snakes": {
+    "title": "Die Welt der Schlangen",
+    "choose": "Eine Schlangenart auswählen",
+    "scene": "Illustration der Art",
+    "species": [
+      {
+        "name": "Levanteotter",
+        "alt": "Eine grau-braun gefleckte Levanteotter kriecht zwischen niedrigen Pflanzen über steinigen Boden."
+      },
+      {
+        "name": "Würfelnatter",
+        "alt": "Eine Würfelnatter mit dunklem Schachbrettmuster zwischen Flusskieseln."
+      },
+      {
+        "name": "Steppennatter",
+        "alt": "Eine schlanke Steppennatter auf trockenem Boden neben Gräsern und Steinen."
+      },
+      {
+        "name": "Steppenotter",
+        "alt": "Eine Steppenotter mit dunklem Zickzackband auf dem Rücken zwischen trockenen Gräsern."
+      }
+    ]
+  },
+  "development": {
+    "eyebrow": "03 / ENTWICKLUNGSKONZEPT",
+    "title": "Vom ersten Modul zur Wissenschaftsstadt.",
+    "intro": "Neun Bilder zeigen die Entwicklung eines Standorts: vom eigenständigen Modul zur Wissenschaftsstadt mit einer Basis für Bergwanderungen.",
+    "location": "Bezirk Aravan · Kirgisische Republik",
+    "viewer": "Bilder des Entwicklungskonzepts: Pfeiltasten verwenden oder über das Bild wischen",
+    "reel": "Bildstreifen",
+    "concept": "Architekturkonzept",
+    "previous": "Vorheriges Bild",
+    "next": "Nächstes Bild",
+    "hint": "Die Entwicklung durchblättern",
+    "scrub": "Durch den Bildstreifen spulen",
+    "choose": "Ein Entwicklungsbild auswählen",
+    "footer": "Ein visuelles Entwicklungsszenario für die Forschungsinitiative.",
+    "frames": [
+      {
+        "title": "Naturlandschaft",
+        "text": "Berge und offenes Gelände bilden den Ausgangspunkt des Konzepts.",
+        "alt": "Ein Gebirgszug und ein offenes grünes Feld ohne Gebäude."
+      },
+      {
+        "title": "Das erste Modul",
+        "text": "Ein moderner Container mit Solarmodulen bildet die erste eigenständige Basis.",
+        "alt": "Ein moderner Container mit Verglasung, Terrasse und Solarmodulen vor den Bergen."
+      },
+      {
+        "title": "Forschungschalet",
+        "text": "Ein Chalet mit Panoramafenstern und Solardach ergänzt das erste Modul.",
+        "alt": "Der Container und ein Chalet aus Holz und Stein mit Panoramaverglasung und Solarmodulen."
+      },
+      {
+        "title": "Forschersiedlung",
+        "text": "Mehrere Chalets, ein Wasserturm und eine Straße bilden eine kleine Basis.",
+        "alt": "Vier Chalets mit Solardächern, ein Container, ein Wasserturm und eine Zufahrtsstraße."
+      },
+      {
+        "title": "Laborkomplex",
+        "text": "Moderne Laborgebäude ergänzen die Wohn- und Arbeitsmodule.",
+        "alt": "Zwei neue Laborgebäude neben Chalets, Wasserturm und Straße."
+      },
+      {
+        "title": "Gestaltetes Gelände",
+        "text": "Parkplätze, Fußwege und Grünanlagen verbinden den gesamten Komplex.",
+        "alt": "Labore und Chalets mit Parkplatz, Autos, Wegen und gestalteten Außenanlagen."
+      },
+      {
+        "title": "Forschungsinstitut",
+        "text": "Das Forschungsinstitut verbindet die Laborgebäude und wird zum Zentrum der künftigen Wissenschaftsstadt.",
+        "alt": "Ein großes Institut mit Glasatrium, Laborgebäuden, Chalets, Solardächern und Parkplatz."
+      },
+      {
+        "title": "Wissenschaftsstadt",
+        "text": "Wohngebäude, eine Bibliothek und grüne öffentliche Räume entstehen rund um das Institut.",
+        "alt": "Eine Wissenschaftsstadt rund um das Institut mit Wohn- und Lehrgebäuden, Solardächern, begrünten Straßen und Plätzen."
+      },
+      {
+        "title": "Wanderbasis am Berg",
+        "text": "Hinter dem Institut bilden Gästehäuser und ein Treffpunkt den Ausgangspunkt für Bergwanderungen.",
+        "alt": "Eine Wanderbasis hinter dem Institut mit Gästehäusern, einem Bergführerhaus, einem Sammelplatz und einem Wanderweg mit Menschen in Richtung Berge."
+      }
+    ]
+  },
+  "authorities": {
+    "eyebrow": "BEHÖRDEN UND DOKUMENTE",
+    "title": "Lizenzen, Zertifikate und Genehmigungen.",
+    "intro": "Projektdokumente, geordnet nach staatlichen Stellen und Behörden.",
+    "open": "Dokumente der Behörde",
+    "all": "Alle Dokumente",
+    "registry": "Dokumente nach Behörde",
+    "unpublished": "Datei nicht veröffentlicht",
+    "fileNote": "Dokumentnummer, Ausstellungsdatum und Kopie erscheinen mit der Veröffentlichung der Datei.",
+    "general": "Unternehmensunterlagen",
+    "items": [
+      {
+        "title": "Stadtverwaltung Osch",
+        "name": "Stadtverwaltung Osch / Behörden für Architektur, Stadtplanung und Grundstücksangelegenheiten"
+      },
+      {
+        "title": "Naturressourcen und Ökologie",
+        "name": "Ministerium für Naturressourcen, Ökologie und technische Aufsicht der Kirgisischen Republik"
+      },
+      {
+        "title": "Veterinärdienst",
+        "name": "Veterinärdienst beim Ministerium für Wasserressourcen, Landwirtschaft und verarbeitende Industrie der Kirgisischen Republik"
+      },
+      {
+        "title": "Zolldienst",
+        "name": "Staatlicher Zolldienst beim Ministerkabinett der Kirgisischen Republik"
+      },
+      {
+        "title": "Gesundheitswesen",
+        "name": "Gesundheitsministerium der Kirgisischen Republik und sanitär-epidemiologischer Dienst"
+      },
+      {
+        "title": "Katastrophenschutz",
+        "name": "Ministerium für Notfallsituationen der Kirgisischen Republik"
+      },
+      {
+        "title": "Steuerdienst",
+        "name": "Staatlicher Steuerdienst beim Ministerkabinett der Kirgisischen Republik"
+      },
+      {
+        "title": "Justiz und Registrierung",
+        "name": "Justizministerium der Kirgisischen Republik / Registrierungsbehörden für juristische Personen"
+      }
+    ]
+  }
+}

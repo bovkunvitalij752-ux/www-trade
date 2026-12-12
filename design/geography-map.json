@@ -1,0 +1,23 @@
+{
+  "title": "Osh Region and Aravan District satellite map",
+  "boundaries": {
+    "source": "Ministry of Emergency Situations of the Kyrgyz Republic via OCHA HDX",
+    "url": "https://data.humdata.org/dataset/cod-ab-kgz",
+    "license": "CC BY 3.0 IGO",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "referenceDate": "2018-11-19",
+    "datasetReviewed": "2024-01-31",
+    "retrieved": "2026-12-12",
+    "regionCode": "KGZ.005",
+    "districtCode": "KGZ.005.002",
+    "changes": "Selected Osh ADM1 and its seven ADM2 features; rounded WGS84 coordinates to 5 decimals; reduced properties. No boundary redrawing."
+  },
+  "imagery": {
+    "source": "NASA GIBS / Landsat WELD v3.1 annual true-color mosaic",
+    "url": "https://www.earthdata.nasa.gov/data/tools/gibs",
+    "layer": "Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual",
+    "time": "2000-12-01",
+    "display": "Live WMTS tiles; no downloaded satellite image assets. Imagery date displayed on map."
+  },
+  "purpose": "Administrative district geography; not a land-parcel or project-property boundary."
+}

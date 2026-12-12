@@ -1,0 +1,73 @@
+{
+  "mode": "Built-in image_gen",
+  "reference": "public/images/kyrgyzstan.jpg",
+  "master": {
+    "id": "07-institute-v1",
+    "prompt": "Use case: photorealistic-natural. Asset type: cinematic architectural concept, final frame of a seven-frame development sequence for a Kyrgyz science initiative. Input image 1 is a landscape reference, not a photograph of an actual project site. Create a refined photorealistic 16:9 landscape view of an imagined research institute campus in a wide grassy Kyrgyz mountain valley. Keep the recognizable snow-covered ridge, cloud shapes, earthy foothills and natural palette from the reference, but use a comfortably elevated aerial viewpoint and reduce empty sky to the upper quarter; the ground plane and buildings occupy the lower two thirds. Fixed architectural photography, afternoon sunlight, realistic scale, premium rendering. All the following buildings must be clearly separated, fully visible and individually legible so they can be removed for earlier frames: (A) a single modern charcoal modular shipping-container research cabin with a timber front deck, large windows and black rooftop solar panels at front-left; (B) exactly four elegant detached two-storey timber-and-stone alpine chalets with very large panoramic glazing and dark sloped solar roofs, grouped along the left-middle of the property behind the container; (C) a slender realistic water tower with cylindrical tank behind the chalets, a neat main access road sweeping in from lower-right and a short lane serving the chalets; (D) two low contemporary laboratory wings with stone, glass and warm timber facades and flat solar roofs at center-right, behind the main forecourt; (E) a modest formal car parking area with 12 neatly marked spaces, a few ordinary parked cars, pedestrian paths, native planting and young trees at front-right; (F) behind the laboratories, a distinguished larger three-storey research institute building, generous glass atrium, warm stone and timber facade, an elegant central entrance with subtle gold Kyrgyz geometric ornament, rooftop solar arrays, connected by walks to the two laboratory wings. Integrated humane architecture, no city skyline. Keep lots of open land and mountain scenery around the campus. The container and four original chalets remain part of the finished campus, not replaced. No visible experiments, no technical lab process, only exterior buildings. No text, no signage, no logos, no watermark, no inset views, no collage, no diagram, no futuristic impossible buildings, no snow on the ground."
+  },
+  "usage": "Nine-frame architectural concept, not evidence of an existing institute, project site or approved construction schedule.",
+  "files": [
+    {
+      "id": "01-landscape-v1",
+      "path": "local-source/exec-b6843f6e-685a-4896-a6ad-1e5ec9ce4198.png"
+    },
+    {
+      "id": "02-module-v1",
+      "path": "local-source/exec-38c96358-e4e1-42f0-ab86-67aadd216651.png"
+    },
+    {
+      "id": "03-chalet-v1",
+      "path": "local-source/exec-cdf25ad7-92a4-41b1-a5b4-03af197284da.png"
+    },
+    {
+      "id": "04-village-v1",
+      "path": "local-source/exec-ddd18afa-f910-4517-8014-0a6057c8b108.png"
+    },
+    {
+      "id": "05-laboratories-v1",
+      "path": "local-source/exec-e39a0566-7e1b-485a-be8e-87c8477b0b3a.png"
+    },
+    {
+      "id": "06-grounds-v1",
+      "path": "local-source/exec-207a7b58-0eac-4e1f-b98d-50c0288ae41f.png"
+    },
+    {
+      "id": "07-institute-v1",
+      "path": "local-source/exec-42604b65-7442-406d-95a7-670c54000cad.png"
+    },
+    {
+      "id": "08-academic-town-v1",
+      "path": "local-source/exec-ff3a3c24-f0d6-4d4b-991e-4e71a01284da.png"
+    },
+    {
+      "id": "09-mountain-base-v1",
+      "path": "local-source/exec-cbe2b1e4-229b-43ad-bec3-22d56e8faeb2.png"
+    }
+  ],
+  "created": "2026-12-12",
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "landscapeAuthor": "Kondephy",
+    "source": "https://commons.wikimedia.org/wiki/File:Landscape_in_south_Kyrgyzstan.jpg"
+  },
+  "extension": {
+    "mode": "built-in image_gen",
+    "created": "2026-12-12",
+    "frames": [
+      {
+        "id": "08-academic-town-v1",
+        "path": "local-source/exec-ff3a3c24-f0d6-4d4b-991e-4e71a01284da.png",
+        "reference": "07-institute-v1.png",
+        "prompt": "Use case: precise-object-edit. Asset type: photorealistic architectural visualization, eighth frame of a continuous development filmstrip for a Kyrgyz research initiative.\nInput image 1 is the EDIT TARGET: the seventh frame, a completed institute campus. Extend this SAME site into an academic town, an Akademgorodok.\nPreserve the exact original camera viewpoint, crop, 16:9 composition, mountain skyline, clouds, sunlight, terrain and all existing buildings and their coordinates. Keep the charcoal container in lower left, all four chalets on left, water tower, two low laboratory buildings in center/right, large central timber-and-stone institute with glazed atrium, solar roofs, parking and curving approach road absolutely unchanged.\nADD an elegant, plausible academic residential quarter in the available midground to the LEFT and BEHIND the current campus: several coordinated three-storey timber-and-stone residential buildings for researchers, one academic/library building, small pedestrian plazas, tree-lined lanes and gardens. It must now visibly read as a small academic town surrounding the original institute, without crowding or covering it. Keep architectural language, realistic building scale, dark solar roofs, warm wood, local stone, large windows and restrained gold Kyrgyz ornament. Preserve open terrain behind/right of the institute extending toward the mountains for a subsequent future tourist-base addition; no tourist base yet.\nPhotorealistic premium architecture photography, very detailed, coherent shadows and perspective. No text, labels, numbers, logos, borders or watermark. Do not redesign the existing campus, no new camera angle, no zoom out, no giant buildings, no city skyscrapers. Output a landscape image with the same aspect ratio as the edit target."
+      },
+      {
+        "id": "09-mountain-base-v1",
+        "path": "local-source/exec-cbe2b1e4-229b-43ad-bec3-22d56e8faeb2.png",
+        "reference": "08-academic-town-v1.png",
+        "prompt": "Use case: precise-object-edit. Asset type: photorealistic architectural visualization, ninth and final frame of a continuous development filmstrip.\nInput image 1 is the EDIT TARGET, the eighth frame showing a Kyrgyz academic town surrounding its institute. ADD a mountain tourism and trekking base specifically in the empty terrain BEHIND the institute toward the mountains, in the upper-right midground of this same scene.\nPreserve EXACTLY the same camera angle, framing, 16:9 aspect ratio, mountain skyline, clouds, lighting, original campus and academic town, foreground container, four chalets, water tower, laboratory wings, central institute, parking, approach road and all existing structures and their positions. No zoom or camera movement.\nThe addition must be clearly visible in the available space to the right behind the institute: a beautiful compact alpine trekking base with five or six small timber-and-stone guest cabins with solar roofs, a reception and mountain-guides lodge, an open paved/gravel gathering courtyard where small groups of backpackers prepare to depart, a modest equipment shelter and trailhead signboard (no legible text). A narrow access lane connects the academic campus to this base; a visible winding footpath continues from the gathering plaza into the foothills beyond. Include a few tiny hikers on the trail for scale. The base must read as a separate, welcoming starting point for mountain hikes, beyond the scientific buildings and closer to the mountains. Distinct thoughtful layout, realistic scale and clear separation between cabins, nestled into the existing terrain without obscuring the mountain horizon. Same coordinated warm wood/local stone/dark solar roofs and subtle Kyrgyz detailing.\nKeep all original foreground and left academic town intact; add only the tourism base and paths in the open background-right area. Premium photorealistic architectural photography, consistent perspective and shadows, sharp natural detail. No labels, numbers, logos, borders, watermark, large tents, giant hotels or ski lifts.",
+        "correctionPrompt": "Use case: precise-object-edit. Image 1 is the EDIT TARGET (academic town with added tourist base), image 2 is the exact architectural identity REFERENCE (the preceding frame, academic town).\nMake ONE targeted correction to image 1: restore the central institute building to the exact full three-storey height and roofline it has in image 2. The institute must NOT shrink between frames. In image 2 the broad central glass atrium has a higher roof rising above its wings, the entire stone/timber institute spans from x roughly 840 to 1520 and the central roof is around y267 in this 1672x941 image. Match its original façade, proportions, position and solar roof from image 2 exactly. Keep the rest of image 1 unchanged: foreground container, four chalets, residential quarter on the left, labs, parking, road, landscape, mountains, lighting and the new tourist base behind the institute on upper right. Tourist base cabins and main lodge may be naturally partly occluded by the restored institute, but the gathering area and the winding mountain hiking trail at the far right should remain visible. If necessary place tourist cabins slightly uphill in the open terrain to keep them visible; do not lower or shrink the institute to reveal them. Same locked camera and crop, no text or watermark. Photorealistic architectural visualization, 16:9."
+      }
+    ]
+  }
+}

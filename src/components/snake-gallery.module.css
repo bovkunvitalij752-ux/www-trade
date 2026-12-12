@@ -1,0 +1,26 @@
+.gallery{margin-top:30px;min-width:0;container-type:inline-size}
+.heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+.heading h3{font-family:'Noto Sans Variable',var(--sans);font-size:16px;font-weight:700;color:#5b3329;margin:0}
+.heading>span{font-size:11px;letter-spacing:.14em;color:#806b47}
+.feature{position:relative;aspect-ratio:3/2;margin:0;isolation:isolate;overflow:hidden;border:1px solid #b78a43;background:#514b3c;border-radius:4px}
+.feature::after{content:'';position:absolute;inset:9px;border:1px solid #e4c99570;border-radius:1px;pointer-events:none}
+.feature>img{object-fit:cover}
+.shade{position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#11170bd9);pointer-events:none}
+.sceneLabel{position:absolute;top:20px;left:20px;padding:5px 9px;background:#1c241bd9;border:1px solid #d1ba8b70;color:#fff4df;font-size:11px;font-weight:600;letter-spacing:.04em}
+.feature figcaption{position:absolute;inset:auto 24px 22px;color:#fff;display:flex;flex-direction:column;gap:3px}
+.feature figcaption strong{font-family:'Noto Sans Variable',var(--sans);font-size:clamp(22px,4.8cqi,30px);font-weight:750;line-height:1.2}
+.feature figcaption i{color:#f1d6a6;font-size:14px;line-height:1.5}
+.species{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.card{min-width:0;padding:5px 5px 11px;display:flex;flex-direction:column;align-items:stretch;gap:5px;background:#fdfbf7;border:1px solid #d6cebc;border-radius:3px;cursor:pointer;text-align:left;color:#252a22;transition:border-color .18s,background-color .18s,box-shadow .18s}
+.thumbnail{position:relative;display:block;aspect-ratio:1;overflow:hidden;border-radius:1px;background:#746c54;margin-bottom:3px}
+.thumbnail img{object-fit:cover;object-position:right center;transition:transform .35s}
+.card:hover{border-color:#a77530;background:#f4eddf}
+.card:hover .thumbnail img{transform:scale(1.04)}
+.cardName{font-family:'Noto Sans Variable',var(--sans);font-size:16px;font-weight:700;line-height:1.35;padding-inline:3px;overflow-wrap:anywhere}
+.cardCaption{font-size:11px;line-height:1.4;color:#625d51;padding-inline:3px;overflow-wrap:anywhere}
+.featured{border:2px solid #b2843c;padding:4px 4px 10px;background:#f7efdf}
+.focusMark{position:absolute;top:5px;right:5px;display:grid;place-items:center;width:23px;height:23px;color:#f0cf8e;background:#551d2cec;font-size:12px;border:1px solid #cba05c}
+.card[aria-pressed='true']{border-color:#7d501c;box-shadow:0 0 0 2px #b88b45,0 4px 15px #593d1710;background:#f2e4c9}
+.card:focus-visible{outline:3px solid #591b2a;outline-offset:5px}
+@container(max-width:440px){.species{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.thumbnail{aspect-ratio:4/3}.cardName{font-size:16px}.cardCaption{font-size:12px}.feature figcaption{inset:auto 20px 20px}.sceneLabel{top:17px;left:17px}}
+@media(prefers-reduced-motion:reduce){.card,.thumbnail img{transition:none}.card:hover .thumbnail img{transform:none}}

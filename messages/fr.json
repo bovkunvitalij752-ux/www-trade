@@ -1,0 +1,395 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "Le projet",
+    "research": "Recherche",
+    "heritage": "Patrimoine régional",
+    "team": "Équipe",
+    "documentation": "Documentation",
+    "status": "État du projet",
+    "contacts": "Contact",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d’utilisation"
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "menu": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "language": "Choisir la langue",
+    "navigation": "Navigation principale",
+    "explore": "Découvrir le projet",
+    "learn": "En savoir plus",
+    "allResearch": "Explorer les axes de recherche",
+    "viewDocs": "Voir la documentation",
+    "viewStatus": "Voir l’état du projet",
+    "back": "Retour à l’accueil",
+    "details": "Lire la suite",
+    "all": "Tous les documents",
+    "published": "Publié",
+    "review": "En cours de vérification",
+    "unpublished": "Non publié",
+    "filter": "Filtrer par statut",
+    "empty": "Aucun document avec ce statut.",
+    "download": "Ouvrir le document",
+    "notAvailable": "En attente d’informations confirmées",
+    "current": "Étape actuelle",
+    "planned": "Prochain point à examiner",
+    "imageCredits": "Sources et licences des images",
+    "source": "Source",
+    "license": "Licence",
+    "imageChanges": "Images redimensionnées et recadrées pour l’affichage. Les adaptations Wikimedia conservent leurs licences d’origine.",
+    "notFound": "Page introuvable",
+    "notFoundText": "Cette page n’est pas disponible. Découvrez le projet depuis l’accueil.",
+    "rights": "Tous droits réservés.",
+    "prototype": "Site d’information · Projet en développement",
+    "photoDemo": "Photographie illustrative",
+    "photoMountain": "Sud du Kirghizistan · Vue vers le pic Lénine",
+    "photoLab": "Laboratoire de référence · Hors WWW TRADE",
+    "photoSnake": "Vipera berus · Espèce illustrative, hors projet",
+    "mountainAlt": "Vallée verdoyante et sommets enneigés dans le sud du Kirghizistan",
+    "labAlt": "Chercheur au microscope dans un laboratoire présenté à titre illustratif",
+    "snakeAlt": "Gros plan d’une vipère péliade dans un environnement naturel reconstitué",
+    "footerText": "Patrimoine naturel. Un avenir scientifique réfléchi.",
+    "countryTag": "RÉPUBLIQUE KIRGHIZE",
+    "technologyNote": "Ce site a été développé à l’aide de technologies modernes d’intelligence artificielle"
+  },
+  "hero": {
+    "eyebrow": "ANCRÉS DANS LA NATURE. GUIDÉS PAR LA SCIENCE.",
+    "title": "Le patrimoine naturel du Kirghizistan.",
+    "accent": "De nouvelles perspectives scientifiques.",
+    "description": "Initiative de recherche herpétologique — Région d’Och, République kirghize.",
+    "location": "Région d’Och, République kirghize",
+    "scroll": "Découvrir notre initiative"
+  },
+  "about": {
+    "eyebrow": "01 / L’INITIATIVE",
+    "title": "À la rencontre du patrimoine naturel et de la curiosité scientifique.",
+    "intro": "WWW TRADE développe une initiative herpétologique dans le district d’Aravan, région d’Och, en République kirghize.",
+    "body": "Le concept réunit un intérêt pour les reptiles, la biodiversité et les possibilités d’une recherche scientifique responsable. Un serpentarium envisagé fait partie de l’initiative à l’étude.",
+    "extra": "Le projet est en développement et soumis à un examen par des experts. Son périmètre scientifique, son cadre organisationnel et ses activités futures restent à confirmer.",
+    "historyTitle": "Une perspective régionale",
+    "history": "Les paysages et le patrimoine culturel du sud du Kirghizistan forment le contexte de l’initiative. Les références historiques concernant le projet ou un établissement antérieur seront ajoutées après vérification des sources.",
+    "principles": [
+      {
+        "title": "Intégrité scientifique",
+        "text": "Distinguer les intérêts de recherche des résultats vérifiés."
+      },
+      {
+        "title": "Respect de la nature",
+        "text": "Placer la biodiversité et la gestion responsable au cœur du concept."
+      },
+      {
+        "title": "Communication claire",
+        "text": "Publier les informations de l’entreprise après confirmation."
+      }
+    ]
+  },
+  "research": {
+    "eyebrow": "02 / AXES SCIENTIFIQUES",
+    "title": "Une approche reliée des sciences du vivant.",
+    "intro": "Cinq domaines complémentaires orientent les recherches envisagées.",
+    "body": "Il s’agit de domaines d’intérêt, et non d’affirmations sur des laboratoires opérationnels, des études achevées ou des programmes approuvés. Les projets précis nécessitent une expertise et un examen appropriés.",
+    "fields": [
+      {
+        "title": "Herpétologie",
+        "text": "Comprendre les reptiles et les amphibiens, leur écologie et leurs relations avec les habitats naturels.",
+        "imageAlt": "Concept d’herpétologie : serpent dans un habitat vitré avec ornement kirghiz et montagnes"
+      },
+      {
+        "title": "Recherche pharmacologique",
+        "text": "Explorer la littérature scientifique sur les composés biologiques naturels et leur intérêt potentiel pour la médecine future.",
+        "imageAlt": "Concept de pharmacologie : plantes, verrerie et sculpture moléculaire dans un espace de recherche d’inspiration kirghize"
+      },
+      {
+        "title": "Toxicologie",
+        "text": "Un regard scientifique sur les effets biologiques, l’évaluation des risques et l’interprétation responsable des données.",
+        "imageAlt": "Concept de toxicologie : un spécialiste ganté soutient un serpent près d’un récipient de laboratoire, avec un échantillon et une visualisation moléculaire abstraite de la recherche d’antivenins"
+      },
+      {
+        "title": "Biodiversité",
+        "text": "Documenter la diversité naturelle et prendre en compte la conservation des écosystèmes régionaux.",
+        "imageAlt": "Concept de biodiversité : fleurs alpines, torrent et étui d’observation ornementé"
+      },
+      {
+        "title": "Santé publique",
+        "text": "Relier les connaissances scientifiques à l’éducation, à la prévention et à la sensibilisation en santé publique.",
+        "imageAlt": "Chercheurs en blouse blanche près d’un écran plat présentant un serpent, une chaîne de montagnes et des plantes dans un intérieur d’inspiration kirghize"
+      }
+    ],
+    "noteTitle": "Une initiative en construction",
+    "note": "Les intérêts de recherche ne prouvent ni efficacité clinique, ni disponibilité de produits, ni autorisation d’exercer des activités réglementées."
+  },
+  "heritage": {
+    "eyebrow": "03 / NOS RACINES RÉGIONALES",
+    "title": "Un paysage extraordinaire. Une responsabilité durable.",
+    "intro": "La région d’Och constitue le cadre géographique de l’initiative WWW TRADE. La zone de projet envisagée est le district d’Aravan.",
+    "body": "Les paysages montagneux du Kirghizistan invitent à une approche attentive du patrimoine naturel : observer, apprendre et prendre soin des milieux qui soutiennent la biodiversité.",
+    "extra": "Le panorama montre le sud du Kirghizistan près du pic Lénine. Il illustre le paysage régional et ne désigne pas le site envisagé du projet.",
+    "place": "District d’Aravan",
+    "country": "République kirghize",
+    "region": "Région d’Och",
+    "label": "GÉOGRAPHIE DU PROJET"
+  },
+  "team": {
+    "eyebrow": "PERSONNES ET EXPERTISE",
+    "title": "L’expertise commence par des qualifications vérifiées.",
+    "intro": "Cette rubrique est réservée aux informations confirmées sur les participants au projet.",
+    "body": "Noms, fonctions, qualifications et portraits seront publiés après vérification et avec l’accord des participants.",
+    "emptyTitle": "Les informations sur l’équipe sont en préparation",
+    "empty": "Aucun profil individuel ni partenariat institutionnel n’a encore été confirmé pour publication.",
+    "principle": "Une présentation fiable de l’expertise participe à une communication scientifique responsable."
+  },
+  "documentation": {
+    "eyebrow": "INFORMATIONS DE L’ENTREPRISE",
+    "title": "La transparence, document après document.",
+    "intro": "Un espace de publication des documents d’entreprise et des éléments du projet vérifiés.",
+    "body": "Choisissez un organisme pour consulter les documents publiés et leurs références.",
+    "columns": {
+      "name": "Catégorie de document",
+      "status": "Statut de publication"
+    },
+    "items": {
+      "corporate": "Informations d’immatriculation",
+      "research": "Présentation du projet et des recherches",
+      "permits": "Licences et permis, le cas échéant"
+    },
+    "explanation": "Publié signifie qu’un fichier vérifié est disponible. En cours de vérification signifie qu’un document réel est examiné. Non publié signifie qu’aucun fichier public approuvé n’est disponible.",
+    "noFiles": "Aucun fichier n’est actuellement disponible au téléchargement."
+  },
+  "status": {
+    "eyebrow": "ÉTAT DU PROJET",
+    "title": "Une progression réfléchie.",
+    "intro": "L’initiative est en développement et fait l’objet d’un examen par des experts.",
+    "body": "Le concept et les domaines d’activité proposés sont à l’étude. Ce site ne confirme ni l’exploitation d’une installation ni l’octroi d’une autorisation réglementaire.",
+    "steps": [
+      {
+        "title": "Développement et examen par des experts",
+        "text": "Étape actuelle selon la description fournie du projet."
+      },
+      {
+        "title": "Confirmation des éléments du projet",
+        "text": "Les publications futures dépendent d’informations et de documents vérifiés."
+      },
+      {
+        "title": "Publication des mises à jour confirmées",
+        "text": "Les prochaines étapes et échéances seront communiquées après confirmation."
+      }
+    ],
+    "notice": "Aucun chiffre de production, résultat de laboratoire, soutien gouvernemental ou calendrier de lancement n’est affirmé."
+  },
+  "contacts": {
+    "eyebrow": "CONTACTS DE L’ENTREPRISE",
+    "title": "Les bases d’un dialogue futur.",
+    "intro": "Informations d’entreprise fournies pour l’initiative WWW TRADE.",
+    "body": "Les coordonnées vérifiées seront publiées dès qu’elles seront disponibles. Ce prototype ne reçoit pas de messages et ne collecte pas de données de demande.",
+    "legal": "Dénomination juridique",
+    "country": "Pays",
+    "region": "Région du projet",
+    "address": "Adresse postale",
+    "email": "Courriel",
+    "phone": "Téléphone",
+    "pending": "Non publié — en attente de confirmation",
+    "entityNote": "La dénomination juridique est reproduite selon le descriptif du projet ; les documents d’immatriculation ne sont pas encore publiés."
+  },
+  "privacy": {
+    "eyebrow": "INFORMATIONS JURIDIQUES",
+    "title": "Politique de confidentialité",
+    "intro": "Informations de confidentialité pour ce prototype local.",
+    "sections": [
+      {
+        "title": "Portée",
+        "text": "Cette notice décrit le prototype actuel de WWW TRADE. Les informations de l’entreprise figurent dans Contact. Un interlocuteur confirmé pour la confidentialité doit être ajouté avant l’ouverture publique."
+      },
+      {
+        "title": "Informations traitées",
+        "text": "Il n’y a ni formulaire, ni compte, ni paiement, ni outil d’analyse intégré. L’application ne collecte pas intentionnellement de données de demande ou de profil. Le serveur peut traiter les données techniques habituelles des requêtes pour fournir les pages."
+      },
+      {
+        "title": "Préférence linguistique",
+        "text": "Le cookie WWW_TRADE_LOCALE mémorise la langue choisie pendant un an au maximum. Il sert à la navigation linguistique, pas à la publicité. Vous pouvez le supprimer dans les paramètres du navigateur."
+      },
+      {
+        "title": "Images et liens externes",
+        "text": "Les photographies, illustrations, polices et limites cartographiques sont hébergées localement. Lorsque la carte approche de la zone visible, les tuiles satellites sont chargées depuis NASA GIBS, qui reçoit les informations techniques habituelles de la requête HTTP, dont l’adresse IP. La géolocalisation de l’appareil n’est pas demandée. Les liens vers les sources et licences mènent à des sites tiers ayant leurs propres règles de confidentialité."
+      },
+      {
+        "title": "Avant l’ouverture publique",
+        "text": "Ce brouillon doit être vérifié au regard de l’hébergement réel, des finalités, des durées de conservation et des obligations applicables. Tout futur formulaire ou outil d’analyse exige une mise à jour."
+      }
+    ]
+  },
+  "terms": {
+    "eyebrow": "INFORMATIONS JURIDIQUES",
+    "title": "Conditions d’utilisation",
+    "intro": "Conditions d’utilisation de ce prototype informatif.",
+    "sections": [
+      {
+        "title": "Finalité informative",
+        "text": "Le site présente un projet en développement et en cours d’examen par des experts. Son contenu est général et ne constitue ni conseil médical, ni offre d’investissement, ni offre commerciale de matières biologiques."
+      },
+      {
+        "title": "Présentation du projet",
+        "text": "Seules les informations confirmées doivent être considérées comme des déclarations sur l’entreprise. Les photos illustratives ne montrent pas ses installations, salariés, résultats de recherche ou spécimens."
+      },
+      {
+        "title": "Documents et autorisations",
+        "text": "Une catégorie vide ou un statut de publication ne prouve pas l’existence d’une licence, d’un permis ou d’un certificat. Aucun agrément ou soutien gouvernemental n’est sous-entendu."
+      },
+      {
+        "title": "Propriété intellectuelle",
+        "text": "Les photos de tiers restent soumises aux licences indiquées dans les crédits. La réutilisation de la marque et des contenus originaux du site nécessite l’autorisation appropriée."
+      },
+      {
+        "title": "Mises à jour et demandes",
+        "text": "Les contenus peuvent évoluer avec la vérification des informations. Des coordonnées confirmées et une version finale juridiquement vérifiée de ces conditions doivent être publiées avant l’ouverture publique."
+      }
+    ]
+  },
+  "geography": {
+    "viewLabel": "Étendue de la carte",
+    "overview": "Toute la région d’Och",
+    "detail": "District d’Aravan en détail",
+    "description": "Carte satellite de la région d’Och avec le district d’Aravan délimité en rouge.",
+    "zoomIn": "Zoom avant",
+    "zoomOut": "Zoom arrière",
+    "north": "N",
+    "oshCity": "Och",
+    "loading": "Chargement de la carte satellite…",
+    "unavailable": "Les images satellites sont temporairement indisponibles.",
+    "note": "Le contour rouge indique les limites administratives du district d’Aravan, le contexte géographique de l’initiative.",
+    "sources": "Sources et données cartographiques",
+    "archive": "Mosaïque satellite : NASA GIBS / Landsat WELD, archives de 2000.",
+    "boundaries": "Limites : ministère des Situations d’urgence de la République kirghize, publiées par OCHA HDX ; données de 2018, jeu de données vérifié en 2024.",
+    "download": "Télécharger les limites en GeoJSON"
+  },
+  "snakes": {
+    "title": "Le monde des serpents",
+    "choose": "Choisir une espèce de serpent",
+    "scene": "Illustration de l’espèce",
+    "species": [
+      {
+        "name": "Vipère lébétine",
+        "alt": "Une vipère lébétine gris-brun tachetée rampant sur un sol pierreux parmi des plantes basses."
+      },
+      {
+        "name": "Couleuvre tessellée",
+        "alt": "Une couleuvre tessellée au motif sombre en damier parmi des galets de rivière."
+      },
+      {
+        "name": "Couleuvre de Dione",
+        "alt": "Une fine couleuvre de Dione sur un sol sec près d’herbes et de pierres."
+      },
+      {
+        "name": "Vipère des steppes",
+        "alt": "Une vipère des steppes au zigzag dorsal sombre parmi des herbes sèches."
+      }
+    ]
+  },
+  "development": {
+    "eyebrow": "03 / CONCEPT DE DÉVELOPPEMENT",
+    "title": "Du premier module à une cité scientifique.",
+    "intro": "Neuf images racontent la croissance d’un même site, du module autonome à la cité scientifique et à une base de randonnée en montagne.",
+    "location": "District d’Aravan · République kirghize",
+    "viewer": "Images du concept de développement : utilisez les flèches ou balayez l’image",
+    "reel": "Bande d’images",
+    "concept": "Concept architectural",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "hint": "Parcourez le développement",
+    "scrub": "Faire défiler la bande",
+    "choose": "Choisir une image du développement",
+    "footer": "Un scénario visuel de développement pour l’initiative de recherche.",
+    "frames": [
+      {
+        "title": "Paysage naturel",
+        "text": "Les montagnes et le terrain ouvert constituent le point de départ du concept.",
+        "alt": "Une chaîne de montagnes et un champ verdoyant sans bâtiments."
+      },
+      {
+        "title": "Le premier module",
+        "text": "Un conteneur moderne doté de panneaux solaires forme la première base autonome.",
+        "alt": "Un conteneur moderne avec baies vitrées, terrasse et panneaux solaires devant les montagnes."
+      },
+      {
+        "title": "Chalet de recherche",
+        "text": "Un chalet aux fenêtres panoramiques et au toit solaire rejoint le premier module.",
+        "alt": "Le conteneur et un chalet en bois et pierre avec baies panoramiques et panneaux solaires."
+      },
+      {
+        "title": "Village de chercheurs",
+        "text": "Plusieurs chalets, un château d’eau et une route composent une petite base.",
+        "alt": "Quatre chalets à toiture solaire, un conteneur, un château d’eau et une route d’accès."
+      },
+      {
+        "title": "Complexe de laboratoires",
+        "text": "Des laboratoires modernes complètent les modules de vie et de travail.",
+        "alt": "Deux nouveaux laboratoires près des chalets, du château d’eau et de la route."
+      },
+      {
+        "title": "Espaces aménagés",
+        "text": "Parking, cheminements piétons et espaces verts relient l’ensemble du complexe.",
+        "alt": "Laboratoires et chalets avec parking, voitures, chemins et espaces paysagers."
+      },
+      {
+        "title": "Institut de recherche",
+        "text": "L’institut relie les laboratoires et devient le cœur de la future cité scientifique.",
+        "alt": "Un grand institut avec atrium vitré, laboratoires, chalets, toitures solaires et parking."
+      },
+      {
+        "title": "Cité scientifique",
+        "text": "Des résidences, une bibliothèque et des espaces publics paysagers se développent autour de l’institut.",
+        "alt": "Une cité scientifique autour de l’institut avec des résidences et des bâtiments universitaires à toiture solaire, des rues arborées et des places."
+      },
+      {
+        "title": "Base de randonnée",
+        "text": "Derrière l’institut, des chalets et une place de rassemblement marquent le départ des randonnées en montagne.",
+        "alt": "Une base touristique derrière l’institut avec des chalets, une maison des guides, une place de rassemblement et un sentier emprunté par des randonneurs vers les montagnes."
+      }
+    ]
+  },
+  "authorities": {
+    "eyebrow": "AUTORITÉS ET DOCUMENTS",
+    "title": "Licences, certificats et autorisations.",
+    "intro": "Les documents du projet, classés par organismes et autorités publiques.",
+    "open": "Documents de l’organisme",
+    "all": "Toute la documentation",
+    "registry": "Documents par organisme",
+    "unpublished": "Fichier non publié",
+    "fileNote": "Le numéro, la date de délivrance et la copie du document seront disponibles lors de la publication du fichier.",
+    "general": "Documents de l’entreprise",
+    "items": [
+      {
+        "title": "Mairie d’Och",
+        "name": "Mairie d’Och / services d’architecture, d’urbanisme et des affaires foncières"
+      },
+      {
+        "title": "Ressources naturelles et écologie",
+        "name": "Ministère des Ressources naturelles, de l’Écologie et de la Supervision technique de la République kirghize"
+      },
+      {
+        "title": "Service vétérinaire",
+        "name": "Service vétérinaire auprès du ministère des Ressources en eau, de l’Agriculture et de l’Industrie de transformation de la République kirghize"
+      },
+      {
+        "title": "Service des douanes",
+        "name": "Service national des douanes auprès du Cabinet des ministres de la République kirghize"
+      },
+      {
+        "title": "Santé publique",
+        "name": "Ministère de la Santé de la République kirghize et service sanitaire et épidémiologique"
+      },
+      {
+        "title": "Situations d’urgence",
+        "name": "Ministère des Situations d’urgence de la République kirghize"
+      },
+      {
+        "title": "Service fiscal",
+        "name": "Service national des impôts auprès du Cabinet des ministres de la République kirghize"
+      },
+      {
+        "title": "Justice et immatriculation",
+        "name": "Ministère de la Justice de la République kirghize / organismes d’immatriculation des personnes morales"
+      }
+    ]
+  }
+}

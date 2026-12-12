@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env.local
+test-results/
+playwright-report/
+*.tsbuildinfo
+.next-export/
+out/
+.env*
+!.env.example
+.DS_Store
+src/proxy.static-disabled
+.next-server-backup/

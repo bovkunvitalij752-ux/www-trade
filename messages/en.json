@@ -1,0 +1,395 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About us",
+    "research": "Research",
+    "heritage": "Regional heritage",
+    "team": "Team",
+    "documentation": "Documentation",
+    "status": "Project status",
+    "contacts": "Contacts",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "language": "Choose language",
+    "navigation": "Main navigation",
+    "explore": "Explore the project",
+    "learn": "Learn more",
+    "allResearch": "Explore our research focus",
+    "viewDocs": "View documentation",
+    "viewStatus": "View project status",
+    "back": "Back to home",
+    "details": "Read more",
+    "all": "All documents",
+    "published": "Published",
+    "review": "Under review",
+    "unpublished": "Not published",
+    "filter": "Filter by status",
+    "empty": "No documents with this status.",
+    "download": "Open document",
+    "notAvailable": "Awaiting confirmed information",
+    "current": "Current stage",
+    "planned": "Next consideration",
+    "imageCredits": "Image sources & licenses",
+    "source": "Source",
+    "license": "License",
+    "imageChanges": "Images resized and cropped for display. Wikimedia adaptations retain their original licenses.",
+    "notFound": "Page not found",
+    "notFoundText": "This page is unavailable. Explore the project from the home page.",
+    "rights": "All rights reserved.",
+    "prototype": "Information website · Project in development",
+    "photoDemo": "Illustrative photograph",
+    "photoMountain": "Southern Kyrgyzstan · View towards Lenin Peak",
+    "photoLab": "Reference laboratory · Not a WWW TRADE facility",
+    "photoSnake": "Vipera berus · Illustrative species, not a project specimen",
+    "mountainAlt": "Green mountain valley and snow-covered peaks in southern Kyrgyzstan",
+    "labAlt": "A researcher looking through a microscope in a reference laboratory",
+    "snakeAlt": "Close view of a European adder in a naturalistic setting",
+    "footerText": "Natural heritage. A considered scientific future.",
+    "countryTag": "KYRGYZ REPUBLIC",
+    "technologyNote": "This website was developed with modern artificial intelligence technologies"
+  },
+  "hero": {
+    "eyebrow": "ROOTED IN NATURE. GUIDED BY SCIENCE.",
+    "title": "Kyrgyzstan's Natural Heritage.",
+    "accent": "Modern Scientific Opportunities.",
+    "description": "Herpetological Research Initiative — Osh Region, Kyrgyz Republic.",
+    "location": "Osh Region, Kyrgyz Republic",
+    "scroll": "Discover our initiative"
+  },
+  "about": {
+    "eyebrow": "01 / THE INITIATIVE",
+    "title": "Where natural heritage meets scientific curiosity.",
+    "intro": "WWW TRADE is developing a herpetological initiative in the Aravan District of the Osh Region, Kyrgyz Republic.",
+    "body": "The concept brings together an interest in reptiles, biodiversity and the potential of responsible scientific research. A proposed serpentarium forms part of the initiative under consideration.",
+    "extra": "The project is at the development and expert review stage. Its scientific scope, organizational framework and future activities remain subject to confirmation.",
+    "historyTitle": "A regional perspective",
+    "history": "The landscapes and cultural heritage of southern Kyrgyzstan provide the context for the initiative. Historical references about the project or a predecessor institution will be added only after source verification.",
+    "principles": [
+      {
+        "title": "Scientific integrity",
+        "text": "Distinguish research interests from verified findings."
+      },
+      {
+        "title": "Respect for nature",
+        "text": "Place biodiversity and responsible stewardship at the center of the concept."
+      },
+      {
+        "title": "Clear communication",
+        "text": "Publish corporate information when it has been confirmed."
+      }
+    ]
+  },
+  "research": {
+    "eyebrow": "02 / SCIENTIFIC FOCUS",
+    "title": "A connected view of life science.",
+    "intro": "Five complementary fields shape the proposed research direction.",
+    "body": "These are areas of interest, not a claim of operational laboratories, completed studies or approved programmes. Specific research plans require appropriate expertise and review.",
+    "fields": [
+      {
+        "title": "Herpetology",
+        "text": "Understanding reptiles and amphibians, their ecology and their relationship with natural habitats.",
+        "imageAlt": "Herpetology concept: a snake in a glass habitat with Kyrgyz ornament and a mountain backdrop"
+      },
+      {
+        "title": "Pharmacological research",
+        "text": "Exploring the scientific literature on natural biological compounds and their potential relevance to future medicine.",
+        "imageAlt": "Pharmacology concept: botanical specimens, glassware and a molecular sculpture in a Kyrgyz-inspired research studio"
+      },
+      {
+        "title": "Toxicology",
+        "text": "A scientific perspective on biological effects, risk assessment and responsible interpretation of evidence.",
+        "imageAlt": "Toxicology concept: a gloved specialist supports a snake near a laboratory vessel, with a sample and an abstract molecular visualization of antivenom research"
+      },
+      {
+        "title": "Biodiversity",
+        "text": "Documenting natural diversity and considering the conservation of regional ecosystems.",
+        "imageAlt": "Biodiversity concept: alpine flowers, a mountain stream and an ornamented field observation case"
+      },
+      {
+        "title": "Public health",
+        "text": "Connecting scientific understanding with education, prevention and public health awareness.",
+        "imageAlt": "Researchers in white coats beside a flat monitor showing a snake, a mountain ridge and botanical imagery in a Kyrgyz-inspired interior"
+      }
+    ],
+    "noteTitle": "An initiative taking shape",
+    "note": "Research interests do not establish clinical efficacy, product availability or authorization to conduct regulated activities."
+  },
+  "heritage": {
+    "eyebrow": "03 / OUR REGIONAL ROOTS",
+    "title": "An extraordinary landscape. A lasting responsibility.",
+    "intro": "The Osh Region is the geographic setting for the WWW TRADE initiative. Its planned project area is the Aravan District.",
+    "body": "Kyrgyzstan's mountain landscapes invite a thoughtful approach to natural heritage: observation, learning and care for the environments that sustain biodiversity.",
+    "extra": "The panorama shows southern Kyrgyzstan near Lenin Peak. It illustrates the broader regional landscape and does not identify the proposed project site.",
+    "place": "Aravan District",
+    "country": "Kyrgyz Republic",
+    "region": "Osh Region",
+    "label": "PROJECT GEOGRAPHY"
+  },
+  "team": {
+    "eyebrow": "PEOPLE & EXPERTISE",
+    "title": "Expertise begins with verified credentials.",
+    "intro": "This section is reserved for confirmed information about project participants.",
+    "body": "Names, roles, qualifications and portraits will be published after verification and with the participants' consent.",
+    "emptyTitle": "Team information is being prepared",
+    "empty": "No individual profiles or institutional partnerships have been confirmed for publication.",
+    "principle": "A clear record of expertise is part of responsible scientific communication."
+  },
+  "documentation": {
+    "eyebrow": "CORPORATE INFORMATION",
+    "title": "Transparency, document by document.",
+    "intro": "A publication space for verified corporate records and project materials.",
+    "body": "Choose an authority to view published documents and their details.",
+    "columns": {
+      "name": "Document category",
+      "status": "Publication status"
+    },
+    "items": {
+      "corporate": "Corporate registration information",
+      "research": "Project and research overview",
+      "permits": "Licenses and permits, where applicable"
+    },
+    "explanation": "Published means a verified file is available. Under review means an actual document is being checked. Not published means no approved public file is available.",
+    "noFiles": "No files are currently available for download."
+  },
+  "status": {
+    "eyebrow": "PROJECT STATUS",
+    "title": "A measured path forward.",
+    "intro": "The initiative is in development and under expert review.",
+    "body": "The concept and proposed areas of activity are being considered. This website does not establish that a facility is operating or that any regulatory permission has been granted.",
+    "steps": [
+      {
+        "title": "Development & expert review",
+        "text": "Current stage as described in the project brief."
+      },
+      {
+        "title": "Confirmation of project materials",
+        "text": "Future publication depends on verified information and documents."
+      },
+      {
+        "title": "Publication of confirmed updates",
+        "text": "Further stages and timelines will be shared when confirmed."
+      }
+    ],
+    "notice": "No production figures, laboratory results, government endorsements or launch dates are asserted."
+  },
+  "contacts": {
+    "eyebrow": "CORPORATE CONTACTS",
+    "title": "A foundation for future dialogue.",
+    "intro": "Corporate details provided for the WWW TRADE initiative.",
+    "body": "Verified contact channels will be published here when available. This prototype does not accept messages or collect enquiry data.",
+    "legal": "Legal name",
+    "country": "Country",
+    "region": "Project region",
+    "address": "Postal address",
+    "email": "Email",
+    "phone": "Telephone",
+    "pending": "Not published — awaiting confirmation",
+    "entityNote": "Legal name reproduced as provided in the project brief; registration documents are not yet published."
+  },
+  "privacy": {
+    "eyebrow": "LEGAL INFORMATION",
+    "title": "Privacy policy",
+    "intro": "Privacy information for this local website prototype.",
+    "sections": [
+      {
+        "title": "Scope",
+        "text": "This notice describes the current prototype of WWW TRADE. The company details are provided in Contacts. A confirmed privacy contact must be added before public launch."
+      },
+      {
+        "title": "Information handled",
+        "text": "There are no enquiry forms, accounts, payments or analytics integrations. The application does not intentionally collect enquiry or profile data. The server may process standard technical request information needed to deliver pages."
+      },
+      {
+        "title": "Language preference",
+        "text": "The WWW_TRADE_LOCALE cookie remembers your selected language for up to one year. It is used for language navigation, not advertising. You can remove it through your browser settings."
+      },
+      {
+        "title": "Images and external links",
+        "text": "Photographs, illustrations, fonts and map boundaries are hosted locally. When the map approaches the viewport, satellite tiles load from NASA GIBS, which receives standard HTTP request information including the IP address. Device geolocation is not requested. External source and license links lead to third-party websites with their own privacy practices."
+      },
+      {
+        "title": "Before public launch",
+        "text": "This draft must be reviewed against the actual hosting setup, processing purposes, retention periods and applicable obligations. Any future forms or analytics require an updated notice."
+      }
+    ]
+  },
+  "terms": {
+    "eyebrow": "LEGAL INFORMATION",
+    "title": "Terms of use",
+    "intro": "Conditions for using this informational prototype.",
+    "sections": [
+      {
+        "title": "Informational purpose",
+        "text": "The website presents a project in development and under expert review. Its content is general information and is not medical advice, an investment offer or a commercial offer for biological materials."
+      },
+      {
+        "title": "Project representations",
+        "text": "Only confirmed information should be treated as a statement about the company. Illustrative photographs do not show company facilities, employees, research results or project specimens."
+      },
+      {
+        "title": "Documents and permissions",
+        "text": "An empty document category or a publication status does not establish that a license, permit or certificate exists. No government approval or support is implied."
+      },
+      {
+        "title": "Intellectual property",
+        "text": "Third-party photographs remain subject to the licenses listed in the image credits. Brand and original website materials may be reused only with the appropriate permission."
+      },
+      {
+        "title": "Updates and enquiries",
+        "text": "Content may change as information is verified. Confirmed contact details and a legally reviewed final version of these terms must be published before a public launch."
+      }
+    ]
+  },
+  "geography": {
+    "viewLabel": "Map extent",
+    "overview": "All of Osh Region",
+    "detail": "Explore Aravan District",
+    "description": "Satellite map of Osh Region with Aravan District outlined in red.",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "north": "N",
+    "oshCity": "Osh",
+    "loading": "Loading satellite map…",
+    "unavailable": "Satellite imagery is temporarily unavailable.",
+    "note": "The red outline shows the administrative boundaries of Aravan District, the geographical context of the initiative.",
+    "sources": "Map sources and data",
+    "archive": "Satellite mosaic: NASA GIBS / Landsat WELD, 2000 archive.",
+    "boundaries": "Boundaries: Ministry of Emergency Situations of the Kyrgyz Republic, published by OCHA HDX; 2018 data, dataset reviewed in 2024.",
+    "download": "Download GeoJSON boundaries"
+  },
+  "snakes": {
+    "title": "The world of snakes",
+    "choose": "Choose a snake species",
+    "scene": "Species illustration",
+    "species": [
+      {
+        "name": "Gyurza",
+        "alt": "A grey-brown, blotched gyurza crawling across stony ground among low plants."
+      },
+      {
+        "name": "Dice snake",
+        "alt": "A dice snake with dark checkerboard markings among river pebbles."
+      },
+      {
+        "name": "Steppe rat snake",
+        "alt": "A slender steppe rat snake on dry ground beside grass and stones."
+      },
+      {
+        "name": "Steppe viper",
+        "alt": "A steppe viper with a dark dorsal zigzag among dry steppe grasses."
+      }
+    ]
+  },
+  "development": {
+    "eyebrow": "03 / DEVELOPMENT CONCEPT",
+    "title": "From the first module to an academic town.",
+    "intro": "Nine frames of one site growing from an independent module into an academic town and a base for mountain hikes.",
+    "location": "Aravan District · Kyrgyz Republic",
+    "viewer": "Development concept frames: use the arrow keys or swipe the image",
+    "reel": "Frame reel",
+    "concept": "Architectural concept",
+    "previous": "Previous frame",
+    "next": "Next frame",
+    "hint": "Explore the development story",
+    "scrub": "Scrub through the reel",
+    "choose": "Choose a development frame",
+    "footer": "A visual development scenario for the research initiative.",
+    "frames": [
+      {
+        "title": "Natural landscape",
+        "text": "Mountains and open land form the starting point of the concept.",
+        "alt": "A mountain range and open green field without buildings."
+      },
+      {
+        "title": "The first module",
+        "text": "A modern container with solar panels forms the first independent base.",
+        "alt": "One modern container with glazing, a terrace and solar panels against a mountain backdrop."
+      },
+      {
+        "title": "Research chalet",
+        "text": "A chalet with panoramic windows and a solar roof joins the first module.",
+        "alt": "The container and one timber-and-stone chalet with panoramic glazing and solar panels."
+      },
+      {
+        "title": "Research village",
+        "text": "Several chalets, a water tower and a road come together as a small base.",
+        "alt": "Four solar-roof chalets, a container, a water tower and an access road."
+      },
+      {
+        "title": "Laboratory complex",
+        "text": "Contemporary laboratory buildings join the living and working modules.",
+        "alt": "Two new laboratory buildings beside chalets, a water tower and a road."
+      },
+      {
+        "title": "Completed grounds",
+        "text": "Parking, pedestrian routes and landscaping connect the whole complex.",
+        "alt": "Laboratories and chalets with a car park, cars, paths and landscaped grounds."
+      },
+      {
+        "title": "Research institute",
+        "text": "The research institute brings the laboratory buildings together and becomes the heart of a future academic town.",
+        "alt": "A large institute with a glazed atrium, laboratory buildings, chalets, solar roofs and parking."
+      },
+      {
+        "title": "Academic town",
+        "text": "Residential buildings, a library and green public spaces grow around the institute.",
+        "alt": "An academic town surrounding the institute, with solar-roof residential and academic buildings, green streets and plazas."
+      },
+      {
+        "title": "Mountain base",
+        "text": "Behind the institute, guest cabins and a gathering plaza form a starting point for mountain hikes.",
+        "alt": "A tourism base behind the institute, with guest cabins, a guides’ lodge, a gathering plaza and hikers on a trail into the mountains."
+      }
+    ]
+  },
+  "authorities": {
+    "eyebrow": "AUTHORITIES & DOCUMENTS",
+    "title": "Licenses, certificates and permits.",
+    "intro": "Project documents organized by government bodies and authorities.",
+    "open": "Authority documents",
+    "all": "All documentation",
+    "registry": "Documents by authority",
+    "unpublished": "File not published",
+    "fileNote": "The document number, issue date and copy will appear when the file is published.",
+    "general": "Corporate materials",
+    "items": [
+      {
+        "title": "Osh City Hall",
+        "name": "Osh City Hall / architecture, urban planning and land relations authorities"
+      },
+      {
+        "title": "Natural resources & ecology",
+        "name": "Ministry of Natural Resources, Ecology and Technical Supervision of the Kyrgyz Republic"
+      },
+      {
+        "title": "Veterinary service",
+        "name": "Veterinary Service under the Ministry of Water Resources, Agriculture and Processing Industry of the Kyrgyz Republic"
+      },
+      {
+        "title": "Customs service",
+        "name": "State Customs Service under the Cabinet of Ministers of the Kyrgyz Republic"
+      },
+      {
+        "title": "Public health",
+        "name": "Ministry of Health of the Kyrgyz Republic and the sanitary and epidemiological service"
+      },
+      {
+        "title": "Emergency situations",
+        "name": "Ministry of Emergency Situations of the Kyrgyz Republic"
+      },
+      {
+        "title": "Tax service",
+        "name": "State Tax Service under the Cabinet of Ministers of the Kyrgyz Republic"
+      },
+      {
+        "title": "Justice & registration",
+        "name": "Ministry of Justice of the Kyrgyz Republic / legal entity registration authorities"
+      }
+    ]
+  }
+}

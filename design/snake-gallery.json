@@ -1,0 +1,12 @@
+{
+  "mode": "Built-in image_gen",
+  "purpose": "Still photographs of crawling gyurza and three other snake species; same gyurza file used for large view and selected card.",
+  "created": "2026-12-12",
+  "sources": [
+    "https://reptile-database.reptarium.cz/Macrovipera/lebetinus",
+    "https://reptile-database.reptarium.cz/Natrix/tessellata",
+    "https://reptile-database.reptarium.cz/Elaphe/dione",
+    "https://reptile-database.reptarium.cz/Vipera/renardi"
+  ],
+  "note": "AI-generated illustrative scenes, not field photographs or evidence of animals at the proposed project site. Main scene and gyurza card use the same gyurza-v1.webp asset. No motion or video; user explicitly chose a still photograph."
+}
