@@ -9,7 +9,7 @@ export function ActionLink({href,children,light=false,outline=false}: {href:stri
 }
 export function TextLink({href,children}: {href:string;children:ReactNode}) {return <Link href={href} className="text-link">{children}<ArrowUpRight size={17} aria-hidden="true"/></Link>;}
 export function Eyebrow({children}: {children:ReactNode}) {return <p className="eyebrow"><span aria-hidden="true"/>{children}</p>;}
-export function Photo({kind,data,className='',priority=false}: {kind:'mountain'|'lab'|'snake';data:Content;className?:string;priority?:boolean}) {
- const image = {mountain:{src:'/images/kyrgyzstan.jpg',alt:data.ui.mountainAlt,caption:data.ui.photoMountain},lab:{src:'/images/laboratory.jpg',alt:data.ui.labAlt,caption:data.ui.photoLab},snake:{src:'/images/herpetology.jpg',alt:data.ui.snakeAlt,caption:data.ui.photoSnake}}[kind];
- return <figure className={`photo ${className}`}><div className="photo-image"><Image src={assetPath(image.src)} alt={image.alt} fill sizes="(max-width: 760px) 100vw, 55vw" preload={priority}/><span className="photo-badge">{data.ui.photoDemo}</span></div><figcaption>{image.caption}</figcaption></figure>;
+export function Photo({kind,data,className='',priority=false}: {kind:'mountain'|'lab'|'snake'|'vials';data:Content;className?:string;priority?:boolean}) {
+ const image = {mountain:{src:'/images/kyrgyzstan.jpg',alt:data.ui.mountainAlt,caption:data.ui.photoMountain},lab:{src:'/images/laboratory.jpg',alt:data.ui.labAlt,caption:data.ui.photoLab},snake:{src:'/images/herpetology.jpg',alt:data.ui.snakeAlt,caption:data.ui.photoSnake},vials:{src:'/images/research/venom-packaging-v2.webp',alt:data.ui.vialsAlt,caption:data.ui.photoVials}}[kind];
+ return <figure className={`photo ${className}`} data-photo-kind={kind}><div className="photo-image"><Image src={assetPath(image.src)} alt={image.alt} fill sizes="(max-width: 760px) 100vw, 55vw" preload={priority}/><span className="photo-badge">{kind==='vials'?data.ui.photoResearch:data.ui.photoDemo}</span></div><figcaption>{image.caption}</figcaption></figure>;
 }

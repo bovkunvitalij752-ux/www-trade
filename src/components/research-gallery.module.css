@@ -1,4 +1,11 @@
 .collection{margin-top:46px}
+.intro:global(.content-split){grid-template-columns:minmax(0,.85fr) minmax(0,2fr);gap:40px}
+.media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;min-width:0}
+.intro .media :global(.photo-image){height:auto;aspect-ratio:5/4;border:1px solid #c5a46d;border-radius:4px}
+.intro .media :global(.photo-badge){left:10px;bottom:10px;font-size:8px;padding:4px 7px}
+.intro .media :global(figcaption){font-size:12px;line-height:1.6}
+@media(max-width:1100px){.intro:global(.content-split){grid-template-columns:1fr;gap:30px}}
+@media(max-width:760px){.media{grid-template-columns:1fr;gap:28px}.intro .media :global(.photo-badge){font-size:9px}}
 .gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:48px 28px}
 .card{grid-column:span 2;min-width:0}
 .card:nth-child(n+4){grid-column:span 3}
