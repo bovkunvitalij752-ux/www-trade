@@ -159,8 +159,27 @@
       "research": "Project and research overview",
       "permits": "Licenses and permits, where applicable"
     },
-    "explanation": "Published means a verified file is available. Under review means an actual document is being checked. Not published means no approved public file is available.",
-    "noFiles": "No files are currently available for download."
+    "explanation": "“Published” means a file is available to view on this website. “Under review” means the document is being checked before publication. “Not published” means no public file is available yet.",
+    "noFiles": "No files are currently available for download.",
+    "registration": {
+      "viewDocuments": "View registration documents",
+      "documentTitle": "Legal entity extract (certificate)",
+      "open": "Open document",
+      "languages": {
+        "ru": "Russian version",
+        "ky": "Kyrgyz version"
+      },
+      "number": "Registration number",
+      "date": "Initial registration date",
+      "taxId": "Tax identification number (INN)",
+      "okpo": "OKPO code",
+      "authority": "Registering authority",
+      "issuer": "Osh Justice Department (Osh city)",
+      "address": "Registered address",
+      "source": "Details transcribed from the Osh Justice Department extracts dated 18 February 2026.",
+      "registry": "Justice Ministry registry link printed on the extract",
+      "download": "Download JPG"
+    }
   },
   "status": {
     "eyebrow": "PROJECT STATUS",
@@ -195,7 +214,7 @@
     "email": "Email",
     "phone": "Telephone",
     "pending": "Not published — awaiting confirmation",
-    "entityNote": "Legal name reproduced as provided in the project brief; registration documents are not yet published."
+    "entityNote": "The Russian and Kyrgyz registration extracts are published in the Documentation section. Legal details are taken from the extracts dated 18 February 2026."
   },
   "privacy": {
     "eyebrow": "LEGAL INFORMATION",

@@ -159,8 +159,27 @@
       "research": "Projekt- und Forschungsübersicht",
       "permits": "Lizenzen und Genehmigungen, soweit zutreffend"
     },
-    "explanation": "Veröffentlicht bedeutet, dass eine geprüfte Datei verfügbar ist. In Prüfung bedeutet, dass ein tatsächliches Dokument geprüft wird. Nicht veröffentlicht bedeutet, dass keine freigegebene öffentliche Datei vorliegt.",
-    "noFiles": "Derzeit stehen keine Dateien zum Herunterladen bereit."
+    "explanation": "„Veröffentlicht“ bedeutet, dass die Datei auf dieser Website einsehbar ist. „In Prüfung“ bedeutet, dass das Dokument vor der Veröffentlichung geprüft wird. „Nicht veröffentlicht“ bedeutet, dass noch keine öffentliche Datei vorliegt.",
+    "noFiles": "Derzeit stehen keine Dateien zum Herunterladen bereit.",
+    "registration": {
+      "viewDocuments": "Registrierungsunterlagen ansehen",
+      "documentTitle": "Auszug (Bescheinigung) über die juristische Person",
+      "open": "Dokument öffnen",
+      "languages": {
+        "ru": "Russische Fassung",
+        "ky": "Kirgisische Fassung"
+      },
+      "number": "Registrierungsnummer",
+      "date": "Datum der Erstregistrierung",
+      "taxId": "Steueridentifikationsnummer (INN)",
+      "okpo": "OKPO-Code",
+      "authority": "Registrierungsbehörde",
+      "issuer": "Justizverwaltung Osch (Stadt Osch)",
+      "address": "Juristische Anschrift",
+      "source": "Die Angaben stammen aus den Bescheinigungen der Justizverwaltung Osch vom 18.02.2026.",
+      "registry": "In der Bescheinigung angegebener Link zum Register des Justizministeriums",
+      "download": "JPG herunterladen"
+    }
   },
   "status": {
     "eyebrow": "PROJEKTSTATUS",
@@ -195,7 +214,7 @@
     "email": "E-Mail",
     "phone": "Telefon",
     "pending": "Nicht veröffentlicht — Bestätigung ausstehend",
-    "entityNote": "Der juristische Name wurde aus der Projektbeschreibung übernommen; Registrierungsunterlagen sind noch nicht veröffentlicht."
+    "entityNote": "Die Registrierungsbescheinigungen auf Russisch und Kirgisisch sind im Bereich Dokumentation veröffentlicht. Die rechtlichen Angaben stammen aus den Bescheinigungen vom 18.02.2026."
   },
   "privacy": {
     "eyebrow": "RECHTLICHE INFORMATIONEN",

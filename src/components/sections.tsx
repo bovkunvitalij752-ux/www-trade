@@ -35,7 +35,7 @@ export function Timeline({data:d}: {data:Content}) {
 }
 export function ContactDetails({data:d}: {data:Content}) {
  const fields = [[d.contacts.legal,company.legalName],[d.contacts.country,d.heritage.country],[d.contacts.region,`${d.heritage.region} · ${d.heritage.place}`],[d.contacts.address,company.address??d.contacts.pending],[d.contacts.email,company.email??d.contacts.pending],[d.contacts.phone,company.phone??d.contacts.pending]];
- return <dl className="contact-details">{fields.map(([label,value],i)=><div key={label}><dt>{label}</dt><dd className={i>2?'pending':''}>{value}</dd></div>)}</dl>;
+ return <dl className="contact-details">{fields.map(([label,value])=><div key={label}><dt>{label}</dt><dd className={value===d.contacts.pending?'pending':''}>{value}</dd></div>)}</dl>;
 }
 export function Home({data:d}: {data:Content}) {
  return <>

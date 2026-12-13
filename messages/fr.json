@@ -159,8 +159,27 @@
       "research": "Présentation du projet et des recherches",
       "permits": "Licences et permis, le cas échéant"
     },
-    "explanation": "Publié signifie qu’un fichier vérifié est disponible. En cours de vérification signifie qu’un document réel est examiné. Non publié signifie qu’aucun fichier public approuvé n’est disponible.",
-    "noFiles": "Aucun fichier n’est actuellement disponible au téléchargement."
+    "explanation": "« Publié » signifie qu’un fichier peut être consulté sur ce site. « En cours de vérification » signifie que le document est vérifié avant sa publication. « Non publié » signifie qu’aucun fichier public n’est encore disponible.",
+    "noFiles": "Aucun fichier n’est actuellement disponible au téléchargement.",
+    "registration": {
+      "viewDocuments": "Voir les documents d’immatriculation",
+      "documentTitle": "Extrait (certificat) relatif à la personne morale",
+      "open": "Ouvrir le document",
+      "languages": {
+        "ru": "Version russe",
+        "ky": "Version kirghize"
+      },
+      "number": "Numéro d’immatriculation",
+      "date": "Date de première immatriculation",
+      "taxId": "Numéro d’identification fiscale (INN)",
+      "okpo": "Code OKPO",
+      "authority": "Autorité d’enregistrement",
+      "issuer": "Direction de la justice d’Och (ville d’Och)",
+      "address": "Adresse du siège social",
+      "source": "Informations transcrites des certificats de la Direction de la justice d’Och du 18 février 2026.",
+      "registry": "Lien vers le registre du ministère de la Justice figurant sur le certificat",
+      "download": "Télécharger le JPG"
+    }
   },
   "status": {
     "eyebrow": "ÉTAT DU PROJET",
@@ -195,7 +214,7 @@
     "email": "Courriel",
     "phone": "Téléphone",
     "pending": "Non publié — en attente de confirmation",
-    "entityNote": "La dénomination juridique est reproduite selon le descriptif du projet ; les documents d’immatriculation ne sont pas encore publiés."
+    "entityNote": "Les certificats d’immatriculation en russe et en kirghize sont publiés dans la rubrique Documentation. Les informations juridiques proviennent des certificats du 18 février 2026."
   },
   "privacy": {
     "eyebrow": "INFORMATIONS JURIDIQUES",

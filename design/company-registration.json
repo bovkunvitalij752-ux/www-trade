@@ -1,0 +1,23 @@
+{
+  "publishedAt": "2026-12-13",
+  "source": "Documents supplied by the company representative in this conversation for public publication",
+  "documentDate": "2026-02-18",
+  "registryUrl": "https://record.minjust.gov.kg/view/01802202610239",
+  "verification": "Transcribed from the two supplied scans; no independent registry verification claimed.",
+  "files": [
+    {
+      "file": "/documents/company-registration-ru.jpg",
+      "language": "ru",
+      "originalName": "ВВВ Трейд, правоустанавливающий документ.jpg",
+      "sha256": "1123f155e6daa19e7260e57bb4cf3b9e5a4714b17debc9423a8e68594a3b6d4a",
+      "changes": "None; original user-provided photograph."
+    },
+    {
+      "file": "/documents/company-registration-ky.jpg",
+      "language": "ky",
+      "originalName": "ВВВ Трейд.jpg",
+      "sha256": "0c86f192f328eaebab61f959761b01826e6cc1338e58d5ab90723697d5923d1b",
+      "changes": "None; original user-provided photograph."
+    }
+  ]
+}

@@ -159,8 +159,27 @@
       "research": "Resumen del proyecto y la investigación",
       "permits": "Licencias y permisos, cuando proceda"
     },
-    "explanation": "Publicado significa que hay un archivo verificado disponible. En revisión significa que se está comprobando un documento real. No publicado significa que no hay un archivo público aprobado.",
-    "noFiles": "Actualmente no hay archivos disponibles para descargar."
+    "explanation": "«Publicado» indica que el archivo está disponible para su consulta en este sitio. «En revisión» indica que el documento se está comprobando antes de publicarse. «No publicado» indica que aún no hay un archivo público disponible.",
+    "noFiles": "Actualmente no hay archivos disponibles para descargar.",
+    "registration": {
+      "viewDocuments": "Ver documentos de registro",
+      "documentTitle": "Extracto (certificado) de la persona jurídica",
+      "open": "Abrir documento",
+      "languages": {
+        "ru": "Versión en ruso",
+        "ky": "Versión en kirguís"
+      },
+      "number": "Número de registro",
+      "date": "Fecha de registro inicial",
+      "taxId": "Número de identificación fiscal (INN)",
+      "okpo": "Código OKPO",
+      "authority": "Autoridad registradora",
+      "issuer": "Departamento de Justicia de Osh (ciudad de Osh)",
+      "address": "Domicilio social",
+      "source": "Datos transcritos de los certificados del Departamento de Justicia de Osh del 18 de febrero de 2026.",
+      "registry": "Enlace al registro del Ministerio de Justicia que figura en el certificado",
+      "download": "Descargar JPG"
+    }
   },
   "status": {
     "eyebrow": "ESTADO DEL PROYECTO",
@@ -195,7 +214,7 @@
     "email": "Correo electrónico",
     "phone": "Teléfono",
     "pending": "No publicado — pendiente de confirmación",
-    "entityNote": "La denominación legal se reproduce según la descripción del proyecto; los documentos de registro aún no están publicados."
+    "entityNote": "Los certificados de registro en ruso y kirguís están publicados en la sección Documentación. Los datos legales proceden de los certificados del 18 de febrero de 2026."
   },
   "privacy": {
     "eyebrow": "INFORMACIÓN LEGAL",

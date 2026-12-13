@@ -37,11 +37,26 @@ test('Default English, language switching preserves route and persists',async({b
  await page.goto('/');await expect(page).toHaveURL(/\/de$/);
  await context.close();
 });
-test('Document filters give honest empty states',async({page})=>{
- await page.goto('/en/documentation');await expect(page.locator('tbody tr')).toHaveCount(3);
- await page.getByRole('button',{name:'Published',exact:true}).click();await expect(page.getByText('No documents with this status.')).toBeVisible();
+test('Registration documents publish original scans while filters preserve pending categories',async({page,request})=>{
+ const base=(process.env.TEST_BASE_URL??'http://localhost:3100').replace(/\/$/,'');
+ await page.goto(`${base}/en/documentation/#company-registration`);await expect(page.locator('tbody tr')).toHaveCount(3);
+ await expect(page.locator('tbody tr').first().locator('.document-status')).toHaveText('Published');
+ await page.getByRole('button',{name:'Published',exact:true}).click();await expect(page.locator('tbody tr')).toHaveCount(1);
+ const registration=page.locator('#company-registration');await expect(registration).toBeVisible();
+ for(const value of ['325712-3310-ООО','01802202610239','34677205','18.02.2026'])await expect(registration).toContainText(value);
+ await expect(registration.locator('img')).toHaveCount(2);await expect(registration.locator('a[download]')).toHaveCount(2);
+ for(const locale of ['ru','ky']){
+  const path=`/documents/company-registration-${locale}.jpg`,response=await request.get(base+path);
+  expect(response.status()).toBe(200);expect(response.headers()['content-type']).toMatch(/image\/jpeg/);
+  expect((await response.body()).equals(readFileSync(new URL('../public'+path,import.meta.url)))).toBe(true);
+ }
+ const popupPromise=page.waitForEvent('popup');await registration.getByRole('link',{name:'Open document: Russian version',exact:true}).click();
+ const popup=await popupPromise;await popup.waitForLoadState('domcontentloaded');await expect(popup).toHaveURL(`${base}/documents/company-registration-ru.jpg`);await popup.close();
+ const downloadPromise=page.waitForEvent('download');await registration.locator('a[download]').first().click();
+ const download=await downloadPromise;expect(download.suggestedFilename()).toBe('company-registration-ru.jpg');
  await page.getByRole('button',{name:'Under review',exact:true}).click();await expect(page.getByText('No documents with this status.')).toBeVisible();
- await page.getByRole('button',{name:'Not published',exact:true}).click();await expect(page.locator('tbody tr')).toHaveCount(3);
+ await expect(registration).toHaveCount(0);
+ await page.getByRole('button',{name:'Not published',exact:true}).click();await expect(page.locator('tbody tr')).toHaveCount(2);
  await expect(page.locator('.document-download')).toHaveCount(0);
 });
 test('Mobile menu, focus, Escape and localized navigation',async({page})=>{
