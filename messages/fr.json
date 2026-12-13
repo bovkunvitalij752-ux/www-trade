@@ -453,8 +453,8 @@
     "loading": "Chargement du modèle 3D…",
     "fallback": "Étude du bâtiment · 3D indisponible dans ce navigateur",
     "choose": "Choisir un modèle architectural",
-    "hint": "Faites glisser pour tourner. Utilisez + et − pour le zoom.",
-    "note": "Concept architectural : volumes extérieurs, façades et aménagement paysager.",
+    "hint": "Faites glisser pour tourner. La coupe permet de voir l’intérieur.",
+    "note": "Concept architectural : façades, études d’intérieurs et aménagement paysager sur fond de montagnes.",
     "descriptions": [
       "Un module de laboratoire compact avec vitrage panoramique, terrasse et toiture solaire.",
       "Deux modules de laboratoire reliés par une passerelle vitrée.",
@@ -463,6 +463,11 @@
       "Un bâtiment de laboratoires à deux niveaux avec de grandes baies et une entrée affirmée.",
       "Plusieurs bâtiments de laboratoires autour d’un espace commun paysager.",
       "Un institut de recherche avec atrium central, ailes latérales et cour principale."
-    ]
+    ],
+    "structure": "Explorer le bâtiment",
+    "exterior": "Extérieur",
+    "cutaway": "En coupe",
+    "interiorHint": "Les façades et toitures ouvertes révèlent les niveaux, les espaces de travail, le mobilier et les zones de détente.",
+    "inspectHint": "Utilisez + pour agrandir l’intérieur. Faites glisser avec le bouton droit ou deux doigts pour déplacer la vue."
   }
 }

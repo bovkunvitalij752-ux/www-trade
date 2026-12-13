@@ -1,13 +1,29 @@
 {
   "date": "2026-12-13",
   "page": "/regional-heritage",
-  "purpose": "Seven interactive architectural exterior studies from a laboratory container to a research institute.",
-  "models": ["container", "modular laboratory", "research chalet", "research village", "laboratory building", "laboratory campus", "research institute"],
-  "geometry": "Original procedural meshes in src/components/architecture/models.ts; presentation-scale volumes, façades, solar roofs and landscaping. No construction dimensions or technical laboratory layouts.",
+  "purpose": "Seven detailed architectural studies with landscaped grounds, a static mountain backdrop and furnished cutaway interiors.",
+  "models": [
+    "container",
+    "modular laboratory",
+    "research chalet",
+    "research village",
+    "laboratory building",
+    "laboratory campus",
+    "research institute"
+  ],
+  "geometry": "Original procedural meshes with separate site, exterior-shell and illustrative-interior layers. Cutaway mode reveals floors, generic furniture, desks, shelving and stairs; it contains no technical laboratory systems or operational process layouts.",
   "renderer": "Three.js 0.187.0, MIT. Orthographic camera with orbital controls, façade and top projections, material and sketch display.",
-  "posters": "public/images/architecture-models/*.webp — rendered from the same models used by the live viewer; also used if WebGL is unavailable.",
+  "posters": "Fourteen *-exterior-v2.webp and *-cutaway-v2.webp previews, rendered from the live models and background. Composite previews are CC BY-SA 4.0.",
   "performance": "Geometry batched by material; one active model; lazy scene import near viewport; rendering pauses offscreen and in hidden tabs; static views render on change; reduced-motion preference disables initial rotation.",
-  "interaction": "Carousel thumbnails and wrapping arrows, pointer rotation, keyboard arrows, zoom buttons, reset view, automatic rotation and pause.",
+  "interaction": "Carousel thumbnails and wrapping arrows, pointer rotation, keyboard arrows, zoom buttons, reset view, automatic rotation and pause. Exterior/cutaway switch; right-mouse or two-finger panning in cutaway mode.",
   "source": "https://threejs.org/",
-  "license": "https://github.com/mrdoob/three.js/blob/dev/LICENSE"
+  "license": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+  "version": 2,
+  "background": {
+    "image": "/images/kyrgyzstan.jpg",
+    "author": "Kondephy",
+    "source": "https://commons.wikimedia.org/wiki/File:Landscape_in_south_Kyrgyzstan.jpg",
+    "license": "CC BY-SA 4.0",
+    "behavior": "Static DOM image beneath a transparent WebGL canvas; unaffected by orbit and pan."
+  }
 }

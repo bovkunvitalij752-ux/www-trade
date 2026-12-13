@@ -34,3 +34,12 @@
 @media(max-width:1000px){.heading{gap:35px}.toolbar{gap:9px;padding:13px}.toolbar button{padding:8px 10px;font-size:11px}.toolbar .modes{padding-left:10px}.caption{grid-template-columns:50px 1fr}.caption .hint{grid-column:2;max-width:none;border:0;padding:0;font-size:12px}.caption{gap:10px 20px}.viewport{height:520px}}
 @media(max-width:760px){.gallery{margin-bottom:45px}.heading{display:block;margin-bottom:24px}.heading h2{font-size:40px}.eyebrow{font-size:10px}.heading>p{font-size:15px;margin-top:20px}.topbar{padding:14px 15px}.concept{font-size:10px;gap:7px}.counter{font-size:19px}.counter>span{font-size:12px}.viewport{height:430px}.arrow{width:36px;height:36px}.arrow svg{width:19px}.previous{left:9px}.next{right:9px}.viewLabel{left:15px;bottom:16px}.viewLabel>span{font-size:8px}.viewLabel>b{font-size:10px}.zoom{right:13px;bottom:13px}.zoom button{width:33px;height:33px}.toolbar{gap:12px;justify-content:space-between}.projections{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.toolbar button{font-size:11px;padding:9px 8px;min-height:40px}.toolbar .modes{margin:0;padding:0;border:0}.toolbar .rotate{min-width:110px}.caption{grid-template-columns:36px minmax(0,1fr);gap:8px 14px;padding:23px 0}.index{font-size:36px}.caption h3{font-size:23px}.caption p{font-size:14px}.caption .hint{font-size:11px}.thumbnail{flex-basis:155px}.thumbnailImage{height:90px}.thumbnails{gap:12px}.note{font-size:11px}.fallback>span{inset:auto 48px 70px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){.arrow,.thumbnail{transition:none}}
+/* The mountain panorama stays fixed while the camera orbits the architecture. */
+.backdrop{position:absolute;inset:0;pointer-events:none;background:#dce4d6}
+.backdrop img{object-fit:cover;object-position:center 56%;filter:saturate(.7)}
+.haze{position:absolute;inset:0;background:linear-gradient(180deg,#edf3ed18 0%,#edf0e338 28%,#e7ead9ba 55%,#e9e5d7eb 100%)}
+.viewLabel{padding:7px 11px;border:1px solid #d6c7aa80;border-radius:3px;background:#faf7ecd9;color:#354b3b}
+.structure{display:flex;flex-wrap:wrap;gap:4px;border-left:1px solid #76846c;padding-left:14px}
+.structure button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.caption .cutawayCaption{margin-top:9px;font-size:13px;color:#713447}
+@media(max-width:760px){.structure{padding:0;border:0}.toolbar .rotate{margin-left:auto}.viewLabel{max-width:58%;left:10px;bottom:11px;padding:6px 8px}.viewLabel>b{font-size:9px}.caption .cutawayCaption{font-size:12px}}

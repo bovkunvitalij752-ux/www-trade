@@ -453,8 +453,8 @@
     "loading": "Cargando el modelo 3D…",
     "fallback": "Estudio del edificio · 3D no disponible en este navegador",
     "choose": "Elegir un modelo arquitectónico",
-    "hint": "Arrastre para girar. Use + y − para cambiar el zoom.",
-    "note": "Concepto arquitectónico: volúmenes exteriores, fachadas y paisajismo.",
+    "hint": "Arrastre para girar. Abra la sección para explorar el interior.",
+    "note": "Concepto arquitectónico: fachadas, interiores ilustrativos y paisajismo con un fondo de montañas.",
     "descriptions": [
       "Un módulo de laboratorio compacto con acristalamiento panorámico, terraza y cubierta solar.",
       "Dos módulos de laboratorio unidos por una conexión acristalada.",
@@ -463,6 +463,11 @@
       "Un edificio de laboratorios de dos plantas con grandes ventanas y una entrada destacada.",
       "Varios edificios de laboratorios alrededor de un espacio común ajardinado.",
       "Un instituto de investigación con atrio central, alas laterales y patio principal."
-    ]
+    ],
+    "structure": "Explorar el edificio",
+    "exterior": "Exterior",
+    "cutaway": "En sección",
+    "interiorHint": "Las fachadas y cubiertas abiertas muestran las plantas, los puestos de trabajo, el mobiliario y las zonas de descanso.",
+    "inspectHint": "Use + para acercar el interior. Arrastre con el botón derecho o con dos dedos para desplazar la vista."
   }
 }

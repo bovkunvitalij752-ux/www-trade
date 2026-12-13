@@ -453,8 +453,8 @@
     "loading": "3D-Modell wird geladen…",
     "fallback": "Gebäudestudie · 3D ist in diesem Browser nicht verfügbar",
     "choose": "Architekturmodell auswählen",
-    "hint": "Zum Drehen ziehen. Mit + und − zoomen.",
-    "note": "Architekturkonzept: Baukörper, Fassaden und Freiraumgestaltung.",
+    "hint": "Zum Drehen ziehen. Die Schnittansicht zeigt die Innenräume.",
+    "note": "Architekturkonzept: Fassaden, Innenraumstudien und Freiraumgestaltung vor einer Bergkulisse.",
     "descriptions": [
       "Ein kompaktes Labormodul mit Panoramaverglasung, Terrasse und Solardach.",
       "Zwei Labormodule, verbunden durch einen verglasten Übergang.",
@@ -463,6 +463,11 @@
       "Ein zweigeschossiges Laborgebäude mit großen Fenstern und markantem Eingang.",
       "Mehrere Laborgebäude um einen begrünten gemeinsamen Freiraum.",
       "Ein Forschungsinstitut mit zentralem Atrium, Seitenflügeln und repräsentativem Innenhof."
-    ]
+    ],
+    "structure": "Gebäude erkunden",
+    "exterior": "Außen",
+    "cutaway": "Schnitt",
+    "interiorHint": "Geöffnete Fassaden und Dächer geben den Blick auf Geschosse, Arbeitsplätze, Möbel und Aufenthaltsbereiche frei.",
+    "inspectHint": "Mit + den Innenraum vergrößern. Mit rechter Maustaste oder zwei Fingern die Ansicht verschieben."
   }
 }
