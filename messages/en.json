@@ -131,7 +131,10 @@
     "place": "Aravan District",
     "country": "Kyrgyz Republic",
     "region": "Osh Region",
-    "label": "PROJECT GEOGRAPHY"
+    "label": "PROJECT GEOGRAPHY",
+    "natureTitle": "The true wealth of the Kyrgyz Republic is its nature",
+    "natureAlt": "Ala-Archa mountain peaks, conifer trees and a path through the green slopes of Kyrgyzstan",
+    "natureLocation": "Ala-Archa National Park · Kyrgyzstan"
   },
   "team": {
     "eyebrow": "PEOPLE & EXPERTISE",

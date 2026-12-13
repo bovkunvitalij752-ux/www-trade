@@ -131,7 +131,10 @@
     "place": "Bezirk Aravan",
     "country": "Kirgisische Republik",
     "region": "Region Osch",
-    "label": "PROJEKTGEOGRAFIE"
+    "label": "PROJEKTGEOGRAFIE",
+    "natureTitle": "Der wahre Reichtum der Kirgisischen Republik ist ihre Natur",
+    "natureAlt": "Berggipfel von Ala-Artscha, Nadelbäume und ein Weg durch die grünen Berghänge Kirgisistans",
+    "natureLocation": "Nationalpark Ala-Artscha · Kirgisistan"
   },
   "team": {
     "eyebrow": "MENSCHEN UND FACHKOMPETENZ",

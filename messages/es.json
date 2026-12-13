@@ -131,7 +131,10 @@
     "place": "Distrito de Araván",
     "country": "República Kirguisa",
     "region": "Región de Osh",
-    "label": "GEOGRAFÍA DEL PROYECTO"
+    "label": "GEOGRAFÍA DEL PROYECTO",
+    "natureTitle": "La verdadera riqueza de la República Kirguisa es su naturaleza",
+    "natureAlt": "Cumbres de Ala-Archa, coníferas y un sendero entre las verdes laderas de Kirguistán",
+    "natureLocation": "Parque Nacional de Ala-Archa · Kirguistán"
   },
   "team": {
     "eyebrow": "PERSONAS Y EXPERIENCIA",

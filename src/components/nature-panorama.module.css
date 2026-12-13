@@ -1,0 +1,10 @@
+.panorama{margin-bottom:95px;scroll-margin-top:30px}
+.heading{text-align:center;margin:0 auto 35px;max-width:1080px}
+.heading h2{font-size:clamp(38px,4.3vw,62px);line-height:1.12;color:#293e32}
+.heading svg{display:block;margin:23px auto 0;color:#b68b43}
+.image{position:relative;aspect-ratio:16/9;max-height:700px;overflow:hidden;border:1px solid #bba271;border-radius:6px;background:#dce5da;box-shadow:0 14px 40px #23362a14}
+.image:after{content:'';position:absolute;inset:13px;border:1px solid #f0ddb478;pointer-events:none}
+.image img{object-fit:cover;object-position:center 48%}
+.panorama figcaption{display:flex;align-items:center;gap:9px;font-size:12px;line-height:1.6;color:#625d52;margin-top:16px}
+.panorama figcaption svg{color:#9a7338;flex-shrink:0}
+@media(max-width:760px){.panorama{margin-bottom:60px}.heading{margin-bottom:24px}.heading h2{font-size:36px;line-height:1.16}.heading svg{margin-top:18px;width:140px}.image{aspect-ratio:4/3}.image:after{inset:8px}.panorama figcaption{font-size:11px;margin-top:12px}}

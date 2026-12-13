@@ -131,7 +131,10 @@
     "place": "District d’Aravan",
     "country": "République kirghize",
     "region": "Région d’Och",
-    "label": "GÉOGRAPHIE DU PROJET"
+    "label": "GÉOGRAPHIE DU PROJET",
+    "natureTitle": "La véritable richesse de la République kirghize est sa nature",
+    "natureAlt": "Sommets d’Ala-Archa, conifères et sentier entre les versants verdoyants du Kirghizistan",
+    "natureLocation": "Parc national d’Ala-Archa · Kirghizistan"
   },
   "team": {
     "eyebrow": "PERSONNES ET EXPERTISE",
