@@ -132,3 +132,6 @@ html{scroll-padding-top:24px}
 
 .corporate-materials-title{font-size:38px;margin-bottom:30px}
 @media(max-width:760px){.corporate-materials-title{font-size:33px}}
+/* Regional landscape accompanies the interactive architecture collection. */
+.heritage-landscape .photo-image{height:330px}
+@media(max-width:760px){.heritage-landscape .photo-image{height:230px}}

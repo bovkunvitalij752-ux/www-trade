@@ -429,5 +429,40 @@
         "Confirmation of company activity registration or updates and tax registration."
       ]
     }
+  },
+  "architecture": {
+    "eyebrow": "Architecture of growth",
+    "title": "From laboratory to institute.",
+    "intro": "Seven architectural models. Select a building, rotate it and explore its façades or view from above.",
+    "concept": "Architectural 3D studies",
+    "previous": "Previous building",
+    "next": "Next building",
+    "viewer": "Drag with a mouse or finger to rotate. Arrow keys rotate the model, plus and minus zoom, and Home restores the overview.",
+    "projections": "Building views",
+    "perspective": "Overview",
+    "front": "Façade",
+    "top": "Top view",
+    "display": "Model appearance",
+    "materials": "Materials",
+    "sketch": "Sketch",
+    "rotate": "Rotate",
+    "pause": "Pause",
+    "zoomIn": "Zoom in on model",
+    "zoomOut": "Zoom out from model",
+    "reset": "Restore overview",
+    "loading": "Loading the 3D model…",
+    "fallback": "Building study · 3D is unavailable in this browser",
+    "choose": "Choose an architectural model",
+    "hint": "Drag to rotate. Use + and − to zoom.",
+    "note": "Architectural concept: exterior massing, façades and landscape design.",
+    "descriptions": [
+      "A compact laboratory module with panoramic glazing, a terrace and a solar roof.",
+      "Two laboratory modules joined by a glazed connecting passage.",
+      "A research chalet with a pitched roof, timber façades and solar panels.",
+      "A group of research buildings with pedestrian connections and shared infrastructure.",
+      "A two-storey laboratory building with generous windows and a defined entrance.",
+      "Several laboratory buildings arranged around a landscaped shared space.",
+      "A research institute with a central atrium, flanking buildings and a formal courtyard."
+    ]
   }
 }

@@ -429,5 +429,40 @@
         "Bestätigung der Anmeldung oder Aktualisierung der Tätigkeiten der Gesellschaft und ihrer steuerlichen Registrierung."
       ]
     }
+  },
+  "architecture": {
+    "eyebrow": "Architektur der Entwicklung",
+    "title": "Vom Labor zum Institut.",
+    "intro": "Sieben Architekturmodelle. Wählen und drehen Sie ein Gebäude, um Fassaden und die Draufsicht zu erkunden.",
+    "concept": "Architektonische 3D-Studien",
+    "previous": "Vorheriges Gebäude",
+    "next": "Nächstes Gebäude",
+    "viewer": "Mit Maus oder Finger ziehen, um zu drehen. Pfeiltasten drehen das Modell, Plus und Minus ändern den Zoom, Home stellt die Gesamtansicht wieder her.",
+    "projections": "Gebäudeansichten",
+    "perspective": "Gesamtansicht",
+    "front": "Fassade",
+    "top": "Draufsicht",
+    "display": "Modelldarstellung",
+    "materials": "Materialien",
+    "sketch": "Skizze",
+    "rotate": "Drehen",
+    "pause": "Pause",
+    "zoomIn": "Modell vergrößern",
+    "zoomOut": "Modell verkleinern",
+    "reset": "Gesamtansicht wiederherstellen",
+    "loading": "3D-Modell wird geladen…",
+    "fallback": "Gebäudestudie · 3D ist in diesem Browser nicht verfügbar",
+    "choose": "Architekturmodell auswählen",
+    "hint": "Zum Drehen ziehen. Mit + und − zoomen.",
+    "note": "Architekturkonzept: Baukörper, Fassaden und Freiraumgestaltung.",
+    "descriptions": [
+      "Ein kompaktes Labormodul mit Panoramaverglasung, Terrasse und Solardach.",
+      "Zwei Labormodule, verbunden durch einen verglasten Übergang.",
+      "Ein Forschungs-Chalet mit Satteldach, Holzfassaden und Solarmodulen.",
+      "Eine Gruppe von Forschungsgebäuden mit Fußwegen und gemeinsamer Infrastruktur.",
+      "Ein zweigeschossiges Laborgebäude mit großen Fenstern und markantem Eingang.",
+      "Mehrere Laborgebäude um einen begrünten gemeinsamen Freiraum.",
+      "Ein Forschungsinstitut mit zentralem Atrium, Seitenflügeln und repräsentativem Innenhof."
+    ]
   }
 }

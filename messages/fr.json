@@ -429,5 +429,40 @@
         "Confirmation de l’enregistrement ou de la mise à jour des activités de la société et de son immatriculation fiscale."
       ]
     }
+  },
+  "architecture": {
+    "eyebrow": "Architecture du développement",
+    "title": "Du laboratoire à l’institut.",
+    "intro": "Sept modèles architecturaux. Choisissez un bâtiment, faites-le tourner et explorez ses façades ou sa vue de dessus.",
+    "concept": "Études architecturales 3D",
+    "previous": "Bâtiment précédent",
+    "next": "Bâtiment suivant",
+    "viewer": "Faites glisser la souris ou le doigt pour tourner. Les flèches tournent le modèle, plus et moins règlent le zoom, Début rétablit la vue générale.",
+    "projections": "Vues du bâtiment",
+    "perspective": "Vue générale",
+    "front": "Façade",
+    "top": "Vue de dessus",
+    "display": "Apparence du modèle",
+    "materials": "Matériaux",
+    "sketch": "Esquisse",
+    "rotate": "Tourner",
+    "pause": "Pause",
+    "zoomIn": "Agrandir le modèle",
+    "zoomOut": "Réduire le modèle",
+    "reset": "Rétablir la vue générale",
+    "loading": "Chargement du modèle 3D…",
+    "fallback": "Étude du bâtiment · 3D indisponible dans ce navigateur",
+    "choose": "Choisir un modèle architectural",
+    "hint": "Faites glisser pour tourner. Utilisez + et − pour le zoom.",
+    "note": "Concept architectural : volumes extérieurs, façades et aménagement paysager.",
+    "descriptions": [
+      "Un module de laboratoire compact avec vitrage panoramique, terrasse et toiture solaire.",
+      "Deux modules de laboratoire reliés par une passerelle vitrée.",
+      "Un chalet de recherche avec toiture à deux pans, façades en bois et panneaux solaires.",
+      "Un ensemble de bâtiments de recherche avec cheminements piétons et infrastructures communes.",
+      "Un bâtiment de laboratoires à deux niveaux avec de grandes baies et une entrée affirmée.",
+      "Plusieurs bâtiments de laboratoires autour d’un espace commun paysager.",
+      "Un institut de recherche avec atrium central, ailes latérales et cour principale."
+    ]
   }
 }

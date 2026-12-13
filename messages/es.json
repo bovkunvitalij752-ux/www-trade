@@ -429,5 +429,40 @@
         "Confirmación del registro o actualización de actividades de la sociedad y de su inscripción fiscal."
       ]
     }
+  },
+  "architecture": {
+    "eyebrow": "Arquitectura del desarrollo",
+    "title": "Del laboratorio al instituto.",
+    "intro": "Siete modelos arquitectónicos. Seleccione un edificio, gírelo y explore sus fachadas o la vista superior.",
+    "concept": "Estudios arquitectónicos 3D",
+    "previous": "Edificio anterior",
+    "next": "Edificio siguiente",
+    "viewer": "Arrastre con el ratón o el dedo para girar. Las flechas giran el modelo, más y menos cambian el zoom e Inicio restaura la vista general.",
+    "projections": "Vistas del edificio",
+    "perspective": "Vista general",
+    "front": "Fachada",
+    "top": "Vista superior",
+    "display": "Aspecto del modelo",
+    "materials": "Materiales",
+    "sketch": "Boceto",
+    "rotate": "Girar",
+    "pause": "Pausa",
+    "zoomIn": "Acercar el modelo",
+    "zoomOut": "Alejar el modelo",
+    "reset": "Restaurar vista general",
+    "loading": "Cargando el modelo 3D…",
+    "fallback": "Estudio del edificio · 3D no disponible en este navegador",
+    "choose": "Elegir un modelo arquitectónico",
+    "hint": "Arrastre para girar. Use + y − para cambiar el zoom.",
+    "note": "Concepto arquitectónico: volúmenes exteriores, fachadas y paisajismo.",
+    "descriptions": [
+      "Un módulo de laboratorio compacto con acristalamiento panorámico, terraza y cubierta solar.",
+      "Dos módulos de laboratorio unidos por una conexión acristalada.",
+      "Un chalet de investigación con cubierta a dos aguas, fachadas de madera y paneles solares.",
+      "Un conjunto de edificios de investigación con caminos peatonales e infraestructura compartida.",
+      "Un edificio de laboratorios de dos plantas con grandes ventanas y una entrada destacada.",
+      "Varios edificios de laboratorios alrededor de un espacio común ajardinado.",
+      "Un instituto de investigación con atrio central, alas laterales y patio principal."
+    ]
   }
 }
