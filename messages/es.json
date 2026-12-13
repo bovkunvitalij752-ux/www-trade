@@ -383,6 +383,51 @@
         "title": "Justicia y registro",
         "name": "Ministerio de Justicia de la República Kirguisa / organismos de registro de personas jurídicas"
       }
-    ]
+    ],
+    "checklist": {
+      "title": "Lista de trabajo de documentos",
+      "intro": "22 puntos que obtener o confirmar. Seleccione una organización para ver los documentos correspondientes. La numeración sigue la lista original; algunos documentos aparecen en varios apartados.",
+      "scope": "La aplicabilidad y la autoridad competente deben confirmarse para el inmueble, la especie, el uso previsto del producto y la ruta concretos. Es una lista de trabajo, no una prueba de permisos concedidos.",
+      "main": "Cuestiones para la autoridad",
+      "related": "Documentación relacionada",
+      "clarify": "Confirmar competencia y aplicabilidad",
+      "sources": "Fuentes oficiales",
+      "count": "Puntos de este apartado",
+      "preparation": "La empresa prepara y mantiene los registros de animales (13), contratos (20) y normas internas (21). Los documentos del país exportador (10) se expiden allí. La agrupación indica relación con la autoridad, no que esta expida todos los documentos.",
+      "notes": [
+        "Los puntos 1–3 corresponden a derechos sobre el inmueble, uso permitido y documentación del proyecto. Para un emplazamiento en Aravan, confirme los órganos locales competentes y la oficina distrital de arquitectura y urbanismo; el Ayuntamiento de Osh no es competente automáticamente. Los títulos se obtienen del propietario y del órgano registral correspondiente.",
+        "La tenencia y cría de fauna silvestre, el registro de instalaciones y CITES corresponden al ámbito ambiental. Los documentos de origen y registros de animales sirven de justificantes. La aplicabilidad de CITES depende de la especie y ruta confirmadas.",
+        "El servicio veterinario trata la importación, la documentación de acompañamiento y el control veterinario del inmueble. Confirme con él los documentos por envío y por animal, y los posibles requisitos de cuarentena y laboratorio.",
+        "Aduanas trata las declaraciones y la revisión documental al cruzar la frontera. Los documentos veterinarios, ambientales y de exportación extranjera proceden de las autoridades correspondientes o del proveedor; aduanas no sustituye su expedición.",
+        "La cuestión principal son los requisitos sanitarios del inmueble. Para los puntos 17–19, solicite primero una aclaración escrita sobre clasificación y uso del producto. La autoridad competente y los requisitos de licencia y laboratorio dependen de la respuesta oficial. No se presupone competencia exclusiva de Sanidad sobre cualquier producto de veneno.",
+        "El ministerio de emergencias es el referente para seguridad contra incendios y planificación de emergencias. Los proyectos y normas internas de la empresa son pertinentes respecto a esos requisitos.",
+        "El punto 22 corresponde al registro fiscal y la actualización de datos del contribuyente. Los contratos son documentos empresariales; el registro fiscal no sustituye los permisos sectoriales.",
+        "El punto 22 corresponde a la inscripción de la sociedad y la actualización de sus datos registrales. La empresa prepara contratos y normas internas con revisión jurídica; su inclusión no implica aprobación obligatoria de cada documento por Justicia."
+      ],
+      "documents": [
+        "Títulos jurídicos sobre el terreno o inmueble.",
+        "Confirmación del uso permitido del inmueble.",
+        "Proyecto o descripción de los espacios y zonas de alojamiento de animales.",
+        "Dictamen o autorización ambiental, cuando corresponda.",
+        "Permiso u otra autorización para mantener y criar serpientes venenosas, si se exige para la especie y el inmueble concretos.",
+        "Confirmación de inclusión en el registro estatal aplicable, si se exige.",
+        "Permiso veterinario de importación de animales.",
+        "Documentos veterinarios de acompañamiento para cada envío y cada animal.",
+        "Documentos que acrediten el origen legal de los animales.",
+        "Documentos del país exportador para la exportación de los animales.",
+        "Permisos o certificados CITES, solo si se exigen para la especie y ruta confirmadas.",
+        "Declaración aduanera y documentos para cruzar la frontera.",
+        "Registros individuales de animales: entrada, origen, movimientos, cría y salida.",
+        "Documentos de cuarentena y control veterinario del inmueble, si se exigen.",
+        "Dictamen o aprobación sobre requisitos sanitarios del inmueble.",
+        "Documentos de seguridad contra incendios y plan de actuación ante emergencias.",
+        "Aclaración escrita de la autoridad competente sobre el régimen jurídico del veneno y otros productos.",
+        "Licencia o permiso de almacenamiento, registro, transferencia o venta de productos, si la legislación aplicable lo exige.",
+        "Documentos de control de laboratorio o contrato con un laboratorio acreditado, si es obligatorio.",
+        "Contratos con proveedores, transportistas, laboratorios y compradores legalmente habilitados.",
+        "Normas internas de acceso, almacenamiento, registro y seguridad.",
+        "Confirmación del registro o actualización de actividades de la sociedad y de su inscripción fiscal."
+      ]
+    }
   }
 }

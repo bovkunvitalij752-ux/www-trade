@@ -383,6 +383,51 @@
         "title": "Justiz und Registrierung",
         "name": "Justizministerium der Kirgisischen Republik / Registrierungsbehörden für juristische Personen"
       }
-    ]
+    ],
+    "checklist": {
+      "title": "Arbeitsliste der Dokumente",
+      "intro": "22 Punkte zur Beschaffung oder Bestätigung. Wählen Sie eine Organisation, um die zugehörigen Dokumente zu sehen. Die Nummern entsprechen der Ausgangsliste; gemeinsame Unterlagen können mehrfach erscheinen.",
+      "scope": "Anwendbarkeit und zuständige Behörde sind für den konkreten Standort, die Tierart, den Verwendungszweck des Produkts und die Route zu klären. Dies ist eine Arbeitsliste, kein Nachweis erteilter Genehmigungen.",
+      "main": "Fragen an die Behörde",
+      "related": "Zugehörige Unterlagen",
+      "clarify": "Zuständigkeit und Anwendbarkeit klären",
+      "sources": "Offizielle Quellen",
+      "count": "Punkte in diesem Abschnitt",
+      "preparation": "Tierregister (13), Verträge (20) und interne Regeln (21) erstellt und führt das Unternehmen. Exportdokumente (10) werden im Ausfuhrland ausgestellt. Die Zuordnung bedeutet fachlichen Bezug, nicht die Ausstellung aller Dokumente durch diese Behörde.",
+      "notes": [
+        "Die Punkte 1–3 betreffen Grundstücksrechte, zulässige Nutzung und Planungsunterlagen. Für einen Standort im Bezirk Aravan sind die zuständigen örtlichen Stellen und das Bezirksamt für Architektur und Stadtplanung zu bestätigen; die Stadtverwaltung Osch ist nicht automatisch zuständig. Eigentumsnachweise stammen vom Eigentümer und der zuständigen Registrierungsstelle.",
+        "Wildtierhaltung und -zucht, das Register der Haltungsstätten und CITES gehören zum Umweltbereich. Herkunftsnachweise und Tierregister dienen als Belege. Die Anwendbarkeit von CITES hängt von der bestätigten Art und Route ab.",
+        "Der Veterinärdienst behandelt Einfuhr, Begleitdokumente und veterinärrechtliche Kontrolle des Standorts. Unterlagen je Sendung und Tier sowie mögliche Quarantäne- und Laboranforderungen sind mit dem Dienst zu klären.",
+        "Der Zoll ist für Anmeldungen und Dokumentenprüfungen beim Grenzübertritt zuständig. Veterinär-, Umwelt- und ausländische Exportdokumente stammen von den jeweiligen Behörden oder Lieferanten; der Zoll ersetzt deren Ausstellung nicht.",
+        "Hauptthema sind die Hygieneanforderungen am Standort. Für die Punkte 17–19 ist zunächst eine schriftliche Klärung der Produktklassifizierung und Verwendung einzuholen. Zuständigkeit, Genehmigungs- und Laboranforderungen ergeben sich aus der behördlichen Antwort. Eine ausschließliche Zuständigkeit des Gesundheitsministeriums für jedes Giftprodukt wird nicht vorausgesetzt.",
+        "Das Katastrophenschutzministerium ist für Brandschutz und Notfallplanung die fachliche Anlaufstelle. Planungsunterlagen und interne Regeln sind hinsichtlich dieser Sicherheitsanforderungen relevant.",
+        "Punkt 22 betrifft die steuerliche Registrierung und Aktualisierung der Steuerpflichtigendaten. Verträge sind Geschäftsunterlagen; eine Steuerregistrierung ersetzt keine fachlichen Genehmigungen.",
+        "Punkt 22 betrifft die Registrierung der Gesellschaft und aktuelle Registerdaten. Verträge und interne Regeln erstellt das Unternehmen mit rechtlicher Prüfung; die Zuordnung bedeutet keine allgemeine Genehmigungspflicht durch das Justizministerium."
+      ],
+      "documents": [
+        "Rechtsnachweise für das Grundstück oder die Räumlichkeiten.",
+        "Bestätigung der zulässigen Zweckbestimmung des Objekts.",
+        "Planung oder Beschreibung der Räume und Tierhaltungsbereiche.",
+        "Umweltrechtliche Stellungnahme oder Zustimmung, soweit anwendbar.",
+        "Genehmigung oder sonstige Erlaubnis zur Haltung und Zucht von Giftschlangen, soweit für die konkrete Art und den Standort vorgeschrieben.",
+        "Bestätigung der Aufnahme in das einschlägige staatliche Register, falls erforderlich.",
+        "Veterinärrechtliche Einfuhrgenehmigung für Tiere.",
+        "Veterinärbegleitdokumente für jede Sendung und jedes Tier.",
+        "Nachweise über die rechtmäßige Herkunft der Tiere.",
+        "Dokumente des Ausfuhrlandes für die Ausfuhr der Tiere.",
+        "CITES-Genehmigungen oder Bescheinigungen nur, soweit für die bestätigte Art und Route erforderlich.",
+        "Zollanmeldung und Unterlagen für den Grenzübertritt.",
+        "Individuelle Tierregister: Zugang, Herkunft, Verbringung, Zucht und Abgang.",
+        "Unterlagen zu Quarantäne und Veterinärkontrolle des Standorts, falls erforderlich.",
+        "Stellungnahme oder Zustimmung zu den Hygieneanforderungen des Objekts.",
+        "Brandschutzunterlagen und Notfallplan.",
+        "Schriftliche Auskunft der zuständigen Behörde zur rechtlichen Einordnung von Gift und anderen Produkten.",
+        "Lizenz oder Genehmigung zur Lagerung, Erfassung, Weitergabe oder zum Verkauf der Produkte, soweit gesetzlich erforderlich.",
+        "Laborprüfunterlagen oder Vertrag mit einem akkreditierten Labor, soweit verpflichtend.",
+        "Verträge mit rechtmäßig tätigen Lieferanten, Transporteuren, Laboren und Käufern.",
+        "Interne Regeln zu Zugang, Lagerung, Dokumentation und Sicherheit.",
+        "Bestätigung der Anmeldung oder Aktualisierung der Tätigkeiten der Gesellschaft und ihrer steuerlichen Registrierung."
+      ]
+    }
   }
 }

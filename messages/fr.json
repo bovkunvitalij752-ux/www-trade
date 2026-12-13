@@ -383,6 +383,51 @@
         "title": "Justice et immatriculation",
         "name": "Ministère de la Justice de la République kirghize / organismes d’immatriculation des personnes morales"
       }
-    ]
+    ],
+    "checklist": {
+      "title": "Liste de travail des documents",
+      "intro": "22 points à obtenir ou confirmer. Sélectionnez un organisme pour consulter les documents concernés. Les numéros reprennent la liste initiale ; certaines pièces figurent dans plusieurs rubriques.",
+      "scope": "L’applicabilité et l’autorité compétente doivent être confirmées pour les locaux, l’espèce, l’usage prévu du produit et l’itinéraire concernés. Il s’agit d’une liste de travail, pas d’une preuve d’autorisations délivrées.",
+      "main": "Questions pour l’organisme",
+      "related": "Pièces connexes",
+      "clarify": "Confirmer compétence et applicabilité",
+      "sources": "Sources officielles",
+      "count": "Points de cette rubrique",
+      "preparation": "L’entreprise établit et tient les registres des animaux (13), contrats (20) et règles internes (21). Les documents du pays exportateur (10) sont délivrés dans ce pays. Le classement indique un lien avec l’organisme, pas qu’il délivre chaque document.",
+      "notes": [
+        "Les points 1–3 concernent les droits immobiliers, l’usage autorisé et les documents de projet. Pour un site dans le district d’Aravan, confirmez les autorités locales et le service d’architecture et d’urbanisme du district ; la mairie d’Och n’est pas automatiquement compétente. Les titres sont obtenus auprès du propriétaire et du service d’enregistrement compétent.",
+        "La détention et l’élevage de la faune sauvage, le registre des lieux de détention et CITES relèvent du domaine environnemental. Les preuves d’origine et registres des animaux constituent des justificatifs. L’application de CITES dépend de l’espèce et de l’itinéraire confirmés.",
+        "Le service vétérinaire traite l’importation, les documents d’accompagnement et le contrôle vétérinaire des locaux. Confirmez auprès de lui les pièces par lot et par animal, ainsi que les éventuelles exigences de quarantaine et de laboratoire.",
+        "La douane traite les déclarations et les contrôles documentaires aux frontières. Les documents vétérinaires, environnementaux et d’exportation étrangère proviennent des autorités concernées ou du fournisseur ; la douane ne remplace pas leur délivrance.",
+        "La question principale porte sur les exigences sanitaires des locaux. Pour les points 17–19, demandez d’abord une clarification écrite de la classification et de l’usage du produit. L’autorité compétente, les licences et les contrôles de laboratoire dépendent de la réponse officielle. Une compétence exclusive du ministère de la Santé pour tout produit de venin n’est pas présumée.",
+        "Le ministère des Situations d’urgence est l’interlocuteur pour la sécurité incendie et les plans d’urgence. Les projets et règles internes de l’entreprise sont examinés au regard de ces exigences.",
+        "Le point 22 concerne l’immatriculation fiscale et la mise à jour des données du contribuable. Les contrats sont des pièces commerciales ; l’immatriculation fiscale ne remplace pas les autorisations sectorielles.",
+        "Le point 22 concerne l’enregistrement de la société et l’actualité de ses données. L’entreprise prépare les contrats et règles internes avec un examen juridique ; leur présence ici n’implique pas l’approbation de chacun par le ministère de la Justice."
+      ],
+      "documents": [
+        "Titres juridiques relatifs au terrain ou aux locaux.",
+        "Confirmation de l’usage autorisé du bien.",
+        "Projet ou description des locaux et des zones d’hébergement des animaux.",
+        "Avis ou accord environnemental, le cas échéant.",
+        "Permis ou autre autorisation de détention et d’élevage de serpents venimeux, si requis pour l’espèce et le site concernés.",
+        "Confirmation d’inscription au registre public applicable, si nécessaire.",
+        "Autorisation vétérinaire d’importation des animaux.",
+        "Documents vétérinaires d’accompagnement pour chaque lot et chaque animal.",
+        "Documents attestant l’origine légale des animaux.",
+        "Documents du pays exportateur autorisant l’exportation des animaux.",
+        "Permis ou certificats CITES, uniquement si requis pour l’espèce et l’itinéraire confirmés.",
+        "Déclaration en douane et documents de passage de frontière.",
+        "Registres individuels des animaux : entrée, origine, déplacements, reproduction et sortie.",
+        "Documents de quarantaine et de contrôle vétérinaire des locaux, si requis.",
+        "Avis ou accord sur les exigences sanitaires des locaux.",
+        "Documents de sécurité incendie et plan d’intervention en cas d’urgence.",
+        "Clarification écrite de l’autorité compétente sur le régime juridique du venin et des autres produits.",
+        "Licence ou permis de stockage, de tenue des comptes, de transfert ou de vente des produits, si la législation applicable l’exige.",
+        "Documents de contrôle en laboratoire ou contrat avec un laboratoire accrédité, si obligatoire.",
+        "Contrats avec des fournisseurs, transporteurs, laboratoires et acheteurs légalement habilités.",
+        "Règles internes d’accès, de stockage, de traçabilité et de sécurité.",
+        "Confirmation de l’enregistrement ou de la mise à jour des activités de la société et de son immatriculation fiscale."
+      ]
+    }
   }
 }

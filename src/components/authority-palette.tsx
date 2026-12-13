@@ -1,13 +1,13 @@
 import {ArrowUpRight} from 'lucide-react';
 import Image from 'next/image';
 import {assetPath} from '@/content/assets';
+import {authorityIds} from '@/content/authority-routing';
 import {Link} from '@/i18n/navigation';
 import type {Content} from '@/content';
 import {Ornament} from './brand';
 import {Eyebrow} from './ui';
+import {AuthorityDocumentList} from './authority-documents';
 import styles from './authority-palette.module.css';
-
-export const authorityIds=['municipality','environment','veterinary','customs','health','emergencies','tax','justice'] as const;
 
 export function AuthorityPalette({data:d}:{data:Content}) {
  const text=d.authorities;
@@ -25,12 +25,5 @@ export function AuthorityPalette({data:d}:{data:Content}) {
 }
 
 export function AuthorityDocuments({data:d}:{data:Content}) {
- const text=d.authorities;
- return <section className={styles.registry} aria-labelledby="authority-registry-title">
-  <h2 id="authority-registry-title">{text.registry}</h2>
-  <div className={styles.records}>{text.items.map((item,i)=><article className={styles.record} id={`authority-${authorityIds[i]}`} key={authorityIds[i]}>
-   <div className={styles.recordHeading}><span className={styles.recordNumber}>{String(i+1).padStart(2,'0')}</span><div><h3>{item.title}</h3><p>{item.name}</p></div></div>
-   <div className={styles.fileState}><span>{text.unpublished}</span><p>{text.fileNote}</p></div>
-  </article>)}</div>
- </section>;
+ return <AuthorityDocumentList text={d.authorities}/>;
 }

@@ -383,6 +383,51 @@
         "title": "Justice & registration",
         "name": "Ministry of Justice of the Kyrgyz Republic / legal entity registration authorities"
       }
-    ]
+    ],
+    "checklist": {
+      "title": "Working document checklist",
+      "intro": "22 items to obtain or confirm. Select an organisation to view the relevant documents. Numbers match the original checklist; shared materials may appear in several sections.",
+      "scope": "Applicability and the responsible authority must be confirmed for the specific premises, animal species, intended product use and route. This is a working checklist, not evidence of issued permits.",
+      "main": "Questions for the authority",
+      "related": "Related supporting materials",
+      "clarify": "Confirm responsibility and applicability",
+      "sources": "Official sources",
+      "count": "Items in this section",
+      "preparation": "The company prepares and maintains animal records (13), contracts (20) and internal rules (21). Export-country documents (10) are issued in that country. Placement under an authority indicates relevance, not that it issues every listed document.",
+      "notes": [
+        "Items 1–3 concern property rights, permitted use and design materials. For premises in Aravan District, confirm the competent local bodies and the Aravan district architecture and urban planning office; Osh City Hall is not automatically responsible. Obtain title documents from the owner and the appropriate property registration body.",
+        "Wildlife keeping and breeding, the register of keeping facilities and CITES fall within the environmental field. Origin documents and animal records provide supporting evidence. CITES applicability depends on the confirmed species and route.",
+        "The veterinary service handles animal import matters, accompanying documentation and veterinary oversight of the premises. Confirm documentation for each consignment and animal, and any quarantine or laboratory requirements, with the service.",
+        "Customs covers declarations and document checks at border crossings. Veterinary, environmental and foreign export documents come from the relevant authorities or supplier; customs does not replace their issuance.",
+        "The main matter is sanitary requirements for the premises. For items 17–19, first obtain a written clarification of product classification and intended use: the responsible authority and any licensing or laboratory requirements depend on the official response. Exclusive Health Ministry responsibility for every venom product is not assumed.",
+        "Emergency authorities cover fire safety and emergency planning. Design materials and company rules are relevant insofar as they address these safety requirements.",
+        "Item 22 concerns tax registration and updating taxpayer information. Contracts are business records; tax registration does not replace sector-specific permits.",
+        "Item 22 concerns company registration and keeping registration information current. The company prepares contracts and internal rules with legal review; their inclusion does not mean every document requires Justice Ministry approval."
+      ],
+      "documents": [
+        "Title documents for the land plot or premises.",
+        "Confirmation of the permitted designated use of the property.",
+        "Design or description of premises and animal accommodation areas.",
+        "Environmental opinion or approval, where applicable.",
+        "A permit or other authorisation to keep and breed venomous snakes, if required for the particular species and premises.",
+        "Confirmation of inclusion in the applicable state register, if required.",
+        "Veterinary permission to import animals.",
+        "Veterinary accompanying documents for each consignment and each animal.",
+        "Documents confirming the lawful origin of the animals.",
+        "Export-country documents authorising export of the animals.",
+        "CITES permits or certificates, only if required for the confirmed species and route.",
+        "Customs declaration and border-crossing documents.",
+        "Individual animal records: arrival, origin, movements, breeding and departure.",
+        "Quarantine and veterinary oversight documents for the premises, if required.",
+        "An opinion or approval concerning sanitary requirements for the premises.",
+        "Fire safety documents and an emergency response plan.",
+        "Written clarification from the competent authority on the legal status of venom and other products.",
+        "A licence or permit for storage, accounting, transfer or sale of products, if required by applicable law.",
+        "Laboratory control documents or a contract with an accredited laboratory, if mandatory.",
+        "Contracts with lawful suppliers, carriers, laboratories and buyers.",
+        "Internal rules for access, storage, record keeping and safety.",
+        "Confirmation of company activity registration or updates and tax registration."
+      ]
+    }
   }
 }
