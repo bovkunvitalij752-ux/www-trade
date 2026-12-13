@@ -4,6 +4,9 @@
 .heading h2{font-size:clamp(36px,4vw,54px);margin-bottom:22px}
 .intro{font-size:17px;line-height:1.8;color:#393b34;margin-bottom:16px}
 .scope{font-size:14px;line-height:1.8;color:#625d53}
+.scenario{padding:20px 24px;margin:0 0 24px;border-left:3px solid #a78243;background:#e9eee5}
+.scenario h3{font-size:18px;color:#284735;margin-bottom:9px}
+.scenario p{font-size:15px;line-height:1.85;color:#3e4a3a}
 .records{display:grid;gap:14px}
 .record{min-width:0;scroll-margin-top:24px;background:#faf8f2;border:1px solid #d0b98e;border-left:4px solid #ad8544}
 .record[open]{border-left-color:#682538;background:#fffdf8;box-shadow:0 12px 30px #46361d08}

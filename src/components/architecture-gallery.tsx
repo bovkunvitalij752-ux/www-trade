@@ -67,7 +67,7 @@ export function ArchitectureGallery({text,frames}:{text:Content['architecture'];
    <div className={styles.topbar}><span className={styles.concept}><Move3D size={18} aria-hidden="true"/>{text.concept}</span><span className={styles.counter}>{String(selected+1).padStart(2,'0')}<span> / 07</span></span></div>
    <div className={styles.viewport}>
     <div className={styles.backdrop} aria-hidden="true" data-mountain-backdrop><Image src={assetPath('/images/kyrgyzstan.jpg')} alt="" fill sizes="(max-width:760px) 100vw, 1280px"/><div className={styles.haze}/></div>
-    {status!=='ready'&&<div className={styles.fallback}><Image src={assetPath(`/images/architecture-models/${models[selected]}-${cutaway?'cutaway':'exterior'}-v2.webp`)} alt={`${frames[selected].title}. ${cutaway?text.interiorHint:text.descriptions[selected]}`} fill sizes="(max-width:760px) 100vw, 1280px"/><span role="status">{status==='loading'?text.loading:text.fallback}</span></div>}
+    {status!=='ready'&&<div className={styles.fallback}><Image src={assetPath(`/images/architecture-models/${models[selected]}-${cutaway?'cutaway-v3':'exterior-v2'}.webp`)} alt={`${frames[selected].title}. ${cutaway?text.interiorHint:text.descriptions[selected]}`} fill sizes="(max-width:760px) 100vw, 1280px"/><span role="status">{status==='loading'?text.loading:text.fallback}</span></div>}
     <div ref={host} className={styles.canvas} role="group" tabIndex={status==='ready'?0:-1} aria-label={`${frames[selected].title}. ${text.viewer} ${cutaway?text.inspectHint:''}`} onKeyDown={keyboard}/>
     <button className={`${styles.arrow} ${styles.previous}`} type="button" aria-label={text.previous} onClick={()=>choose(selected-1)}><ArrowLeft size={24} aria-hidden="true"/></button>
     <button className={`${styles.arrow} ${styles.next}`} type="button" aria-label={text.next} onClick={()=>choose(selected+1)}><ArrowRight size={24} aria-hidden="true"/></button>
@@ -83,7 +83,7 @@ export function ArchitectureGallery({text,frames}:{text:Content['architecture'];
   </div>
   <div className={styles.caption}><span className={styles.index} aria-hidden="true">{String(selected+1).padStart(2,'0')}</span><div aria-live="polite" aria-atomic="true"><h3>{frames[selected].title}</h3><p>{text.descriptions[selected]}</p>{cutaway&&<p className={styles.cutawayCaption}>{text.interiorHint}</p>}</div><p className={styles.hint}>{cutaway?text.inspectHint:text.hint}</p></div>
   <div ref={strip} className={styles.thumbnails} role="group" aria-label={text.choose}>
-   {models.map((name,i)=><button className={styles.thumbnail} type="button" key={name} aria-pressed={selected===i} onClick={()=>choose(i)} aria-label={`${i+1}. ${frames[i].title}`}><span className={styles.thumbnailImage}><Image src={assetPath(`/images/architecture-models/${name}-${cutaway?'cutaway':'exterior'}-v2.webp`)} alt="" fill sizes="180px"/><span>{String(i+1).padStart(2,'0')}</span></span><span className={styles.thumbnailTitle}>{frames[i].title}</span></button>)}
+   {models.map((name,i)=><button className={styles.thumbnail} type="button" key={name} aria-pressed={selected===i} onClick={()=>choose(i)} aria-label={`${i+1}. ${frames[i].title}`}><span className={styles.thumbnailImage}><Image src={assetPath(`/images/architecture-models/${name}-${cutaway?'cutaway-v3':'exterior-v2'}.webp`)} alt="" fill sizes="180px"/><span>{String(i+1).padStart(2,'0')}</span></span><span className={styles.thumbnailTitle}>{frames[i].title}</span></button>)}
   </div>
   <p className={styles.note}>{text.note}</p>
  </section>;

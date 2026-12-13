@@ -31,6 +31,7 @@ export function createArchitectureScene(host:HTMLDivElement,onInteract:()=>void,
  const floor=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.ShadowMaterial({opacity:.12}));floor.rotation.x=-Math.PI/2;floor.position.y=-.72;floor.receiveShadow=true;scene.add(floor);
  const grid=new THREE.GridHelper(44,44,'#b4b8a6','#cbd0bd');grid.position.y=-.7;(grid.material as THREE.Material).transparent=true;(grid.material as THREE.Material).opacity=.25;grid.visible=false;scene.add(grid);
  let building=createArchitectureModel(0),sketch=false,cutaway=false;scene.add(building.model);
+ host.dataset.terrariums=String(building.terrariumCount);
  let disposed=false,visible=true,frame=0,last=0,lastStamp=0,dirty=true;
  const changed=()=>{dirty=true;};controls.addEventListener('change',changed);
  function view(projection:Projection){
@@ -57,7 +58,7 @@ export function createArchitectureScene(host:HTMLDivElement,onInteract:()=>void,
  }
  frame=requestAnimationFrame(animate);
  return {
-  select(index:number){scene.remove(building.model);building.dispose();building=createArchitectureModel(index);building.setSketch(sketch);building.setCutaway(cutaway);scene.add(building.model);dirty=true;},
+  select(index:number){scene.remove(building.model);building.dispose();building=createArchitectureModel(index);building.setSketch(sketch);building.setCutaway(cutaway);scene.add(building.model);host.dataset.terrariums=String(building.terrariumCount);dirty=true;},
   view,
   setSketch(value:boolean){sketch=value;building.setSketch(value);grid.visible=value;dirty=true;},
   setCutaway(value:boolean){cutaway=value;building.setCutaway(value);controls.enablePan=value;controls.touches.TWO=value?THREE.TOUCH.DOLLY_PAN:THREE.TOUCH.DOLLY_ROTATE;host.dataset.cutaway=String(value);dirty=true;},

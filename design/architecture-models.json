@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "page": "/regional-heritage",
-  "purpose": "Seven detailed architectural studies with landscaped grounds, a static mountain backdrop and furnished cutaway interiors.",
+  "purpose": "Seven architectural studies with increasing collections of glass terrariums and sculptural snakes, landscaped grounds and a fixed mountain backdrop.",
   "models": [
     "container",
     "modular laboratory",
@@ -11,14 +11,14 @@
     "laboratory campus",
     "research institute"
   ],
-  "geometry": "Original procedural meshes with separate site, exterior-shell and illustrative-interior layers. Cutaway mode reveals floors, generic furniture, desks, shelving and stairs; it contains no technical laboratory systems or operational process layouts.",
+  "geometry": "Original procedural meshes with separate site, exterior and interior layers. Generic furnishings and glass terrariums contain sculptural patterned snakes. Presentation-scale scenes only, without technical dimensions or operating details.",
   "renderer": "Three.js 0.187.0, MIT. Orthographic camera with orbital controls, façade and top projections, material and sketch display.",
-  "posters": "Fourteen *-exterior-v2.webp and *-cutaway-v2.webp previews, rendered from the live models and background. Composite previews are CC BY-SA 4.0.",
+  "posters": "Seven exterior-v2.webp previews and seven updated cutaway-v3.webp previews rendered from the corresponding live models and background. Composite previews are CC BY-SA 4.0.",
   "performance": "Geometry batched by material; one active model; lazy scene import near viewport; rendering pauses offscreen and in hidden tabs; static views render on change; reduced-motion preference disables initial rotation.",
   "interaction": "Carousel thumbnails and wrapping arrows, pointer rotation, keyboard arrows, zoom buttons, reset view, automatic rotation and pause. Exterior/cutaway switch; right-mouse or two-finger panning in cutaway mode.",
   "source": "https://threejs.org/",
   "license": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
-  "version": 2,
+  "version": 3,
   "background": {
     "image": "/images/kyrgyzstan.jpg",
     "author": "Kondephy",

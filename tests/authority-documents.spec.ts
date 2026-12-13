@@ -15,17 +15,23 @@ test('Every authority card opens its own working checklist, including after refr
   await expect(page).toHaveURL(new RegExp(`/ru/documentation/?#authority-${id}$`));
   await expect(page.locator(`#authority-${id}`)).toHaveAttribute('open','');
   await expect(page.locator('details[name="authority-documents"][open]')).toHaveCount(1);
-  await expect(page.locator(`#authority-${id} [data-document-number]`).first()).toBeVisible();
+  if(id==='customs'){
+   await expect(page.locator('#authority-customs [data-document-number]')).toHaveCount(0);
+   await expect(page.locator('#authority-customs')).toContainText('Ввоз, иностранные экспортные документы и таможенное оформление змей в текущий перечень не входят');
+  }else await expect(page.locator(`#authority-${id} [data-document-number]`).first()).toBeVisible();
  }
  await page.reload();
  await expect(page.locator('#authority-justice')).toHaveAttribute('open','');
  await page.goto(`${base}/ru/documentation/#authority-veterinary`);
  await expect(page.locator('#authority-veterinary')).toHaveAttribute('open','');
  expect(numbers(await page.locator('#authority-veterinary [data-document-number]').evaluateAll(items=>items.map(item=>item.getAttribute('data-document-number'))))).toEqual(expect.arrayContaining([7,8,14]));
+ await expect(page.locator('#authority-veterinary [data-document-number="7"]')).toContainText('животных местного происхождения');
+ const documentCopy=(await page.locator('[data-document-number]').allTextContents()).join(' ');
+ expect(documentCopy).not.toMatch(/на ввоз|страны-экспортёра|Таможенная декларация|CITES/);
  expect(errors).toEqual([]);
 });
 
-test('All 22 original numbers and conditional document texts are available in every language',async({page})=>{
+test('All 22 local-origin checklist items and their conditions are available in every language',async({page})=>{
  for(const locale of ['ru','en','de','es','fr','ky']){
   const text=JSON.parse(readFileSync(new URL(`../messages/${locale}.json`,import.meta.url),'utf8')).authorities.checklist;
   await page.goto(`${base}/${locale}/documentation/`);

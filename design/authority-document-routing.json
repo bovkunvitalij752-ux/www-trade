@@ -1,26 +1,77 @@
 {
   "reviewed": "2026-12-13",
-  "purpose": "Route the user's 22-item working checklist to eight existing authority cards. This is not a determination that every listed document is mandatory or has been obtained.",
-  "sourceOfChecklist": "User-provided numbered list, retained with its applicability conditions in all six site languages.",
+  "purpose": "Route the revised 22-item local-origin and captive-breeding working checklist to existing authority cards; not a statement that permits have been obtained.",
+  "sourceOfChecklist": "User-provided list, revised on 2026-12-13 following the explicit no-import scenario; all six languages retain conditional applicability.",
   "routing": "src/content/authority-routing.ts",
   "content": "messages/{locale}.json: authorities.checklist",
   "decisions": [
     "The existing Osh city card is retained. Its panel identifies Aravan territorial jurisdiction as a matter to confirm; city jurisdiction is not assumed.",
-    "Wildlife keeping, breeding and applicable registers are routed to the environmental authority. CITES applicability remains conditional on confirmed species and route.",
-    "Veterinary import, accompanying documents and quarantine are routed to the veterinary service; customs receives related documents but does not issue all of them.",
+    "Lawful local acquisition, species and conservation status, keeping, breeding and applicable registers are routed to the environmental authority. Specialist participation does not replace authorizations.",
+    "Veterinary documents cover local animals, domestic movements and veterinary review. Customs has no items in this scenario and explains why; it remains available for context.",
     "Items 17–19 are marked for written clarification of product classification, competent authority and applicability. The health authority is not asserted to have exclusive competence over every venom product.",
     "Item 22 appears under both tax and justice, with the respective tax-registration and company-registration aspects explained.",
-    "Items 13, 20 and 21 are prepared or maintained by the company; item 10 is issued in the exporting country. Repeated documents are cross-references, not additional requirements or statements of issuer competence."
+    "Origin, intake and offspring records (9, 12, 13), contracts (20) and internal rules (21) are company records. Import permits, foreign export documents, CITES trade documentation and snake border clearance are outside this no-import scenario. Duplicate entries are cross-references, not extra requirements."
   ],
   "references": [
-    {"topic":"Aravan district architecture office","urls":["https://minstroy.gov.kg/ru/department/64/show","https://dga.kg/regionalnye-upravleniya/"]},
-    {"topic":"Wildlife keeping and breeding, Cabinet resolution 223 of 4 April 2026","urls":["https://www.gov.kg/ru/npa/s/4794"]},
-    {"topic":"CITES administrative authority","urls":["https://cites.mnr.gov.kg/"]},
-    {"topic":"Veterinary import permission and service","urls":["https://elicense.gov.kg/license/id/605","https://vet.gov.kg/"]},
-    {"topic":"Customs and foreign-trade information","urls":["https://www.customs.gov.kg/","https://info.trade.kg/"]},
-    {"topic":"Sanitary authority","urls":["https://sanepid.kg/","https://egov.kg/ru/ministry/health"]},
-    {"topic":"Emergency and fire-safety authority","urls":["https://www.mchs.gov.kg/ru/about/"]},
-    {"topic":"Tax registration","urls":["https://kenesh.salyk.kg/documents/29?versionId=299"]},
-    {"topic":"Legal entity registration, Cabinet resolution 257 of 17 April 2026","urls":["https://www.gov.kg/ru/npa/s/4797","https://egov.kg/ru/ministry/justice"]}
+    {
+      "topic": "Aravan district architecture office",
+      "urls": [
+        "https://minstroy.gov.kg/ru/department/64/show",
+        "https://dga.kg/regionalnye-upravleniya/"
+      ]
+    },
+    {
+      "topic": "Wildlife keeping and breeding, Cabinet resolution 223 of 4 April 2026",
+      "urls": [
+        "https://cbd.minjust.gov.kg/51-686/edition/50878/ru",
+        "https://cbd.minjust.gov.kg/7-53917/edition/50866/ru"
+      ]
+    },
+    {
+      "topic": "Customs and foreign-trade information",
+      "urls": [
+        "https://www.customs.gov.kg/",
+        "https://info.trade.kg/"
+      ]
+    },
+    {
+      "topic": "Sanitary authority",
+      "urls": [
+        "https://sanepid.kg/",
+        "https://egov.kg/ru/ministry/health"
+      ]
+    },
+    {
+      "topic": "Emergency and fire-safety authority",
+      "urls": [
+        "https://www.mchs.gov.kg/ru/about/"
+      ]
+    },
+    {
+      "topic": "Tax registration",
+      "urls": [
+        "https://kenesh.salyk.kg/documents/29?versionId=299"
+      ]
+    },
+    {
+      "topic": "Legal entity registration, Cabinet resolution 257 of 17 April 2026",
+      "urls": [
+        "https://www.gov.kg/ru/npa/s/4797",
+        "https://egov.kg/ru/ministry/justice"
+      ]
+    },
+    {
+      "topic": "Lawful wildlife acquisition and environmental permissions",
+      "urls": [
+        "https://faolex.fao.org/docs/pdf/kyr109411.pdf",
+        "https://elicense.gov.kg/views/A"
+      ]
+    },
+    {
+      "topic": "Veterinary service",
+      "urls": [
+        "https://vet.gov.kg/"
+      ]
+    }
   ]
 }

@@ -69,7 +69,7 @@
     "title": "Donde el patrimonio natural se une a la curiosidad científica.",
     "intro": "VVV TRADE desarrolla una iniciativa herpetológica en el distrito de Araván, región de Osh, República Kirguisa.",
     "body": "El concepto reúne el interés por los reptiles, la biodiversidad y las posibilidades de una investigación científica responsable. Un serpentario propuesto forma parte de la iniciativa en estudio.",
-    "extra": "El proyecto está en desarrollo y revisión por expertos. El alcance científico, la estructura organizativa y las futuras actividades están pendientes de confirmación.",
+    "extra": "El proyecto contempla ejemplares locales de víbora levantina de la región de Osh, obtenidos legalmente con participación de especialistas, y su posterior cría en cautividad con registro de las crías. Los especialistas confirman la especie y el origen. No se prevé importar serpientes de otros países.",
     "historyTitle": "Una perspectiva regional",
     "history": "Los paisajes y el patrimonio cultural del sur de Kirguistán constituyen el contexto de la iniciativa. Las referencias históricas sobre el proyecto o una institución predecesora se añadirán tras verificar las fuentes.",
     "principles": [
@@ -327,38 +327,38 @@
     "frames": [
       {
         "title": "Primer contenedor",
-        "text": "Un laboratorio compacto con mesa de trabajo, microscopio, ordenador y almacenamiento.",
-        "alt": "Corte de un laboratorio en contenedor con paneles solares y espacio de trabajo equipado."
+        "text": "Un módulo compacto con terrarios de cristal para serpientes y un puesto de observación.",
+        "alt": "Corte de un laboratorio en contenedor con paneles solares y espacio de trabajo equipado. El corte permite ver terrarios de cristal con serpientes."
       },
       {
         "title": "Laboratorio modular",
-        "text": "Dos contenedores conectados separan la observación del trabajo con datos.",
-        "alt": "Dos contenedores unidos en corte con salas de laboratorio e informática."
+        "text": "Dos contenedores conectados con terrarios en ambas salas y puestos para trabajar con datos.",
+        "alt": "Dos contenedores unidos en corte con salas de laboratorio e informática. El corte permite ver terrarios de cristal con serpientes."
       },
       {
         "title": "Chalet de investigación",
-        "text": "Dos plantas reúnen puestos de laboratorio, oficinas y espacios comunes.",
-        "alt": "Chalet de dos plantas en corte con laboratorio, oficinas y escalera."
+        "text": "Dos plantas de un chalé con terrarios de cristal, oficinas y una zona común.",
+        "alt": "Chalet de dos plantas en corte con laboratorio, oficinas y escalera. El corte permite ver terrarios de cristal con serpientes."
       },
       {
         "title": "Poblado de investigación",
-        "text": "Varios chalets y el primer módulo comparten caminos e infraestructura.",
-        "alt": "Poblado con chalets en corte, contenedor, paneles solares y torre de agua."
+        "text": "Terrarios con serpientes en varios chalés y en el primer módulo, junto a caminos ajardinados.",
+        "alt": "Poblado con chalets en corte, contenedor, paneles solares y torre de agua. El corte permite ver terrarios de cristal con serpientes."
       },
       {
         "title": "Edificio de laboratorios",
-        "text": "Un edificio reúne laboratorios, biblioteca y sala de reuniones.",
-        "alt": "Edificio de laboratorios en corte con dos alas, escalera central y salas equipadas."
+        "text": "El edificio de dos plantas muestra más terrarios y salas conectadas por una escalera central.",
+        "alt": "Edificio de laboratorios en corte con dos alas, escalera central y salas equipadas. El corte permite ver terrarios de cristal con serpientes."
       },
       {
         "title": "Campus de laboratorios",
-        "text": "Los edificios conectados rodean un patio ajardinado.",
-        "alt": "Campus en corte con laboratorios conectados, salas de trabajo, patio y aparcamiento."
+        "text": "Grupos de terrarios con serpientes en distintos edificios alrededor de un patio ajardinado.",
+        "alt": "Campus en corte con laboratorios conectados, salas de trabajo, patio y aparcamiento. El corte permite ver terrarios de cristal con serpientes."
       },
       {
         "title": "Instituto de investigación",
-        "text": "Espacios de investigación, biblioteca y auditorio se integran en un instituto.",
-        "alt": "Instituto en corte con laboratorios, biblioteca, auditorio y atrio central."
+        "text": "La mayor colección de terrarios de la secuencia ocupa varias plantas del instituto, junto a espacios de investigación y enseñanza.",
+        "alt": "Instituto en corte con laboratorios, biblioteca, auditorio y atrio central. El corte permite ver terrarios de cristal con serpientes."
       }
     ]
   },
@@ -408,19 +408,19 @@
     ],
     "checklist": {
       "title": "Lista de trabajo de documentos",
-      "intro": "22 puntos que obtener o confirmar. Seleccione una organización para ver los documentos correspondientes. La numeración sigue la lista original; algunos documentos aparecen en varios apartados.",
-      "scope": "La aplicabilidad y la autoridad competente deben confirmarse para el inmueble, la especie, el uso previsto del producto y la ruta concretos. Es una lista de trabajo, no una prueba de permisos concedidos.",
+      "intro": "22 puntos que obtener o confirmar para el escenario de origen local y cría en cautividad. Seleccione una autoridad para ver los materiales relacionados. Los documentos compartidos pueden aparecer en varias secciones.",
+      "scope": "Los documentos dependen de la especie confirmada, su estado de conservación, las instalaciones y el destino de los productos. Esta lista describe actuaciones previstas, no permisos ya concedidos.",
       "main": "Cuestiones para la autoridad",
       "related": "Documentación relacionada",
       "clarify": "Confirmar competencia y aplicabilidad",
       "sources": "Fuentes oficiales",
       "count": "Puntos de este apartado",
-      "preparation": "La empresa prepara y mantiene los registros de animales (13), contratos (20) y normas internas (21). Los documentos del país exportador (10) se expiden allí. La agrupación indica relación con la autoridad, no que esta expida todos los documentos.",
+      "preparation": "La sociedad reúne y mantiene los documentos de origen y recepción (9, 12), registros de ejemplares fundadores y crías (13), contratos (20) y normas internas (21). La participación de especialistas no sustituye las autorizaciones necesarias. La inclusión bajo una autoridad indica relación con sus competencias, no que expida cada documento.",
       "notes": [
         "Los puntos 1–3 corresponden a derechos sobre el inmueble, uso permitido y documentación del proyecto. Para un emplazamiento en Aravan, confirme los órganos locales competentes y la oficina distrital de arquitectura y urbanismo; el Ayuntamiento de Osh no es competente automáticamente. Los títulos se obtienen del propietario y del órgano registral correspondiente.",
-        "La tenencia y cría de fauna silvestre, el registro de instalaciones y CITES corresponden al ámbito ambiental. Los documentos de origen y registros de animales sirven de justificantes. La aplicabilidad de CITES depende de la especie y ruta confirmadas.",
-        "El servicio veterinario trata la importación, la documentación de acompañamiento y el control veterinario del inmueble. Confirme con él los documentos por envío y por animal, y los posibles requisitos de cuarentena y laboratorio.",
-        "Aduanas trata las declaraciones y la revisión documental al cruzar la frontera. Los documentos veterinarios, ambientales y de exportación extranjera proceden de las autoridades correspondientes o del proveedor; aduanas no sustituye su expedición.",
+        "El ámbito ambiental incluye la obtención legal de animales de la naturaleza, la identificación de la especie y su protección, la tenencia y cría en cautividad, el dictamen y los registros aplicables. Antes de obtener animales se confirman la legalidad y las autorizaciones necesarias; se documenta el origen de los fundadores y sus crías.",
+        "El ámbito veterinario se refiere a animales de origen local: requisitos de las instalaciones, evaluación veterinaria, movimientos nacionales, cuarentena y registros sanitarios. La documentación se confirma con el servicio. Se excluye el permiso de importación porque no se prevén importaciones.",
+        "El escenario de tenencia y cría local no incluye documentos para el cruce de fronteras por animales. La importación de serpientes, los documentos extranjeros de exportación y el despacho aduanero quedan fuera de la lista actual. Otras operaciones de comercio exterior se considerarían por separado.",
         "La cuestión principal son los requisitos sanitarios del inmueble. Para los puntos 17–19, solicite primero una aclaración escrita sobre clasificación y uso del producto. La autoridad competente y los requisitos de licencia y laboratorio dependen de la respuesta oficial. No se presupone competencia exclusiva de Sanidad sobre cualquier producto de veneno.",
         "El ministerio de emergencias es el referente para seguridad contra incendios y planificación de emergencias. Los proyectos y normas internas de la empresa son pertinentes respecto a esos requisitos.",
         "El punto 22 corresponde al registro fiscal y la actualización de datos del contribuyente. Los contratos son documentos empresariales; el registro fiscal no sustituye los permisos sectoriales.",
@@ -429,28 +429,32 @@
       "documents": [
         "Títulos jurídicos sobre el terreno o inmueble.",
         "Confirmación del uso permitido del inmueble.",
-        "Proyecto o descripción de los espacios y zonas de alojamiento de animales.",
+        "Proyecto o descripción de los espacios destinados a la tenencia, cría y observación de animales.",
         "Dictamen o autorización ambiental, cuando corresponda.",
-        "Permiso u otra autorización para mantener y criar serpientes venenosas, si se exige para la especie y el inmueble concretos.",
+        "Dictamen y autorizaciones necesarios para mantener y criar serpientes venenosas de la especie confirmada en las instalaciones elegidas.",
         "Confirmación de inclusión en el registro estatal aplicable, si se exige.",
-        "Permiso veterinario de importación de animales.",
-        "Documentos veterinarios de acompañamiento para cada envío y cada animal.",
-        "Documentos que acrediten el origen legal de los animales.",
-        "Documentos del país exportador para la exportación de los animales.",
-        "Permisos o certificados CITES, solo si se exigen para la especie y ruta confirmadas.",
-        "Declaración aduanera y documentos para cruzar la frontera.",
-        "Registros individuales de animales: entrada, origen, movimientos, cría y salida.",
+        "Aclaración escrita del servicio veterinario sobre los requisitos de las instalaciones de tenencia y cría de animales de origen local.",
+        "Documentos veterinarios de acompañamiento para traslados de animales dentro de la República Kirguisa, cuando sean necesarios.",
+        "Pruebas del origen local legal de los ejemplares fundadores y del origen de las crías nacidas en cautividad.",
+        "Autorizaciones para obtener animales de la naturaleza, cuando la extracción sea legal para la especie y finalidad confirmadas.",
+        "Informe de un especialista sobre la identificación de la especie e información sobre su estado de conservación y restricciones aplicables.",
+        "Actas de adquisición y recepción de animales con referencias a los documentos de origen legal y autorizaciones necesarias.",
+        "Registros individuales de ejemplares fundadores y crías: origen, recepción, nacimiento, traslado y baja.",
         "Documentos de cuarentena y control veterinario del inmueble, si se exigen.",
         "Dictamen o aprobación sobre requisitos sanitarios del inmueble.",
         "Documentos de seguridad contra incendios y plan de actuación ante emergencias.",
         "Aclaración escrita de la autoridad competente sobre el régimen jurídico del veneno y otros productos.",
         "Licencia o permiso de almacenamiento, registro, transferencia o venta de productos, si la legislación aplicable lo exige.",
         "Documentos de control de laboratorio o contrato con un laboratorio acreditado, si es obligatorio.",
-        "Contratos con proveedores, transportistas, laboratorios y compradores legalmente habilitados.",
-        "Normas internas de acceso, almacenamiento, registro y seguridad.",
+        "Contratos con especialistas, organizaciones veterinarias, laboratorios y otras contrapartes legales.",
+        "Normas internas de acceso, tenencia de animales, registro, almacenamiento y seguridad.",
         "Confirmación del registro o actualización de actividades de la sociedad y de su inscripción fiscal."
-      ]
-    }
+      ],
+      "scenarioTitle": "Origen local · cría en cautividad",
+      "scenario": "El proyecto contempla ejemplares locales de víbora levantina de la región de Osh, obtenidos legalmente con participación de especialistas, y su posterior cría en cautividad con registro de las crías. Los especialistas confirman la especie y el origen. No se prevé importar serpientes de otros países.",
+      "notInScenario": "Sin puntos en el escenario actual"
+    },
+    "outOfScope": "Escenario sin importación"
   },
   "architecture": {
     "eyebrow": "Arquitectura del desarrollo",
@@ -489,7 +493,7 @@
     "structure": "Explorar el edificio",
     "exterior": "Exterior",
     "cutaway": "En sección",
-    "interiorHint": "Las fachadas y cubiertas abiertas muestran las plantas, los puestos de trabajo, el mobiliario y las zonas de descanso.",
+    "interiorHint": "Los cortes muestran terrarios de cristal con serpientes, puestos de trabajo y zonas comunes. El número de terrarios aumenta con la escala del conjunto.",
     "inspectHint": "Use + para acercar el interior. Arrastre con el botón derecho o con dos dedos para desplazar la vista."
   }
 }

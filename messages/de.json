@@ -69,7 +69,7 @@
     "title": "Wo natürliches Erbe auf wissenschaftliche Neugier trifft.",
     "intro": "VVV TRADE entwickelt eine herpetologische Initiative im Bezirk Aravan in der Region Osch der Kirgisischen Republik.",
     "body": "Das Konzept verbindet das Interesse an Reptilien, Biodiversität und verantwortungsvoller wissenschaftlicher Forschung. Ein vorgeschlagenes Serpentarium ist Teil der Initiative, die derzeit geprüft wird.",
-    "extra": "Das Projekt befindet sich in Entwicklung und fachlicher Prüfung. Wissenschaftlicher Umfang, organisatorischer Rahmen und zukünftige Aktivitäten müssen noch bestätigt werden.",
+    "extra": "Das Projekt sieht rechtmäßig erworbene lokale Levanteottern aus der Region Osch unter Beteiligung qualifizierter Fachleute sowie die anschließende Zucht in menschlicher Obhut mit Erfassung der Nachkommen vor. Artzugehörigkeit und Herkunft werden fachlich bestätigt. Die Einfuhr von Schlangen aus anderen Ländern ist nicht geplant.",
     "historyTitle": "Eine regionale Perspektive",
     "history": "Die Landschaften und das kulturelle Erbe Südkirgisistans bilden den Kontext der Initiative. Historische Angaben zum Projekt oder einer Vorgängereinrichtung werden erst nach Quellenprüfung ergänzt.",
     "principles": [
@@ -327,38 +327,38 @@
     "frames": [
       {
         "title": "Erster Container",
-        "text": "Ein kompaktes Labor mit Arbeitstisch, Mikroskop, Computer und Stauraum.",
-        "alt": "Schnittansicht eines Containerlabors mit Solarmodulen und eingerichtetem Arbeitsplatz."
+        "text": "Ein kompaktes Modul mit Glasterrarien für Schlangen und einem Beobachtungsarbeitsplatz.",
+        "alt": "Schnittansicht eines Containerlabors mit Solarmodulen und eingerichtetem Arbeitsplatz. Im Gebäudeschnitt sind Glasterrarien mit Schlangen sichtbar."
       },
       {
         "title": "Modulares Labor",
-        "text": "Zwei verbundene Container bieten getrennte Bereiche für Beobachtung und Datenarbeit.",
-        "alt": "Zwei verbundene Container im Schnitt mit Labor- und Computerräumen."
+        "text": "Zwei verbundene Container mit Schlangenterrarien in beiden Räumen und Arbeitsplätzen für Datenanalyse.",
+        "alt": "Zwei verbundene Container im Schnitt mit Labor- und Computerräumen. Im Gebäudeschnitt sind Glasterrarien mit Schlangen sichtbar."
       },
       {
         "title": "Forschungschalet",
-        "text": "Zwei Etagen vereinen Laborarbeitsplätze, Büros und Gemeinschaftsbereiche.",
-        "alt": "Zweigeschossiges Chalet im Schnitt mit Labor, Büros und Treppe."
+        "text": "Zwei Chalet-Etagen mit Glasterrarien, Büros und einem Gemeinschaftsbereich.",
+        "alt": "Zweigeschossiges Chalet im Schnitt mit Labor, Büros und Treppe. Im Gebäudeschnitt sind Glasterrarien mit Schlangen sichtbar."
       },
       {
         "title": "Forschungssiedlung",
-        "text": "Mehrere Chalets und das erste Modul teilen Wege und Infrastruktur.",
-        "alt": "Forschungssiedlung mit Chalets im Schnitt, Container, Solarmodulen und Wasserturm."
+        "text": "Schlangenterrarien in mehreren Chalets und im ersten Modul entlang begrünter Wege.",
+        "alt": "Forschungssiedlung mit Chalets im Schnitt, Container, Solarmodulen und Wasserturm. Im Gebäudeschnitt sind Glasterrarien mit Schlangen sichtbar."
       },
       {
         "title": "Laborgebäude",
-        "text": "Ein Gebäude verbindet Laborräume, Bibliothek und Besprechungsraum.",
-        "alt": "Laborgebäude im Schnitt mit zwei Flügeln, zentraler Treppe und eingerichteten Räumen."
+        "text": "Der zweigeschossige Bau zeigt mehr Terrarien; eine zentrale Treppe verbindet die Räume.",
+        "alt": "Laborgebäude im Schnitt mit zwei Flügeln, zentraler Treppe und eingerichteten Räumen. Im Gebäudeschnitt sind Glasterrarien mit Schlangen sichtbar."
       },
       {
         "title": "Laborcampus",
-        "text": "Verbundene Gebäude gruppieren sich um einen begrünten Innenhof.",
-        "alt": "Campus im Schnitt mit verbundenen Laborgebäuden, Arbeitsräumen, Innenhof und Parkplatz."
+        "text": "Gruppen von Schlangenterrarien verteilen sich auf Gebäude um einen begrünten Innenhof.",
+        "alt": "Campus im Schnitt mit verbundenen Laborgebäuden, Arbeitsräumen, Innenhof und Parkplatz. Im Gebäudeschnitt sind Glasterrarien mit Schlangen sichtbar."
       },
       {
         "title": "Forschungsinstitut",
-        "text": "Forschungsräume, Bibliothek und Hörsaal bilden ein gemeinsames Institut.",
-        "alt": "Forschungsinstitut im Schnitt mit Laboren, Bibliothek, Hörsaal und zentralem Atrium."
+        "text": "Die größte Terrariensammlung der Bildfolge erstreckt sich über mehrere Institutsetagen mit Forschungs- und Lehrräumen.",
+        "alt": "Forschungsinstitut im Schnitt mit Laboren, Bibliothek, Hörsaal und zentralem Atrium. Im Gebäudeschnitt sind Glasterrarien mit Schlangen sichtbar."
       }
     ]
   },
@@ -408,19 +408,19 @@
     ],
     "checklist": {
       "title": "Arbeitsliste der Dokumente",
-      "intro": "22 Punkte zur Beschaffung oder Bestätigung. Wählen Sie eine Organisation, um die zugehörigen Dokumente zu sehen. Die Nummern entsprechen der Ausgangsliste; gemeinsame Unterlagen können mehrfach erscheinen.",
-      "scope": "Anwendbarkeit und zuständige Behörde sind für den konkreten Standort, die Tierart, den Verwendungszweck des Produkts und die Route zu klären. Dies ist eine Arbeitsliste, kein Nachweis erteilter Genehmigungen.",
+      "intro": "22 Punkte zur Beschaffung oder Bestätigung für das Szenario lokaler Herkunft und Nachzucht. Wählen Sie eine Behörde, um die zugehörigen Unterlagen zu sehen. Gemeinsame Dokumente können mehrfach erscheinen.",
+      "scope": "Die Unterlagen richten sich nach bestätigter Art, Schutzstatus, Einrichtung und Verwendungszweck der Produkte. Die Liste beschreibt geplante Schritte, keine bereits erteilten Genehmigungen.",
       "main": "Fragen an die Behörde",
       "related": "Zugehörige Unterlagen",
       "clarify": "Zuständigkeit und Anwendbarkeit klären",
       "sources": "Offizielle Quellen",
       "count": "Punkte in diesem Abschnitt",
-      "preparation": "Tierregister (13), Verträge (20) und interne Regeln (21) erstellt und führt das Unternehmen. Exportdokumente (10) werden im Ausfuhrland ausgestellt. Die Zuordnung bedeutet fachlichen Bezug, nicht die Ausstellung aller Dokumente durch diese Behörde.",
+      "preparation": "Das Unternehmen sammelt und führt Herkunfts- und Aufnahmeunterlagen (9, 12), Bestands- und Nachzuchtregister (13), Verträge (20) und interne Regeln (21). Die Beteiligung von Fachleuten ersetzt keine erforderlichen Genehmigungen. Die Zuordnung einer Unterlage bedeutet einen Bezug zur Zuständigkeit, nicht zwingend ihre Ausstellung durch diese Behörde.",
       "notes": [
         "Die Punkte 1–3 betreffen Grundstücksrechte, zulässige Nutzung und Planungsunterlagen. Für einen Standort im Bezirk Aravan sind die zuständigen örtlichen Stellen und das Bezirksamt für Architektur und Stadtplanung zu bestätigen; die Stadtverwaltung Osch ist nicht automatisch zuständig. Eigentumsnachweise stammen vom Eigentümer und der zuständigen Registrierungsstelle.",
-        "Wildtierhaltung und -zucht, das Register der Haltungsstätten und CITES gehören zum Umweltbereich. Herkunftsnachweise und Tierregister dienen als Belege. Die Anwendbarkeit von CITES hängt von der bestätigten Art und Route ab.",
-        "Der Veterinärdienst behandelt Einfuhr, Begleitdokumente und veterinärrechtliche Kontrolle des Standorts. Unterlagen je Sendung und Tier sowie mögliche Quarantäne- und Laboranforderungen sind mit dem Dienst zu klären.",
-        "Der Zoll ist für Anmeldungen und Dokumentenprüfungen beim Grenzübertritt zuständig. Veterinär-, Umwelt- und ausländische Exportdokumente stammen von den jeweiligen Behörden oder Lieferanten; der Zoll ersetzt deren Ausstellung nicht.",
+        "Der Umweltbereich umfasst den rechtmäßigen Erwerb aus der Natur, Artbestimmung und Schutzstatus, Haltung und Nachzucht sowie die einschlägige Stellungnahme und Register. Vor der Aufnahme von Tieren sind Zulässigkeit und erforderliche Genehmigungen zu klären; die Herkunft des Ausgangsbestands und der Nachkommen wird dokumentiert.",
+        "Der Veterinärbereich betrifft Tiere lokaler Herkunft: Anforderungen an die Einrichtung, tierärztliche Untersuchung, innerstaatliche Verbringung, Quarantäne und Gesundheitsaufzeichnungen. Die erforderlichen Unterlagen sind mit dem Dienst zu klären. Eine Einfuhrgenehmigung entfällt aus der Liste, da keine Einfuhr geplant ist.",
+        "Das vorgesehene lokale Haltungs- und Zuchtszenario enthält keine Unterlagen für grenzüberschreitende Tiertransporte. Schlangeneinfuhr, ausländische Ausfuhrdokumente und Zollabfertigung gehören nicht zur aktuellen Liste. Andere Außenhandelsvorgänge wären gesondert zu prüfen.",
         "Hauptthema sind die Hygieneanforderungen am Standort. Für die Punkte 17–19 ist zunächst eine schriftliche Klärung der Produktklassifizierung und Verwendung einzuholen. Zuständigkeit, Genehmigungs- und Laboranforderungen ergeben sich aus der behördlichen Antwort. Eine ausschließliche Zuständigkeit des Gesundheitsministeriums für jedes Giftprodukt wird nicht vorausgesetzt.",
         "Das Katastrophenschutzministerium ist für Brandschutz und Notfallplanung die fachliche Anlaufstelle. Planungsunterlagen und interne Regeln sind hinsichtlich dieser Sicherheitsanforderungen relevant.",
         "Punkt 22 betrifft die steuerliche Registrierung und Aktualisierung der Steuerpflichtigendaten. Verträge sind Geschäftsunterlagen; eine Steuerregistrierung ersetzt keine fachlichen Genehmigungen.",
@@ -429,28 +429,32 @@
       "documents": [
         "Rechtsnachweise für das Grundstück oder die Räumlichkeiten.",
         "Bestätigung der zulässigen Zweckbestimmung des Objekts.",
-        "Planung oder Beschreibung der Räume und Tierhaltungsbereiche.",
+        "Pläne oder Beschreibungen der Räume und Bereiche für Haltung, Nachzucht und Beobachtung von Tieren.",
         "Umweltrechtliche Stellungnahme oder Zustimmung, soweit anwendbar.",
-        "Genehmigung oder sonstige Erlaubnis zur Haltung und Zucht von Giftschlangen, soweit für die konkrete Art und den Standort vorgeschrieben.",
+        "Erforderliche Stellungnahme und Genehmigungen für Haltung und Nachzucht von Giftschlangen der bestätigten Art am gewählten Standort.",
         "Bestätigung der Aufnahme in das einschlägige staatliche Register, falls erforderlich.",
-        "Veterinärrechtliche Einfuhrgenehmigung für Tiere.",
-        "Veterinärbegleitdokumente für jede Sendung und jedes Tier.",
-        "Nachweise über die rechtmäßige Herkunft der Tiere.",
-        "Dokumente des Ausfuhrlandes für die Ausfuhr der Tiere.",
-        "CITES-Genehmigungen oder Bescheinigungen nur, soweit für die bestätigte Art und Route erforderlich.",
-        "Zollanmeldung und Unterlagen für den Grenzübertritt.",
-        "Individuelle Tierregister: Zugang, Herkunft, Verbringung, Zucht und Abgang.",
+        "Schriftliche Auskunft des Veterinärdienstes zu Anforderungen an eine Einrichtung für Haltung und Nachzucht von Tieren lokaler Herkunft.",
+        "Veterinärbegleitdokumente für Tierverbringungen innerhalb der Kirgisischen Republik, soweit erforderlich.",
+        "Nachweise der rechtmäßigen lokalen Herkunft des Ausgangsbestands und der Herkunft der in Obhut geborenen Nachkommen.",
+        "Genehmigungen zur Entnahme von Tieren aus der Natur, soweit diese für die bestätigte Art und den Zweck zulässig ist.",
+        "Fachliche Bestätigung der Artzugehörigkeit sowie Angaben zum Schutzstatus und zu geltenden Einschränkungen.",
+        "Erwerbs- und Aufnahmeprotokolle mit Verweisen auf Herkunftsnachweise und erforderliche Genehmigungen.",
+        "Individuelle Bestands- und Nachzuchtregister: Herkunft, Aufnahme, Geburt, Verbringung und Abgang.",
         "Unterlagen zu Quarantäne und Veterinärkontrolle des Standorts, falls erforderlich.",
         "Stellungnahme oder Zustimmung zu den Hygieneanforderungen des Objekts.",
         "Brandschutzunterlagen und Notfallplan.",
         "Schriftliche Auskunft der zuständigen Behörde zur rechtlichen Einordnung von Gift und anderen Produkten.",
         "Lizenz oder Genehmigung zur Lagerung, Erfassung, Weitergabe oder zum Verkauf der Produkte, soweit gesetzlich erforderlich.",
         "Laborprüfunterlagen oder Vertrag mit einem akkreditierten Labor, soweit verpflichtend.",
-        "Verträge mit rechtmäßig tätigen Lieferanten, Transporteuren, Laboren und Käufern.",
-        "Interne Regeln zu Zugang, Lagerung, Dokumentation und Sicherheit.",
+        "Verträge mit qualifizierten Fachleuten, Veterinärorganisationen, Laboren und anderen rechtmäßig tätigen Vertragspartnern.",
+        "Interne Regeln zu Zugang, Tierhaltung, Dokumentation, Lagerung und Sicherheit.",
         "Bestätigung der Anmeldung oder Aktualisierung der Tätigkeiten der Gesellschaft und ihrer steuerlichen Registrierung."
-      ]
-    }
+      ],
+      "scenarioTitle": "Lokale Herkunft · Zucht in menschlicher Obhut",
+      "scenario": "Das Projekt sieht rechtmäßig erworbene lokale Levanteottern aus der Region Osch unter Beteiligung qualifizierter Fachleute sowie die anschließende Zucht in menschlicher Obhut mit Erfassung der Nachkommen vor. Artzugehörigkeit und Herkunft werden fachlich bestätigt. Die Einfuhr von Schlangen aus anderen Ländern ist nicht geplant.",
+      "notInScenario": "Keine Punkte im aktuellen Szenario"
+    },
+    "outOfScope": "Szenario ohne Einfuhr"
   },
   "architecture": {
     "eyebrow": "Architektur der Entwicklung",
@@ -489,7 +493,7 @@
     "structure": "Gebäude erkunden",
     "exterior": "Außen",
     "cutaway": "Schnitt",
-    "interiorHint": "Geöffnete Fassaden und Dächer geben den Blick auf Geschosse, Arbeitsplätze, Möbel und Aufenthaltsbereiche frei.",
+    "interiorHint": "Die Schnittansichten zeigen Glasterrarien mit Schlangen, Arbeitsplätze und Gemeinschaftsbereiche. Mit der Größe der Anlage steigt die Zahl der Terrarien.",
     "inspectHint": "Mit + den Innenraum vergrößern. Mit rechter Maustaste oder zwei Fingern die Ansicht verschieben."
   }
 }

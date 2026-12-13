@@ -37,6 +37,7 @@ export function AuthorityDocumentList({text}:{text:Content['authorities']}) {
   <header className={styles.heading}>
    <p className={styles.eyebrow}>{text.registry}</p>
    <h2 id="authority-registry-title">{checklist.title}</h2>
+   <div className={styles.scenario}><h3>{checklist.scenarioTitle}</h3><p>{checklist.scenario}</p></div>
    <p className={styles.intro}>{checklist.intro}</p>
    <p className={styles.scope}>{checklist.scope}</p>
   </header>
@@ -54,7 +55,7 @@ export function AuthorityDocumentList({text}:{text:Content['authorities']}) {
     <summary className={styles.summary}>
      <span className={styles.number}>{String(i+1).padStart(2,'0')}</span>
      <Image className={styles.emblem} src={assetPath(`/images/authorities/${id}.webp`)} alt="" width={76} height={76}/>
-     <span className={styles.summaryText}><span className={styles.title}>{item.title}</span><span className={styles.count}>{checklist.count}: {count}</span></span>
+     <span className={styles.summaryText}><span className={styles.title}>{item.title}</span><span className={styles.count}>{count>0?`${checklist.count}: ${count}`:checklist.notInScenario}</span></span>
      <ChevronDown className={styles.chevron} size={24} aria-hidden="true"/>
     </summary>
     <div className={styles.panel}>

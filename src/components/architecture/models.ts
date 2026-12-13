@@ -7,6 +7,9 @@ export function createArchitectureModel(stage:number) {
  const root=new THREE.Group();
  const material=(color:string,roughness=.75,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});
  const m={stone:material('#d4c9b5'),wall:material('#eee7d7'),wood:material('#a87543'),dark:material('#29423d'),glass:material('#86b6b7',.2,.45),gold:material('#ba8e46',.35,.45),solar:material('#233d53',.32,.3),line:material('#7494a6'),ground:material('#899c73'),path:material('#e4dac6'),trunk:material('#7c6146'),leaf:material('#476f52'),leafLight:material('#829b68'),water:material('#78a7a2',.25,.25),soil:material('#665143'),flower:material('#8b4961'),cream:material('#e8c97b'),white:material('#f2efe6',.5),steel:material('#91a3a0',.35,.45),screen:material('#233f51',.3,.15),floor:material('#d7cbb3'),seat:material('#5b7d70'),book:material('#804452')};
+ const terrariumGlass=new THREE.MeshStandardMaterial({color:'#b6dfdc',transparent:true,opacity:.12,depthWrite:false,roughness:.15,metalness:.1});
+ const snakeMaterial=material('#704822'),patternMaterial=material('#241a13'),sandMaterial=material('#d5b67c');
+ let terrariumCount=0;
  type Layer='site'|'shell'|'interior';
  const mesh=(parent:THREE.Group,geometry:THREE.BufferGeometry,mat:THREE.Material,x=0,y=0,z=0,edge=true)=>{
   const item=new THREE.Mesh(geometry,mat);item.position.set(x,y,z);item.userData.outline=edge;parent.add(item);return item;
@@ -93,16 +96,41 @@ export function createArchitectureModel(stage:number) {
   }
   stool(p,x+.1,y,z+.85);
  }
- function shelves(p:THREE.Group,x:number,y:number,z:number,width=1.5){
-  for(const dx of [-width/2,width/2])box(p,x+dx,y+.95,z,.07,1.9,.38,m.wood);
-  for(let level=0;level<4;level++){
-   const yy=y+.15+level*.5;box(p,x,yy,z,width,.07,.4,m.white);
-   for(let b=0;b<5;b++)box(p,x-width*.38+b*width*.16,yy+.19,z,.12,.3+(b%2)*.05,.24,b%2?m.book:m.seat);
-  }
- }
  function pot(p:THREE.Group,x:number,y:number,z:number){
   mesh(p,new THREE.CylinderGeometry(.17,.11,.3,10),m.wall,x,y+.15,z);
   for(let i=0;i<3;i++){const leaf=mesh(p,new THREE.IcosahedronGeometry(.18,1),m.leaf,x+Math.sin(i*2)*.12,y+.43,z+Math.cos(i*2)*.1,false);leaf.scale.y=1.6;}
+ }
+ // Small sculptural display objects for the presentation model, with no operating specifications.
+ function terrarium(p:THREE.Group,x:number,y:number,z:number,width=1.42){
+  terrariumCount++;
+  const display=new THREE.Group();display.position.set(x,y,z);display.scale.x=width/1.42;p.add(display);
+  box(display,0,.045,0,1.42,.09,.94,m.dark);
+  box(display,0,.105,0,1.33,.045,.85,sandMaterial,false);
+  box(display,0,.57,0,1.42,.94,.94,terrariumGlass,false);
+  for(const xx of [-.71,.71])for(const zz of [-.47,.47])box(display,xx,.55,zz,.035,1.01,.035,m.gold,false);
+  for(const yy of [.08,1.02]){
+   for(const zz of [-.47,.47])box(display,0,yy,zz,1.45,.035,.035,m.dark,false);
+   for(const xx of [-.71,.71])box(display,xx,yy,0,.035,.035,.95,m.dark,false);
+  }
+  const stone=mesh(display,new THREE.IcosahedronGeometry(.19,1),m.stone,-.47,.23,-.23,false);stone.scale.set(1,.65,.8);
+  for(let i=0;i<3;i++){
+   const leaf=mesh(display,new THREE.ConeGeometry(.055,.27,5),m.leafLight,.49+i*.04,.27,-.23+i*.04,false);leaf.rotation.z=(i-1)*.25;
+  }
+  const points=[[-.54,.17,-.1],[-.4,.18,.18],[-.12,.2,.28],[.09,.23,.1],[-.11,.25,-.13],[-.3,.27,.02],[-.12,.29,.14],[.17,.31,.08],[.36,.4,.24]].map(([xx,yy,zz])=>new THREE.Vector3(xx,yy,zz));
+  const curve=new THREE.CatmullRomCurve3(points);
+  mesh(display,new THREE.TubeGeometry(curve,48,.065,7,false),snakeMaterial,0,0,0,false);
+  for(let i=2;i<24;i++){
+   const point=curve.getPoint(i/26),spot=mesh(display,new THREE.IcosahedronGeometry(.049,0),patternMaterial,point.x,point.y+.065,point.z,false);spot.scale.set(1,.4,.8);
+  }
+  const head=mesh(display,new THREE.SphereGeometry(.12,10,7),snakeMaterial,.36,.4,.24,false);head.scale.set(1.1,.65,1.35);head.rotation.y=-.5;
+  for(const dx of [-.068,.068])mesh(display,new THREE.SphereGeometry(.021,6,4),patternMaterial,.36+dx,.44,.29,false);
+ }
+ function displayRow(p:THREE.Group,y:number,z:number,count:number,span:number,tiers=1){
+  box(p,0,y+.25,z,span+.12,.5,1,m.wood);
+  for(let tier=0;tier<tiers;tier++){
+   if(tier)box(p,0,y+.51+tier*1.07,z,span+.1,.055,1,m.wood);
+   for(let i=0;i<count;i++)terrarium(p,(i-(count-1)/2)*span/count,y+.52+tier*1.07,z,Math.min(1.42,span/count-.1));
+  }
  }
  function interior(x:number,z:number,w:number,d:number,floors:number,angle=0,chalet=false){
   const p=group(x,z,angle,'interior');box(p,0,.28,0,w+.4,.34,d+.4,m.stone);
@@ -116,13 +144,15 @@ export function createArchitectureModel(stage:number) {
    for(let zz=-d/2+.45;zz<d/2;zz+=.45)box(p,0,y+.086,zz,w-.08,.006,.012,m.stone,false);
    box(p,0,y+1.4,-d/2+.09,w-.6,1.2,.05,m.glass);
    for(let xx=-w/2+.5;xx<w/2;xx+=1.2)box(p,xx,y+1.4,-d/2+.13,.05,1.25,.04,m.dark);
-   const count=Math.max(1,Math.min(4,Math.floor(w/2.7)));
-   for(let i=0;i<count;i++)desk(p,(i-(count-1)/2)*2.45,y+.1,-d*.12,Math.min(1.8,w*.32),level===0);
-   shelves(p,-w/2+1.05,y+.1,-d/2+.45,Math.min(1.5,w*.28));
-   if(d>5){
-    box(p,-w*.25,y+.55,d*.24,w*.3,.12,1.05,m.wood);
-    stool(p,-w*.25,y+.1,d*.24+.8);stool(p,-w*.25,y+.1,d*.24-.8);
-    box(p,w*.24,y+.55,d*.26,w*.24,.8,.62,m.seat);
+   const displaySpan=chalet?5:w-(floors>1?3:1.6);
+   const displayColumns=chalet?4:stage<4?3:Math.max(2,Math.floor(displaySpan/1.5));
+   displayRow(p,y+.1,-d/2+.7,displayColumns,displaySpan,stage>=4?2:1);
+   if(stage>=4){
+    displayRow(p,y+.1,d*.17,displayColumns,displaySpan);
+    desk(p,w>8?-w*.24:0,y+.1,d/2-1.05,1.6,level===0);
+   }else{
+    desk(p,-w*.2,y+.1,d*.22,1.6,level===0);
+    if(chalet)box(p,w*.27,y+.55,d*.27,w*.24,.8,.62,m.seat);
    }
    pot(p,w/2-.45,y+.1,-d/2+.5);
    if(floors>1&&level<floors-1){
@@ -134,7 +164,7 @@ export function createArchitectureModel(stage:number) {
    const triangle=new THREE.Shape();triangle.moveTo(-w/2,3.2);triangle.lineTo(w/2,3.2);triangle.lineTo(0,5.2);triangle.closePath();
    mesh(p,new THREE.ExtrudeGeometry(triangle,{depth:.13,bevelEnabled:false}),m.wood,0,0,-d/2);
    beam(p,new THREE.Vector3(-w/2,3.2,-d/2),new THREE.Vector3(0,5.2,-d/2),.14,m.gold);beam(p,new THREE.Vector3(w/2,3.2,-d/2),new THREE.Vector3(0,5.2,-d/2),.14,m.gold);
-   box(p,0,3.22,-d*.31,w-.2,.14,d*.35,m.wood);desk(p,.6,3.32,-d*.3,1.5);box(p,-1.6,3.64,-d/2+.4,1.2,.6,.4,m.wood);
+   box(p,0,3.22,-d*.31,w-.2,.14,d*.35,m.wood);displayRow(p,3.32,-d/2+.65,4,5);
    box(p,0,.55,3.2,7,.18,1.2,m.wood);
    for(let i=0;i<3;i++)box(p,0,.12+i*.11,4.25-i*.25,2.3,.16,.6,m.stone);
   }else if(w===8&&d===3.5){
@@ -277,18 +307,18 @@ export function createArchitectureModel(stage:number) {
  for(const batch of batches.values()){
   const geometry=mergeGeometries(batch.geometries);batch.geometries.forEach(g=>g.dispose());
   if(!geometry)continue;
-  const item=new THREE.Mesh(geometry,batch.material);item.castShadow=true;item.receiveShadow=true;item.userData.originalMaterial=batch.material;item.userData.layer=batch.layer;item.visible=batch.layer!=='interior';model.add(item);
+  const item=new THREE.Mesh(geometry,batch.material);item.castShadow=batch.material!==terrariumGlass;item.receiveShadow=batch.material!==terrariumGlass;item.renderOrder=batch.material===terrariumGlass?2:0;item.userData.originalMaterial=batch.material;item.userData.layer=batch.layer;item.visible=batch.layer!=='interior';model.add(item);
   if(batch.outline){const lines=new THREE.LineSegments(new THREE.EdgesGeometry(geometry,25),edgesMaterial);lines.userData.layer=batch.layer;lines.visible=batch.layer!=='interior';model.add(lines);}
  }
  const bounds=new THREE.Box3().setFromObject(model),size=bounds.getSize(new THREE.Vector3()),center=bounds.getCenter(new THREE.Vector3());
  const scale=18/Math.max(size.x,size.z);model.scale.setScalar(scale);model.position.set(-center.x*scale,0,-center.z*scale);
- return {model,setCutaway(cutaway:boolean){
+ return {model,terrariumCount,setCutaway(cutaway:boolean){
   for(const item of model.children)item.visible=item.userData.layer==='site'||item.userData.layer===(cutaway?'interior':'shell');
  },setSketch(sketch:boolean){
-  model.traverse(item=>{if(item instanceof THREE.Mesh)item.material=sketch?sketchMaterial:item.userData.originalMaterial;});
+  model.traverse(item=>{if(item instanceof THREE.Mesh){const original=item.userData.originalMaterial;item.material=sketch&&original!==terrariumGlass&&original!==snakeMaterial&&original!==patternMaterial?sketchMaterial:original;}});
   edgesMaterial.opacity=sketch?.65:.22;
  },dispose(){
   model.traverse(item=>{if(item instanceof THREE.Mesh||item instanceof THREE.LineSegments)item.geometry.dispose();});
-  Object.values(m).forEach(mat=>mat.dispose());edgesMaterial.dispose();sketchMaterial.dispose();
+  Object.values(m).forEach(mat=>mat.dispose());terrariumGlass.dispose();snakeMaterial.dispose();patternMaterial.dispose();sandMaterial.dispose();edgesMaterial.dispose();sketchMaterial.dispose();
  }};
 }

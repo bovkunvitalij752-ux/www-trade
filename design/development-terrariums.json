@@ -1,0 +1,45 @@
+{
+  "created": "2026-12-13",
+  "tool": "Built-in image_gen",
+  "mode": "edit",
+  "purpose": "Seven architectural concept illustrations with visible snake terrariums and increasing display collections; not technical facility plans.",
+  "reference": "development-cutaway.json",
+  "assets": [
+    {
+      "id": "01-container",
+      "asset": "public/images/development-cutaway/01-container-v2.webp",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied architectural cutaway of the small container. Preserve the exact building, cutaway perspective, solar panels, timber deck, Kyrgyz gold ornament, daylight, mountains, landscape and 16:9 framing. Add a small, clearly visible group of glass terrariums containing individual realistic brown patterned snakes, integrated into the visible interior as an architectural illustration. Each terrarium has a clearly recognizable coiled snake on a dry natural-looking ground surface with stones and a branch; it is a dry terrarium, not a water-filled aquarium. Replace some existing cabinets or desktop clutter only as needed so the glass enclosures and snakes are visible at this wide angle, while retaining the study furniture. Match perspective, materials and light. Keep it a polished conceptual architectural visualization, with no technical dimensions, husbandry settings, breeding instructions, extraction equipment or process diagrams. No people handling snakes, no labels, no text, no watermark."
+    },
+    {
+      "id": "02-modular-laboratory",
+      "asset": "public/images/development-cutaway/02-modular-laboratory-v2.webp",
+      "prompt": "Edit the supplied TWO-CONTAINER architectural cutaway while preserving camera, exact architecture, furniture style, solar roofs, mountains, landscaping and golden Kyrgyz ornament. Add EXACTLY SIX transparent glass terrariums in total, THREE in each of the two rooms. Each terrarium holds ONE clearly recognizable brown patterned coiled snake resting in a dry naturalistic scene, with glass edges and subtle reflections. Put the three displays per room on existing counters at eye-visible height; replace only a few cupboards or books. Keep most desks and seating. Do not add extra glass cages or shelving ranks. Six prominent terrariums, not a dense collection. Premium photorealistic architectural concept, no text, dimensions or technical process details. Preserve wide composition."
+    },
+    {
+      "id": "03-research-chalet",
+      "asset": "public/images/development-cutaway/03-research-chalet-v2.webp",
+      "prompt": "Use case: precise-object-edit. Edit target is the supplied two-storey research chalet cutaway. Keep the same chalet, clean section, staircase, solar pitched roof, Kyrgyz ornamental details, mountains, landscape, colors, daylight, and wide framing. Integrate several clearly visible dry glass terrariums with individual realistic brown patterned snakes into the lower observation room; add a smaller visible terrarium group upstairs among the study furnishings. More visible enclosures overall than in the two-container stage. Replace some desks or closed cabinets where needed, keep remaining office furniture and clear architectural readability. Coiled snakes must be recognizable, with natural dry ground and a stone or branch inside each glass enclosure, no water-filled tanks. Match perspective and warm light. Conceptual architectural art only: no labels, dimensions, animal-care settings, procedures or venom-handling equipment. No people, no text or watermark, 16:9."
+    },
+    {
+      "id": "04-research-village",
+      "asset": "public/images/development-cutaway/04-research-village-v2.webp",
+      "prompt": "Use case: precise-object-edit. Preserve this entire research-village architectural cutaway, its buildings, stairs, solar roofs, Kyrgyz ornament, stone paths, flowers, water tower, mountains, perspective and daylight. Add prominent glass terrariums with clearly visible brown patterned snakes inside the open rooms of both foreground chalets and a few visible through rear buildings' glazing. The visual number of terrariums should be noticeably greater than a single chalet, naturally distributed across the larger village scene. Use individual dry glass display enclosures with a recognizable coiled snake, dry ground, stone and branch; no water-filled aquariums. Replace selected book cupboards and desks where necessary, retain other furnishings. Photoreal architectural illustration, enclosures visible and legible, not merely empty glass cabinets. No technical specifications, dimensions, habitat settings, breeding or venom-handling procedures, no labels or text. Keep same 16:9 composition."
+    },
+    {
+      "id": "05-laboratory-building",
+      "asset": "public/images/development-cutaway/05-laboratory-building-v2.webp",
+      "prompt": "Edit the supplied architectural cutaway illustration, preserving its exact building silhouette, two floors, solar roofs, golden Kyrgyz ornaments, mountain panorama, landscaping, camera viewpoint and warm photoreal architectural style. Add conspicuous transparent glass terrariums with visibly recognizable brown patterned coiled snakes, individual snakes resting in dry naturalistic displays. Place display groups in the two left exposed rooms and a group in the right upper room, replacing some generic cupboards and tables. Make this larger building show visibly more glass snake displays than a small research chalet. Foreground snakes must be readable at website size, glass reflections subtle. Keep furniture and pathways believable. This is a nontechnical architectural concept illustration: no dimensions, procedural apparatus, handling or extraction scenes, technical annotations or labels. Preserve the wide landscape crop and all surrounding nature."
+    },
+    {
+      "id": "06-laboratory-campus",
+      "asset": "public/images/development-cutaway/06-laboratory-campus-v2.webp",
+      "prompt": "Edit only the number and placement of the glass snake displays in this campus image. Preserve all buildings, mountains, Kyrgyz ornament, solar roofs, courtyard, lighting and camera exactly. Currently the four exposed foreground rooms each contain too few terrariums. In EACH of these FOUR foreground rooms show SIX separate glass terrariums with individually recognizable resting coiled brown patterned snakes: two prominent freestanding displays plus four slightly smaller displays along the rear wall, replacing some generic books or cupboards. That is twenty-four visible terrariums across the four foreground rooms. Keep the five existing displays visible through the rear central building windows, for roughly twenty-nine in the whole illustration. Preserve uncluttered walking areas and realistic scale. Glass walls should be transparent, snakes distinguishable, interiors dry with naturalistic plants and stones. Nontechnical architectural concept, no captions, numbers, operating information or processes."
+    },
+    {
+      "id": "07-research-institute",
+      "asset": "public/images/development-cutaway/07-research-institute-v2.webp",
+      "prompt": "Precise edit of the supplied large research institute architectural cutaway. Preserve entire three-floor institute architecture, central atrium and stairway, solar roofs, golden Kyrgyz national ornaments, mountain panorama, planted garden and parking, same camera and premium realistic materials. Add many attractive glass terrariums with individual clearly recognizable coiled brown patterned snakes resting in dry naturalistic displays, spread across the exposed rooms on all three floors of the left wing and some right-side rooms, replacing generic cupboards and some desks. Keep the right middle lecture room and central circulation legible. This final largest building should have the most visibly numerous snake displays of the series. Include foreground displays large enough to discern snakes at website scale, subtle transparent glass highlights, tasteful room lighting. Purely nontechnical architectural concept illustration, no technical systems or dimensions, handling, extraction scenes, process diagrams, text or labels. Keep exact wide composition and surrounding nature."
+    }
+  ],
+  "interactive": "Three.js terrarium and snake geometry in src/components/architecture/models.ts; matching cutaway-v3.webp previews."
+}

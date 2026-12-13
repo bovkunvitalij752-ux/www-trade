@@ -11,8 +11,11 @@ test('Seven distinct 3D buildings, carousel wrapping, projections and sketch ren
  const choices=gallery.getByRole('group',{name:'Выберите архитектурный объект',exact:true}).getByRole('button');
  await expect(choices).toHaveCount(7);
  const hashes=new Set<string>();
+ let previousCount=0;
  for(let i=0;i<7;i++){
   await choices.nth(i).click();await expect(gallery).toHaveAttribute('data-model',String(i));
+  const count=Number(await gallery.locator('[data-terrariums]').getAttribute('data-terrariums'));
+  expect(count).toBeGreaterThan(previousCount);previousCount=count;
   await gallery.locator('canvas').scrollIntoViewIfNeeded();
   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
   hashes.add(createHash('sha256').update(await gallery.locator('canvas').screenshot()).digest('hex'));
@@ -77,10 +80,10 @@ test('Browsers without WebGL retain the seven matching architectural illustratio
  await expect.poll(()=>poster.evaluate((image:HTMLImageElement)=>image.complete&&image.naturalWidth>0)).toBe(true);
  await expect(poster).toHaveAttribute('src',/02-modular-laboratory-exterior-v2\.webp/);
  await gallery.getByRole('button',{name:'В разрезе',exact:true}).click();
- await expect(poster).toHaveAttribute('src',/02-modular-laboratory-cutaway-v2\.webp/);
+ await expect(poster).toHaveAttribute('src',/02-modular-laboratory-cutaway-v3\.webp/);
  await expect.poll(()=>poster.evaluate((image:HTMLImageElement)=>image.complete&&image.naturalWidth>0)).toBe(true);
  await gallery.getByRole('button',{name:'Следующий объект',exact:true}).click();
- await expect(poster).toHaveAttribute('src',/03-research-chalet-cutaway-v2\.webp/);
+ await expect(poster).toHaveAttribute('src',/03-research-chalet-cutaway-v3\.webp/);
  await expect(gallery.getByRole('button',{name:'Фасад',exact:true})).toBeDisabled();
 });
 
@@ -108,7 +111,7 @@ test('Each furnished cutaway differs from its exterior and retains a fixed mount
  await gallery.locator('[data-angle]').focus();await page.keyboard.press('ArrowRight');
  expect(await backdrop.evaluate(el=>({transform:getComputedStyle(el).transform,src:(el as HTMLImageElement).currentSrc,width:el.clientWidth,height:el.clientHeight}))).toEqual(background);
  await choices.nth(0).click();await expect(gallery).toHaveAttribute('data-cutaway','true');
- await expect(choices.nth(0).locator('img')).toHaveAttribute('src',/01-container-cutaway-v2\.webp/);
+ await expect(choices.nth(0).locator('img')).toHaveAttribute('src',/01-container-cutaway-v3\.webp/);
  expect(errors).toEqual([]);
 });
 

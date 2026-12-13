@@ -153,7 +153,7 @@ test('Snake gallery keeps the selected species and main image consistent',async(
 test('Development reel supports thumbnails, arrows, scrubbing and dragging',async({page})=>{
  for(const width of [390,1440]){
   await page.setViewportSize({width,height:1000});await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto(`/ru?reel-test-width=${width}#development`);
+  await page.goto(`${(process.env.TEST_BASE_URL??'http://localhost:3100').replace(/\/$/,'')}/ru/?reel-test-width=${width}#development`);
   const reel=page.locator('[data-development-reel]');
   const strip=reel.getByRole('group',{name:'Выберите кадр развития',exact:true});
   const viewer=reel.getByRole('group',{name:'Кадры концепции развития: используйте стрелки или проведите по изображению',exact:true});
@@ -166,7 +166,10 @@ test('Development reel supports thumbnails, arrows, scrubbing and dragging',asyn
    await strip.getByRole('button').nth(i).click();
    await expect(reel).toHaveAttribute('data-frame',String(i));
    await expect(range).toHaveValue(String(i));
-   await expect(reel.locator('figure[aria-hidden="false"] img')).toHaveAttribute('alt',strings('ru').development.frames[i].alt);
+   const image=reel.locator('figure[aria-hidden="false"] img');
+   await expect(image).toHaveAttribute('alt',strings('ru').development.frames[i].alt);
+   await expect(image).toHaveAttribute('src',/-v2\.webp/);
+   await expect.poll(()=>image.evaluate((img:HTMLImageElement)=>img.complete&&img.naturalWidth>0)).toBe(true);
   }
   await expect(next).toBeDisabled();
   await range.focus();await page.keyboard.press('Home');await expect(reel).toHaveAttribute('data-frame','0');
