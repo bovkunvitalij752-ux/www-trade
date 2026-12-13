@@ -1,4 +1,4 @@
-export const company = {brand: 'WWW TRADE', legalName: 'ОсОО «ВВВ ТРЕЙД»', email: null, phone: null, address: null} as const;
+export const company = {brand: 'VVV TRADE', legalName: 'ОсОО «ВВВ ТРЕЙД»', email: null, phone: null, address: null} as const;
 export const routeKeys = ['home','about','research','heritage','team','documentation','status','contacts','privacy','terms'] as const;
 export type PageKey = (typeof routeKeys)[number];
 export const paths: Record<PageKey, string> = {home:'/', about:'/about', research:'/research', heritage:'/regional-heritage', team:'/team', documentation:'/documentation', status:'/project-status', contacts:'/contacts', privacy:'/privacy-policy', terms:'/terms-of-use'};

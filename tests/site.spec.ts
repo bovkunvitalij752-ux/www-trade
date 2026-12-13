@@ -17,7 +17,7 @@ for(const locale of locales){
    await expect(page.locator('html')).toHaveAttribute('lang',locale);
    await expect(page.locator('h1')).toHaveCount(1);
    await expect(page.locator('h1')).toContainText(key==='home'?data.hero.title:data[key].title);
-   await expect(page).toHaveTitle(/WWW TRADE/);
+   await expect(page).toHaveTitle(/VVV TRADE/);
    expect(await page.locator('head link[rel="alternate"][hreflang]').count()).toBe(7);
    expect(await page.locator('meta[property="og:description"]').getAttribute('content')).toBeTruthy();
    await page.evaluate(()=>document.fonts.ready);
