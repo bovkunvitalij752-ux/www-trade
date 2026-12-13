@@ -287,8 +287,8 @@
   },
   "development": {
     "eyebrow": "03 / CONCEPTO DE DESARROLLO",
-    "title": "Del primer módulo a una ciudad académica.",
-    "intro": "Nueve imágenes muestran cómo un lugar pasa de un módulo autónomo a una ciudad académica con una base para excursiones de montaña.",
+    "title": "Del primer módulo al instituto de investigación.",
+    "intro": "Siete cortes arquitectónicos muestran la evolución del laboratorio modular al instituto, con sus salas, puestos de trabajo y equipamiento.",
     "location": "Distrito de Aravan · República Kirguisa",
     "viewer": "Imágenes del concepto de desarrollo: use las flechas o deslice sobre la imagen",
     "reel": "Secuencia de imágenes",
@@ -301,49 +301,39 @@
     "footer": "Un escenario visual de desarrollo para la iniciativa de investigación.",
     "frames": [
       {
-        "title": "Paisaje natural",
-        "text": "Las montañas y el terreno abierto son el punto de partida del concepto.",
-        "alt": "Una cordillera y un campo verde abierto sin edificios."
+        "title": "Primer contenedor",
+        "text": "Un laboratorio compacto con mesa de trabajo, microscopio, ordenador y almacenamiento.",
+        "alt": "Corte de un laboratorio en contenedor con paneles solares y espacio de trabajo equipado."
       },
       {
-        "title": "El primer módulo",
-        "text": "Un contenedor moderno con paneles solares forma la primera base autónoma.",
-        "alt": "Un contenedor moderno con ventanales, terraza y paneles solares frente a las montañas."
+        "title": "Laboratorio modular",
+        "text": "Dos contenedores conectados separan la observación del trabajo con datos.",
+        "alt": "Dos contenedores unidos en corte con salas de laboratorio e informática."
       },
       {
         "title": "Chalet de investigación",
-        "text": "Un chalet con ventanas panorámicas y cubierta solar se suma al primer módulo.",
-        "alt": "El contenedor y un chalet de madera y piedra con ventanas panorámicas y paneles solares."
+        "text": "Dos plantas reúnen puestos de laboratorio, oficinas y espacios comunes.",
+        "alt": "Chalet de dos plantas en corte con laboratorio, oficinas y escalera."
       },
       {
-        "title": "Aldea de investigadores",
-        "text": "Varios chalets, una torre de agua y una carretera forman una pequeña base.",
-        "alt": "Cuatro chalets con cubiertas solares, un contenedor, una torre de agua y una vía de acceso."
+        "title": "Poblado de investigación",
+        "text": "Varios chalets y el primer módulo comparten caminos e infraestructura.",
+        "alt": "Poblado con chalets en corte, contenedor, paneles solares y torre de agua."
       },
       {
-        "title": "Complejo de laboratorios",
-        "text": "Los laboratorios modernos se suman a los módulos de vivienda y trabajo.",
-        "alt": "Dos laboratorios nuevos junto a los chalets, la torre de agua y la carretera."
+        "title": "Edificio de laboratorios",
+        "text": "Un edificio reúne laboratorios, biblioteca y sala de reuniones.",
+        "alt": "Edificio de laboratorios en corte con dos alas, escalera central y salas equipadas."
       },
       {
-        "title": "Entorno acondicionado",
-        "text": "El aparcamiento, los caminos peatonales y las zonas verdes conectan el complejo.",
-        "alt": "Laboratorios y chalets con aparcamiento, coches, caminos y jardines."
+        "title": "Campus de laboratorios",
+        "text": "Los edificios conectados rodean un patio ajardinado.",
+        "alt": "Campus en corte con laboratorios conectados, salas de trabajo, patio y aparcamiento."
       },
       {
         "title": "Instituto de investigación",
-        "text": "El instituto conecta los laboratorios y se convierte en el centro de la futura ciudad académica.",
-        "alt": "Un gran instituto con atrio acristalado, laboratorios, chalets, cubiertas solares y aparcamiento."
-      },
-      {
-        "title": "Ciudad académica",
-        "text": "Edificios residenciales, una biblioteca y espacios públicos verdes crecen alrededor del instituto.",
-        "alt": "Una ciudad académica alrededor del instituto, con residencias y edificios educativos con paneles solares, calles verdes y plazas."
-      },
-      {
-        "title": "Base de montaña",
-        "text": "Detrás del instituto, las cabañas y una plaza de reunión son el punto de partida para rutas de montaña.",
-        "alt": "Una base turística detrás del instituto con cabañas, un centro de guías, una plaza de reunión y senderistas en un camino hacia las montañas."
+        "text": "Espacios de investigación, biblioteca y auditorio se integran en un instituto.",
+        "alt": "Instituto en corte con laboratorios, biblioteca, auditorio y atrio central."
       }
     ]
   },

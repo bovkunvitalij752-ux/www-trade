@@ -287,8 +287,8 @@
   },
   "development": {
     "eyebrow": "03 / ENTWICKLUNGSKONZEPT",
-    "title": "Vom ersten Modul zur Wissenschaftsstadt.",
-    "intro": "Neun Bilder zeigen die Entwicklung eines Standorts: vom eigenständigen Modul zur Wissenschaftsstadt mit einer Basis für Bergwanderungen.",
+    "title": "Vom ersten Modul zum Forschungsinstitut.",
+    "intro": "Sieben architektonische Schnittansichten zeigen die Entwicklung vom Containerlabor zum Institut – mit Räumen, Arbeitsplätzen und Ausstattung.",
     "location": "Bezirk Aravan · Kirgisische Republik",
     "viewer": "Bilder des Entwicklungskonzepts: Pfeiltasten verwenden oder über das Bild wischen",
     "reel": "Bildstreifen",
@@ -301,49 +301,39 @@
     "footer": "Ein visuelles Entwicklungsszenario für die Forschungsinitiative.",
     "frames": [
       {
-        "title": "Naturlandschaft",
-        "text": "Berge und offenes Gelände bilden den Ausgangspunkt des Konzepts.",
-        "alt": "Ein Gebirgszug und ein offenes grünes Feld ohne Gebäude."
+        "title": "Erster Container",
+        "text": "Ein kompaktes Labor mit Arbeitstisch, Mikroskop, Computer und Stauraum.",
+        "alt": "Schnittansicht eines Containerlabors mit Solarmodulen und eingerichtetem Arbeitsplatz."
       },
       {
-        "title": "Das erste Modul",
-        "text": "Ein moderner Container mit Solarmodulen bildet die erste eigenständige Basis.",
-        "alt": "Ein moderner Container mit Verglasung, Terrasse und Solarmodulen vor den Bergen."
+        "title": "Modulares Labor",
+        "text": "Zwei verbundene Container bieten getrennte Bereiche für Beobachtung und Datenarbeit.",
+        "alt": "Zwei verbundene Container im Schnitt mit Labor- und Computerräumen."
       },
       {
         "title": "Forschungschalet",
-        "text": "Ein Chalet mit Panoramafenstern und Solardach ergänzt das erste Modul.",
-        "alt": "Der Container und ein Chalet aus Holz und Stein mit Panoramaverglasung und Solarmodulen."
+        "text": "Zwei Etagen vereinen Laborarbeitsplätze, Büros und Gemeinschaftsbereiche.",
+        "alt": "Zweigeschossiges Chalet im Schnitt mit Labor, Büros und Treppe."
       },
       {
-        "title": "Forschersiedlung",
-        "text": "Mehrere Chalets, ein Wasserturm und eine Straße bilden eine kleine Basis.",
-        "alt": "Vier Chalets mit Solardächern, ein Container, ein Wasserturm und eine Zufahrtsstraße."
+        "title": "Forschungssiedlung",
+        "text": "Mehrere Chalets und das erste Modul teilen Wege und Infrastruktur.",
+        "alt": "Forschungssiedlung mit Chalets im Schnitt, Container, Solarmodulen und Wasserturm."
       },
       {
-        "title": "Laborkomplex",
-        "text": "Moderne Laborgebäude ergänzen die Wohn- und Arbeitsmodule.",
-        "alt": "Zwei neue Laborgebäude neben Chalets, Wasserturm und Straße."
+        "title": "Laborgebäude",
+        "text": "Ein Gebäude verbindet Laborräume, Bibliothek und Besprechungsraum.",
+        "alt": "Laborgebäude im Schnitt mit zwei Flügeln, zentraler Treppe und eingerichteten Räumen."
       },
       {
-        "title": "Gestaltetes Gelände",
-        "text": "Parkplätze, Fußwege und Grünanlagen verbinden den gesamten Komplex.",
-        "alt": "Labore und Chalets mit Parkplatz, Autos, Wegen und gestalteten Außenanlagen."
+        "title": "Laborcampus",
+        "text": "Verbundene Gebäude gruppieren sich um einen begrünten Innenhof.",
+        "alt": "Campus im Schnitt mit verbundenen Laborgebäuden, Arbeitsräumen, Innenhof und Parkplatz."
       },
       {
         "title": "Forschungsinstitut",
-        "text": "Das Forschungsinstitut verbindet die Laborgebäude und wird zum Zentrum der künftigen Wissenschaftsstadt.",
-        "alt": "Ein großes Institut mit Glasatrium, Laborgebäuden, Chalets, Solardächern und Parkplatz."
-      },
-      {
-        "title": "Wissenschaftsstadt",
-        "text": "Wohngebäude, eine Bibliothek und grüne öffentliche Räume entstehen rund um das Institut.",
-        "alt": "Eine Wissenschaftsstadt rund um das Institut mit Wohn- und Lehrgebäuden, Solardächern, begrünten Straßen und Plätzen."
-      },
-      {
-        "title": "Wanderbasis am Berg",
-        "text": "Hinter dem Institut bilden Gästehäuser und ein Treffpunkt den Ausgangspunkt für Bergwanderungen.",
-        "alt": "Eine Wanderbasis hinter dem Institut mit Gästehäusern, einem Bergführerhaus, einem Sammelplatz und einem Wanderweg mit Menschen in Richtung Berge."
+        "text": "Forschungsräume, Bibliothek und Hörsaal bilden ein gemeinsames Institut.",
+        "alt": "Forschungsinstitut im Schnitt mit Laboren, Bibliothek, Hörsaal und zentralem Atrium."
       }
     ]
   },

@@ -287,8 +287,8 @@
   },
   "development": {
     "eyebrow": "03 / DEVELOPMENT CONCEPT",
-    "title": "From the first module to an academic town.",
-    "intro": "Nine frames of one site growing from an independent module into an academic town and a base for mountain hikes.",
+    "title": "From the first module to a research institute.",
+    "intro": "Seven architectural cutaways reveal the evolution from a container laboratory to an institute, showing rooms, workspaces and equipment.",
     "location": "Aravan District · Kyrgyz Republic",
     "viewer": "Development concept frames: use the arrow keys or swipe the image",
     "reel": "Frame reel",
@@ -301,49 +301,39 @@
     "footer": "A visual development scenario for the research initiative.",
     "frames": [
       {
-        "title": "Natural landscape",
-        "text": "Mountains and open land form the starting point of the concept.",
-        "alt": "A mountain range and open green field without buildings."
+        "title": "First container",
+        "text": "A compact laboratory with a workbench, microscope, computer and storage.",
+        "alt": "Cutaway of a solar-powered container laboratory with a furnished workspace."
       },
       {
-        "title": "The first module",
-        "text": "A modern container with solar panels forms the first independent base.",
-        "alt": "One modern container with glazing, a terrace and solar panels against a mountain backdrop."
+        "title": "Modular laboratory",
+        "text": "Two connected containers provide separate observation and data workspaces.",
+        "alt": "Two connected containers cut away to reveal laboratory and computer rooms."
       },
       {
         "title": "Research chalet",
-        "text": "A chalet with panoramic windows and a solar roof joins the first module.",
-        "alt": "The container and one timber-and-stone chalet with panoramic glazing and solar panels."
+        "text": "Two floors bring together laboratory workspaces, offices and shared areas.",
+        "alt": "Two-storey chalet cutaway with a laboratory, offices and staircase."
       },
       {
         "title": "Research village",
-        "text": "Several chalets, a water tower and a road come together as a small base.",
-        "alt": "Four solar-roof chalets, a container, a water tower and an access road."
+        "text": "Several chalets and the first module share paths and supporting infrastructure.",
+        "alt": "Research village with cutaway chalets, a container, solar panels and a water tower."
       },
       {
-        "title": "Laboratory complex",
-        "text": "Contemporary laboratory buildings join the living and working modules.",
-        "alt": "Two new laboratory buildings beside chalets, a water tower and a road."
+        "title": "Laboratory building",
+        "text": "A single building combines laboratory rooms, a library and a meeting space.",
+        "alt": "Cutaway laboratory building with two wings, a central stair and furnished rooms."
       },
       {
-        "title": "Completed grounds",
-        "text": "Parking, pedestrian routes and landscaping connect the whole complex.",
-        "alt": "Laboratories and chalets with a car park, cars, paths and landscaped grounds."
+        "title": "Laboratory campus",
+        "text": "Connected buildings surround a landscaped courtyard.",
+        "alt": "Cutaway campus with connected laboratory buildings, workrooms, a courtyard and parking."
       },
       {
         "title": "Research institute",
-        "text": "The research institute brings the laboratory buildings together and becomes the heart of a future academic town.",
-        "alt": "A large institute with a glazed atrium, laboratory buildings, chalets, solar roofs and parking."
-      },
-      {
-        "title": "Academic town",
-        "text": "Residential buildings, a library and green public spaces grow around the institute.",
-        "alt": "An academic town surrounding the institute, with solar-roof residential and academic buildings, green streets and plazas."
-      },
-      {
-        "title": "Mountain base",
-        "text": "Behind the institute, guest cabins and a gathering plaza form a starting point for mountain hikes.",
-        "alt": "A tourism base behind the institute, with guest cabins, a guides’ lodge, a gathering plaza and hikers on a trail into the mountains."
+        "text": "Research spaces, a library and a lecture theatre come together in one institute.",
+        "alt": "Research institute cutaway revealing laboratories, a library, lecture theatre and central atrium."
       }
     ]
   },

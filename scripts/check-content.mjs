@@ -13,7 +13,7 @@ for(const locale of locales){
  const data=read(locale);const entries=leaves(data);
  assert.deepEqual(entries.map(([key])=>key).sort(),base.map(([key])=>key).sort(),`${locale}: keys differ`);
  for(const [key,value] of entries){assert.equal(typeof value,'string',`${locale}:${key}`);assert.ok(value.trim(),`${locale}:${key} is empty`);}
- assert.equal(data.research.fields.length,5);assert.equal(data.status.steps.length,3);assert.equal(data.privacy.sections.length,5);assert.equal(data.terms.sections.length,5);assert.equal(data.development.frames.length,9);assert.equal(data.authorities.items.length,8);
+ assert.equal(data.research.fields.length,5);assert.equal(data.status.steps.length,3);assert.equal(data.privacy.sections.length,5);assert.equal(data.terms.sections.length,5);assert.equal(data.development.frames.length,7);assert.equal(data.authorities.items.length,8);
  total+=entries.length;
  console.log(`${locale}: ${entries.length} nonempty localized entries`);
 }

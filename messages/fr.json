@@ -287,8 +287,8 @@
   },
   "development": {
     "eyebrow": "03 / CONCEPT DE DÉVELOPPEMENT",
-    "title": "Du premier module à une cité scientifique.",
-    "intro": "Neuf images racontent la croissance d’un même site, du module autonome à la cité scientifique et à une base de randonnée en montagne.",
+    "title": "Du premier module à l’institut de recherche.",
+    "intro": "Sept vues en coupe présentent l’évolution du laboratoire en conteneur à l’institut, avec ses pièces, postes de travail et équipements.",
     "location": "District d’Aravan · République kirghize",
     "viewer": "Images du concept de développement : utilisez les flèches ou balayez l’image",
     "reel": "Bande d’images",
@@ -301,49 +301,39 @@
     "footer": "Un scénario visuel de développement pour l’initiative de recherche.",
     "frames": [
       {
-        "title": "Paysage naturel",
-        "text": "Les montagnes et le terrain ouvert constituent le point de départ du concept.",
-        "alt": "Une chaîne de montagnes et un champ verdoyant sans bâtiments."
+        "title": "Premier conteneur",
+        "text": "Un laboratoire compact avec paillasse, microscope, ordinateur et rangements.",
+        "alt": "Vue en coupe d’un laboratoire en conteneur avec panneaux solaires et espace de travail aménagé."
       },
       {
-        "title": "Le premier module",
-        "text": "Un conteneur moderne doté de panneaux solaires forme la première base autonome.",
-        "alt": "Un conteneur moderne avec baies vitrées, terrasse et panneaux solaires devant les montagnes."
+        "title": "Laboratoire modulaire",
+        "text": "Deux conteneurs reliés séparent l’observation du travail sur les données.",
+        "alt": "Deux conteneurs reliés en coupe avec salles de laboratoire et d’informatique."
       },
       {
         "title": "Chalet de recherche",
-        "text": "Un chalet aux fenêtres panoramiques et au toit solaire rejoint le premier module.",
-        "alt": "Le conteneur et un chalet en bois et pierre avec baies panoramiques et panneaux solaires."
+        "text": "Deux niveaux réunissent postes de laboratoire, bureaux et espaces communs.",
+        "alt": "Chalet à deux niveaux en coupe avec laboratoire, bureaux et escalier."
       },
       {
-        "title": "Village de chercheurs",
-        "text": "Plusieurs chalets, un château d’eau et une route composent une petite base.",
-        "alt": "Quatre chalets à toiture solaire, un conteneur, un château d’eau et une route d’accès."
+        "title": "Village de recherche",
+        "text": "Plusieurs chalets et le premier module partagent chemins et infrastructures.",
+        "alt": "Village avec chalets en coupe, conteneur, panneaux solaires et château d’eau."
       },
       {
-        "title": "Complexe de laboratoires",
-        "text": "Des laboratoires modernes complètent les modules de vie et de travail.",
-        "alt": "Deux nouveaux laboratoires près des chalets, du château d’eau et de la route."
+        "title": "Bâtiment de laboratoires",
+        "text": "Un bâtiment réunit laboratoires, bibliothèque et salle de réunion.",
+        "alt": "Bâtiment de laboratoires en coupe avec deux ailes, escalier central et pièces aménagées."
       },
       {
-        "title": "Espaces aménagés",
-        "text": "Parking, cheminements piétons et espaces verts relient l’ensemble du complexe.",
-        "alt": "Laboratoires et chalets avec parking, voitures, chemins et espaces paysagers."
+        "title": "Campus de laboratoires",
+        "text": "Les bâtiments reliés s’organisent autour d’une cour paysagée.",
+        "alt": "Campus en coupe avec laboratoires reliés, salles de travail, cour et parking."
       },
       {
         "title": "Institut de recherche",
-        "text": "L’institut relie les laboratoires et devient le cœur de la future cité scientifique.",
-        "alt": "Un grand institut avec atrium vitré, laboratoires, chalets, toitures solaires et parking."
-      },
-      {
-        "title": "Cité scientifique",
-        "text": "Des résidences, une bibliothèque et des espaces publics paysagers se développent autour de l’institut.",
-        "alt": "Une cité scientifique autour de l’institut avec des résidences et des bâtiments universitaires à toiture solaire, des rues arborées et des places."
-      },
-      {
-        "title": "Base de randonnée",
-        "text": "Derrière l’institut, des chalets et une place de rassemblement marquent le départ des randonnées en montagne.",
-        "alt": "Une base touristique derrière l’institut avec des chalets, une maison des guides, une place de rassemblement et un sentier emprunté par des randonneurs vers les montagnes."
+        "text": "Espaces de recherche, bibliothèque et amphithéâtre composent un même institut.",
+        "alt": "Institut en coupe avec laboratoires, bibliothèque, amphithéâtre et atrium central."
       }
     ]
   },

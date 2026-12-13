@@ -8,7 +8,7 @@ import {Link} from '@/i18n/navigation';
 import type {Content} from '@/content';
 import styles from './development-reel.module.css';
 
-const frames=['01-landscape','02-module','03-chalet','04-village','05-laboratories','06-grounds','07-institute','08-academic-town','09-mountain-base'];
+const frames=["01-container","02-modular-laboratory","03-research-chalet","04-research-village","05-laboratory-building","06-laboratory-campus","07-research-institute"];
 
 export function DevelopmentReel({text,heritageLabel}:{text:Content['development'];heritageLabel:string}) {
  const [selected,setSelected]=useState(0);
@@ -52,7 +52,7 @@ export function DevelopmentReel({text,heritageLabel}:{text:Content['development'
     <div className={styles.screen}>
      <div className={styles.frames} style={{transform:`translateX(-${selected*100}%)`}}>
       {frames.map((name,i)=><figure key={name} className={styles.frame} aria-hidden={selected!==i}>
-       <Image src={assetPath(`/images/development/${name}-v1.webp`)} alt={text.frames[i].alt} fill sizes="(max-width:760px) calc(100vw - 40px), (max-width:1400px) calc(100vw - 80px), 1280px" loading={Math.abs(selected-i)<=1?'eager':'lazy'} draggable={false}/>
+       <Image src={assetPath(`/images/development-cutaway/${name}-v1.webp`)} alt={text.frames[i].alt} fill sizes="(max-width:760px) calc(100vw - 40px), (max-width:1400px) calc(100vw - 80px), 1280px" loading={Math.abs(selected-i)<=1?'eager':'lazy'} draggable={false}/>
       </figure>)}
      </div>
     </div>
@@ -70,7 +70,7 @@ export function DevelopmentReel({text,heritageLabel}:{text:Content['development'
    <div className={styles.film}>
     <div className={styles.thumbnails} ref={thumbs} role="group" aria-label={text.choose}>
      {frames.map((name,i)=><button key={name} type="button" className={styles.thumbnail} aria-pressed={selected===i} aria-label={`${i+1}. ${text.frames[i].title}`} onClick={()=>choose(i)}>
-      <span className={styles.thumbnailImage}><Image src={assetPath(`/images/development/${name}-v1.webp`)} alt="" fill sizes="180px" draggable={false}/><span aria-hidden="true">0{i+1}</span></span>
+      <span className={styles.thumbnailImage}><Image src={assetPath(`/images/development-cutaway/${name}-v1.webp`)} alt="" fill sizes="180px" draggable={false}/><span aria-hidden="true">0{i+1}</span></span>
       <span className={styles.thumbnailTitle}>{text.frames[i].title}</span>
      </button>)}
     </div>

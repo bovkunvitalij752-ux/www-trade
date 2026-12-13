@@ -1,4 +1,6 @@
 import {ArrowUpRight} from 'lucide-react';
+import Image from 'next/image';
+import {assetPath} from '@/content/assets';
 import {Link} from '@/i18n/navigation';
 import type {Content} from '@/content';
 import {Ornament} from './brand';
@@ -13,7 +15,7 @@ export function AuthorityPalette({data:d}:{data:Content}) {
   <header className={styles.heading}><div><Eyebrow>{text.eyebrow}</Eyebrow><h2 id="permits-title">{text.title}</h2></div><p>{text.intro}</p></header>
   <div className={styles.palette}>
    {text.items.map((item,i)=><Link className={styles.card} key={authorityIds[i]} href={`/documentation#authority-${authorityIds[i]}`} aria-label={`${item.name} — ${text.open}`}>
-    <div className={styles.cardTop}><span>{String(i+1).padStart(2,'0')}</span><Ornament/></div>
+    <div className={styles.cardTop}><span>{String(i+1).padStart(2,'0')}</span><Image className={styles.emblem} src={assetPath(`/images/authorities/${authorityIds[i]}.webp`)} alt="" width={96} height={96} sizes="96px" data-authority-emblem={authorityIds[i]}/></div>
     <h3>{item.title}</h3><p>{item.name}</p>
     <span className={styles.cardAction}>{text.open}<ArrowUpRight size={19} aria-hidden="true"/></span>
    </Link>)}

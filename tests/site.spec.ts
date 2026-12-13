@@ -65,7 +65,8 @@ for(const width of [360,390,768,1440]){
 test('SEO files, unknown page, image optimization and main navigation',async({page,request})=>{
  const sitemap=await request.get('/sitemap.xml');expect(sitemap.status()).toBe(200);expect((await sitemap.text()).match(/<url>/g)).toHaveLength(60);
  const robots=await request.get('/robots.txt');expect(robots.status()).toBe(200);expect(await robots.text()).toContain('sitemap.xml');
- const missing=await page.goto('/ru/does-not-exist');expect(missing?.status()).toBe(404);await expect(page.locator('h1')).toContainText('Страница не найдена');
+ // Routes are limited to generateStaticParams for the GitHub Pages export.
+ const missing=await page.goto('/ru/does-not-exist');expect(missing?.status()).toBe(404);await expect(page.locator('h1')).toHaveText('404');
  await page.goto('/en');await page.getByRole('link',{name:'Explore the project',exact:true}).click();await expect(page).toHaveURL(/\/en\/about$/);
  const image=await request.get('/_next/image?url=%2Fimages%2Fkyrgyzstan.jpg&w=1080&q=75');expect(image.status()).toBe(200);expect(image.headers()['content-type']).toMatch(/image/);
 });
@@ -144,9 +145,9 @@ test('Development reel supports thumbnails, arrows, scrubbing and dragging',asyn
   const next=reel.getByRole('button',{name:'Следующий кадр',exact:true});
   const previous=reel.getByRole('button',{name:'Предыдущий кадр',exact:true});
   const range=reel.getByRole('slider',{name:'Перемотать ленту',exact:true});
-  await expect(strip.getByRole('button')).toHaveCount(9);
+  await expect(strip.getByRole('button')).toHaveCount(7);
   await expect(reel).toHaveAttribute('data-frame','0');await expect(previous).toBeDisabled();
-  for(let i=0;i<9;i++){
+  for(let i=0;i<7;i++){
    await strip.getByRole('button').nth(i).click();
    await expect(reel).toHaveAttribute('data-frame',String(i));
    await expect(range).toHaveValue(String(i));
@@ -157,7 +158,7 @@ test('Development reel supports thumbnails, arrows, scrubbing and dragging',asyn
   await next.click();await expect(reel).toHaveAttribute('data-frame','1');
   await previous.click();await expect(reel).toHaveAttribute('data-frame','0');
   await viewer.focus();await page.keyboard.press('ArrowRight');await expect(reel).toHaveAttribute('data-frame','1');
-  await page.keyboard.press('End');await expect(reel).toHaveAttribute('data-frame','8');
+  await page.keyboard.press('End');await expect(reel).toHaveAttribute('data-frame','6');
   await page.keyboard.press('Home');await expect(reel).toHaveAttribute('data-frame','0');
   await viewer.scrollIntoViewIfNeeded();const bounds=await viewer.boundingBox();expect(bounds).not.toBeNull();
   if(bounds){

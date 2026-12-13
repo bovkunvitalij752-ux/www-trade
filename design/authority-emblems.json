@@ -1,0 +1,66 @@
+[
+  {
+    "id": "municipality",
+    "path": "public/images/authorities/municipality.webp",
+    "sourcePage": "https://oshcity.gov.kg/ru/gorodskaya-simvolika/",
+    "sourceAsset": "https://oshcity.gov.kg/wp-content/uploads/2023/12/gerb.png",
+    "downloaded": "2026-12-12",
+    "treatment": "Original emblem; format conversion and proportional resizing only. No redrawing or recolouring."
+  },
+  {
+    "id": "environment",
+    "path": "public/images/authorities/environment.webp",
+    "sourcePage": "https://mnr.gov.kg/ru",
+    "sourceAsset": "https://mnr.gov.kg/assets/html/logo.png",
+    "downloaded": "2026-12-12",
+    "treatment": "Original emblem; format conversion and proportional resizing only. No redrawing or recolouring."
+  },
+  {
+    "id": "veterinary",
+    "path": "public/images/authorities/veterinary.webp",
+    "sourcePage": "https://vet.gov.kg/",
+    "sourceAsset": "https://vet.gov.kg/wp-content/uploads/2024/11/IMG_0797-1-2-2.png",
+    "downloaded": "2026-12-12",
+    "treatment": "Original emblem; format conversion and proportional resizing only. No redrawing or recolouring."
+  },
+  {
+    "id": "customs",
+    "path": "public/images/authorities/customs.webp",
+    "sourcePage": "https://www.customs.gov.kg/",
+    "sourceAsset": "https://www.customs.gov.kg/site/ky/master/customskg/_/image/50f69464-2cb1-4ad8-ac01-85b682e240c4:4a2c31bd6917fbc01430dfb35ecdf4d2c1512b2b/width-720/gts-logo.png",
+    "downloaded": "2026-12-12",
+    "treatment": "Original emblem; format conversion and proportional resizing only. No redrawing or recolouring."
+  },
+  {
+    "id": "health",
+    "path": "public/images/authorities/health.webp",
+    "sourcePage": "https://t.me/s/minzdravKR",
+    "sourceAsset": "https://cdn4.telesco.pe/file/e2XwtPkT2xn6AR2eHFJfWca04wavJY0GmCHO7Eupuif6RCNRO3reK7RqREfT7st0x_CtoNiQ6w0Q1uMn14QjFRMzW8qoAVfuld21KU0FjDQiIB1cxR_ZOyneaOYCB3IbGqH4WglO7po8HVLahr1YO2UgwOmkPLEry7F6ZokBMN1UkbJFT4rxIOvsqj5E6LDXl_-u47SMiolAD326dDqOLu9NtElHkWT97HIa4gBaXMMksf9fDcz6dVZ01xyGHYmS6_Yxk8v41vyJEXz2UbhlnitPfgpEEkIr-jnqMuvoqMap7g1VJ9Fy9sc0zsQjDHBYwm2TGqDbiz3Ly5WLqIdcVQ.jpg",
+    "downloaded": "2026-12-12",
+    "treatment": "Original emblem; format conversion and proportional resizing only. No redrawing or recolouring."
+  },
+  {
+    "id": "emergencies",
+    "path": "public/images/authorities/emergencies.webp",
+    "sourcePage": "https://www.mchs.gov.kg/ru/",
+    "sourceAsset": "https://www.mchs.gov.kg/view/themes/7/img/icons/mchsLogo.png",
+    "downloaded": "2026-12-12",
+    "treatment": "Original emblem; format conversion and proportional resizing only. No redrawing or recolouring."
+  },
+  {
+    "id": "tax",
+    "path": "public/images/authorities/tax.webp",
+    "sourcePage": "https://sti.gov.kg/",
+    "sourceAsset": "https://sti.gov.kg/assets/logo-BLIV_wit.svg",
+    "downloaded": "2026-12-12",
+    "treatment": "Original emblem; format conversion and proportional resizing only. No redrawing or recolouring."
+  },
+  {
+    "id": "justice",
+    "path": "public/images/authorities/justice.webp",
+    "sourcePage": "https://egov.kg/ru/ministry/justice",
+    "sourceAsset": "https://egov.kg/api/v1/attachments/67589/b8eed0d4-4bc8-4b3d-b66a-c48180104faf?preview=true",
+    "downloaded": "2026-12-12",
+    "treatment": "Original emblem; format conversion and proportional resizing only. No redrawing or recolouring."
+  }
+]

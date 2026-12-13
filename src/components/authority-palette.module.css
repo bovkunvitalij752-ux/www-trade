@@ -9,7 +9,7 @@
 .card::after{right:7px;top:7px;border-right:1px solid;border-top:1px solid;color:#b39660}
 .cardTop{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:24px;color:#956b2b}
 .cardTop>span{font-family:var(--serif);font-size:38px;line-height:1}
-.cardTop svg{width:94px;height:27px;color:#b89a61}
+.emblem{display:block;flex-shrink:0;width:96px;height:96px;object-fit:contain;padding:5px;background:#fff;border:1px solid #d9c8a8;border-radius:50%}
 .card h3{font-family:'Noto Sans Variable',var(--sans);font-size:23px;font-weight:650;line-height:1.3;letter-spacing:-.025em;color:#501e2b;margin-bottom:15px;text-wrap:balance}
 .card>p{font-family:'Noto Sans Variable',var(--sans);font-size:14px;line-height:1.75;color:#5b564e;margin-bottom:28px}
 .cardAction{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:17px;margin-top:auto;border-top:1px solid #dfd1b8;font-size:12px;font-weight:700;color:#622336}
